@@ -572,7 +572,7 @@
       <div class="g-footer__container f-h">
 
         <div class="g-footer__content f-v">
-          <p class="g-footer__title t-h-4">Fueling happier, healthier dogs. One watt at a time!</p>
+          <p class="g-footer__title t-h-4">Fueling happier, healthier dogs. One Watt at a time!</p>
           <p class="t-b-3">&copy; 2026 Watts Pet</p>
         </div>
 
@@ -582,6 +582,9 @@
             <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/collections/dog-supplements">Shop</a></li>
             <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/pages/faq">FAQ</a></li>
             <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/pages/about">About Us</a></li>
+            <li class="g-footer__linklist__item btn-underline"><a href="https://learn.wattspet.com/blog/">Learn</a></li>
+            <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/pages/data-sharing-opt-out">Your Privacy Choices</a></li>
+            <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/pages/store-locator">Find Watts Near You</a></li>
           </ul>
           <ul class="g-footer__linklist f-v gap-xs">
             <p class="g-footer__linklist__title t-l-2">Support</p>
@@ -589,29 +592,74 @@
             <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/policies/shipping-policy">Shipping &amp; Returns</a></li>
             <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/pages/contact">Customer Support</a></li>
             <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/policies/privacy-policy">Privacy Policy</a></li>
+            <li class="g-footer__linklist__item btn-underline"><a href="https://wattspet.com/pages/become-a-watts-affiliate">Affiliates</a></li>
           </ul>
         </nav>
 
         <div class="g-footer__connect f-v gap-md js-footer-sticker-restricted-area">
           <div class="g-footer__email-capture">
-            <div class="c-email-capture-shopify c-form">
+            <form class="c-email-capture-shopify c-form" id="footer-subscribe-form" novalidate>
               <p class="c-email-capture-shopify__title t-l-2">Get the latest from Watts.</p>
               <div class="c-form__fields">
                 <div class="c-field">
                   <input
                     type="email"
+                    name="email"
                     placeholder="Email Address"
+                    aria-label="Email Address"
                     required
                     autocorrect="off"
                     autocapitalize="off"
                     autocomplete="email"
                   >
                 </div>
-                <button type="button" class="c-email-capture-shopify__submit btn btn--white">
+                <button type="submit" class="c-email-capture-shopify__submit btn btn--white">
                   <span data-text="Subscribe">Subscribe</span>
                 </button>
               </div>
-            </div>
+              <p class="t-b-3" id="footer-subscribe-msg" role="status" aria-live="polite" style="margin-top:8px"></p>
+            </form>
+            <script>
+              (function() {
+                var form = document.getElementById('footer-subscribe-form');
+                if (!form) return;
+                var input = form.querySelector('input[type="email"]');
+                var btn = form.querySelector('button[type="submit"]');
+                var msg = document.getElementById('footer-subscribe-msg');
+                form.addEventListener('submit', function(e) {
+                  e.preventDefault();
+                  var email = input.value.trim();
+                  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    msg.textContent = 'Please enter a valid email address.';
+                    return;
+                  }
+                  btn.disabled = true;
+                  msg.textContent = '';
+                  fetch('https://a.klaviyo.com/client/subscriptions/?company_id=SXFMie', {
+                    method: 'POST',
+                    headers: { 'content-type': 'application/json', 'revision': '2023-02-22' },
+                    body: JSON.stringify({
+                      data: {
+                        type: 'subscription',
+                        attributes: { list_id: 'WLb5bq', email: email, custom_source: 'Footer - Blog' }
+                      }
+                    })
+                  }).then(function(res) {
+                    if (res.ok || res.status === 202) {
+                      form.querySelector('.c-form__fields').style.display = 'none';
+                      msg.textContent = "Thanks! You're on the list.";
+                      try { localStorage.setItem('watts-subscribed', '1'); } catch (err) {}
+                    } else {
+                      btn.disabled = false;
+                      msg.textContent = 'Something went wrong. Please try again.';
+                    }
+                  }).catch(function() {
+                    btn.disabled = false;
+                    msg.textContent = 'Something went wrong. Please try again.';
+                  });
+                });
+              })();
+            </script>
           </div>
 
           <div class="f-v gap-xs">
