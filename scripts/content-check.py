@@ -186,6 +186,19 @@ def check(p, online=False):
             warns.append("page shrank %d -> %d words; rewrites must end net stronger (add sourced content)" % (ow, nw))
         if nn < on:
             warns.append("numeric sentences fell %d -> %d; replace removed figures with sourced ones where possible" % (on, nn))
+        def _heads(x):
+            m = main_of(x)
+            return [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip().lower()
+                    for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", m, re.S)]
+        stop = {"dogs", "dog's", "your", "what", "with", "from", "that", "does", "best", "most", "important", "about", "for", "the", "and", "cats", "cat's"}
+        newtext = " ".join(_heads(s)) + " " + nb.lower()
+        dropped = []
+        for h in _heads(old):
+            keys = [w for w in re.findall(r"[a-z0-9-]+", h) if len(w) > 3 and w not in stop]
+            if keys and not any(k in newtext for k in keys):
+                dropped.append(h)
+        if dropped:
+            warns.append("coverage: %d heading/FAQ topic(s) from HEAD no longer covered: %s" % (len(dropped), "; ".join(dropped[:8])))
         if old != s and re.search(r'"dateModified"', s) and re.findall(r'"dateModified": "([^"]+)"', s) == re.findall(r'"dateModified": "([^"]+)"', old):
             warns.append("content changed but dateModified was not updated")
     return errs, warns

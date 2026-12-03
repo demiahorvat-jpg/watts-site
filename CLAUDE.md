@@ -16,24 +16,29 @@ the site. These rules exist to keep that from happening again.
 2. **Studies are cited inline** with a link (`[Author et al., year]` → PubMed/DOI) and described as they
    were done: say "in people", "in a lab test", "in healthy Beagles", "no placebo group", "owner-reported".
    Report null and negative results, not just the positive ones.
-3. **Net stronger, never just shorter.** A rewrite must leave the page with more verified, useful data
+3. **Coverage parity — rewrite, don't delete.** Every subtopic (H2/H3) and FAQ question on the original page
+   stays covered, answered accurately with sourced content. Readers and search both value covering the whole
+   topic. Only drop a topic if answering it at all would mislead; even then, replace it with the accurate
+   answer (e.g. "no supplement has been shown to treat cancer — work with a veterinary oncologist").
+   Check: `git show <old>:<page>` headings vs the new page before shipping.
+4. **Net stronger, never just shorter.** A rewrite must leave the page with more verified, useful data
    than before. When you remove an invented figure, look for a real one that answers the same reader
    question (dose, amount in food, how common, how big the effect). Add a "what the research does not show"
    note where it helps.
-4. **Safety limits are respected.**
+5. **Safety limits are respected.**
    - Never advise adding vitamin D, vitamin A or zinc to a complete diet without a vet.
    - Omega-3 (EPA+DHA): stay below the NRC safe upper limit, 370 mg/kg^0.75 (≈2,080 mg/day for a 10 kg dog;
      Bauer 2011, PMID 22087720). State doses per **kg**; if you give per-lb figures, check them.
    - Liver: keep to about 5% of the diet; raw beef liver ≈ 4,800 IU vitamin A per **ounce** (USDA FDC 169451).
    - Check every unit: USDA values are per 100 g (× 0.2835 = per ounce). AAFCO values are per kg of food on
      a dry-matter basis, not per kg of body weight.
-5. **Product claims come only from the claims register.** Better Dailies = grass-fed beef, beef heart and
+6. **Product claims come only from the claims register.** Better Dailies = grass-fed beef, beef heart and
    beef liver + EpiCor® Pets, Wellmune® for Pets, Zanthin® astaxanthin, NutriFusion® (doses per **two**
    chews). No kidney, no powder, no joint/mobility claims on Better Dailies. "Human grade" is approved for
    Better Dailies only. No disease or treatment claims. Never call Watts products "treats".
-6. **Voice:** complete sentences, no fragments, no "honest"/"the honest answer", no meta-commentary about
+7. **Voice:** complete sentences, no fragments, no "honest"/"the honest answer", no meta-commentary about
    our own research ("we spent a week…"), no "boost", US spelling. **Never name competitor brands.**
-7. **Facts outside the register** are fine if they are sourced and cited (Demi, 2026-12-03).
+8. **Facts outside the register** are fine if they are sourced and cited (Demi, 2026-12-03).
 
 ### Process
 - Read the **whole** page before editing it, not just the flagged lines.
