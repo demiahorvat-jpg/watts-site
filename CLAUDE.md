@@ -16,8 +16,10 @@ the site. These rules exist to keep that from happening again.
 2. **Studies are cited inline** with a link (`[Author et al., year]` → PubMed/DOI) and described as they
    were done: say "in people", "in a lab test", "in healthy Beagles", "no placebo group", "owner-reported".
    Report null and negative results, not just the positive ones.
-3. **Coverage parity — rewrite, don't delete.** Every subtopic (H2/H3) and FAQ question on the original page
-   stays covered, answered accurately with sourced content. Readers and search both value covering the whole
+3. **Coverage parity — rewrite, don't delete.** Every reader question the original page answered (its H2/H3
+   subtopics and FAQ questions) stays answered, accurately and with sources. You may restructure, merge or
+   rename subtopics if the new structure serves readers better (Demi, 2026-12-03) — the test is that overall
+   quality never decreases. Readers and search both value covering the whole
    topic. Only drop a topic if answering it at all would mislead; even then, replace it with the accurate
    answer (e.g. "no supplement has been shown to treat cancer — work with a veterinary oncologist").
    Check: `git show <old>:<page>` headings vs the new page before shipping.
