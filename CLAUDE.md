@@ -1,5 +1,53 @@
 # Project Guidelines for Claude
 
+## Content Quality Standards (health content — read before editing any blog, guide or ingredient page)
+
+These pages give health advice about pets. A wrong number can hurt an animal, and a wrong product claim
+creates legal risk. In 2026-12 a fact-check found invented studies, fabricated PubMed IDs, unit errors
+(per-100 g values reported per ounce), unsafe vitamin D and omega-3 doses, and false product claims across
+the site. These rules exist to keep that from happening again.
+
+### The quality bar — a page ships only if all of these are true
+1. **Every specific claim has a source you actually read in this session.** Numbers, doses, percentages,
+   study results, "X% of dogs", "N times more". Acceptable sources: a PubMed abstract or full text you
+   fetched, NIH Office of Dietary Supplements, AAFCO/NRC figures, USDA FoodData Central, the claims register
+   (`~/watts-os/context/claims-matrix.md`), or supplier documents. **Never write a number, PMID, study size,
+   journal or year from memory.** If you can't source it, leave it out or use general wording.
+2. **Studies are cited inline** with a link (`[Author et al., year]` → PubMed/DOI) and described as they
+   were done: say "in people", "in a lab test", "in healthy Beagles", "no placebo group", "owner-reported".
+   Report null and negative results, not just the positive ones.
+3. **Net stronger, never just shorter.** A rewrite must leave the page with more verified, useful data
+   than before. When you remove an invented figure, look for a real one that answers the same reader
+   question (dose, amount in food, how common, how big the effect). Add a "what the research does not show"
+   note where it helps.
+4. **Safety limits are respected.**
+   - Never advise adding vitamin D, vitamin A or zinc to a complete diet without a vet.
+   - Omega-3 (EPA+DHA): stay below the NRC safe upper limit, 370 mg/kg^0.75 (≈2,080 mg/day for a 10 kg dog;
+     Bauer 2011, PMID 22087720). State doses per **kg**; if you give per-lb figures, check them.
+   - Liver: keep to about 5% of the diet; raw beef liver ≈ 4,800 IU vitamin A per **ounce** (USDA FDC 169451).
+   - Check every unit: USDA values are per 100 g (× 0.2835 = per ounce). AAFCO values are per kg of food on
+     a dry-matter basis, not per kg of body weight.
+5. **Product claims come only from the claims register.** Better Dailies = grass-fed beef, beef heart and
+   beef liver + EpiCor® Pets, Wellmune® for Pets, Zanthin® astaxanthin, NutriFusion® (doses per **two**
+   chews). No kidney, no powder, no joint/mobility claims on Better Dailies. "Human grade" is approved for
+   Better Dailies only. No disease or treatment claims. Never call Watts products "treats".
+6. **Voice:** complete sentences, no fragments, no "honest"/"the honest answer", no meta-commentary about
+   our own research ("we spent a week…"), no "boost", US spelling. **Never name competitor brands.**
+7. **Facts outside the register** are fine if they are sourced and cited (Demi, 2026-12-03).
+
+### Process
+- Read the **whole** page before editing it, not just the flagged lines.
+- Keep a source log for every rewrite (what each claim rests on).
+- **Approval (Option A):** factual corrections and safety fixes ship directly. New paragraphs, full
+  rewrites, and any product or claims wording go to Demi for approval first.
+- After any scripted/regex bulk edit: sample-read the changed text and grep for literal `\1`-style
+  artifacts. Validate structure *and* meaning.
+- Run `python3 scripts/content-check.py <files>` (it also runs as the pre-commit hook; install it on a new
+  clone with `cp scripts/pre-commit-hook.sh .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit`). ERRORs block the
+  commit — fix them, never bypass with `--no-verify`. Treat WARNINGs as a to-do list: unsourced study
+  paragraphs, pages that shrank, meta descriptions outside 120–155 chars.
+- `git status` must be clean after a push (nothing left unstaged by accident).
+
 ## Internal Link Validation
 
 **CRITICAL: Always verify internal links exist before creating them.**
