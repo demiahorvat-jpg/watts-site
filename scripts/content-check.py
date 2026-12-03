@@ -6,6 +6,8 @@ Usage:
   python3 scripts/content-check.py FILE [FILE...]  # check specific files
   python3 scripts/content-check.py --all           # check every page (report only)
   add --online to verify every PubMed link resolves (needs network)
+  add --base=REV to compare coverage/length against an older version (default HEAD),
+      e.g. --base=de4a9848~1 = the site before the 2026-12 fact-check
 
 Exit code 1 if any ERROR is found. WARNINGs never block.
 See CLAUDE.md "Content Quality Standards" for the rules behind each check.
@@ -59,8 +61,10 @@ def main_of(s):
 def balance(s, tag):
     return (s.count("<" + tag + " ") + s.count("<" + tag + ">")) - s.count("</" + tag + ">")
 
+BASE_REV = "HEAD"
+
 def head_version(p):
-    r = subprocess.run(["git", "show", "HEAD:" + p], capture_output=True, text=True)
+    r = subprocess.run(["git", "show", BASE_REV + ":" + p], capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else None
 
 def check(p, online=False):
@@ -206,7 +210,11 @@ def check(p, online=False):
 def main():
     args = sys.argv[1:]
     online = "--online" in args
-    args = [a for a in args if a != "--online"]
+    global BASE_REV
+    for a in args:
+        if a.startswith("--base="):
+            BASE_REV = a.split("=", 1)[1]
+    args = [a for a in args if a != "--online" and not a.startswith("--base=")]
     if "--all" in args:
         files = sorted(glob.glob("blog/*.html") + glob.glob("guides/*.html") + glob.glob("ingredient-analyzer/ingredients/*/index.html"))
     elif args:
