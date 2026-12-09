@@ -582,21 +582,20 @@
         "raw apple cider vinegar"
       ],
       "category": "preservative",
-      "whatItIs": "Vinegar made from fermented apples. Contains acetic acid plus trace nutrients and enzymes.",
+      "whatItIs": "Vinegar made from fermented apples. Its main active compound is acetic acid; it provides negligible nutrition.",
       "whyUsed": [
-        "Natural preservative",
-        "pH regulation",
-        "Digestive support"
+        "Flavor",
+        "Acidity"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Natural preservative with some beneficial enzymes and nutrients. Raw, unfiltered versions contain 'mother' with probiotics.",
-      "wattsPosition": "good",
-      "wattsTake": "Excellent natural preservative. More nutritious than white vinegar with beneficial enzymes.",
+      "qualityNote": "Harmless in small amounts as a flavor. No controlled dog or cat studies support its health claims.",
+      "wattsPosition": "neutral",
+      "wattsTake": "Harmless in small amounts as a flavor, but there's no pet research behind its health claims. Don't use it to treat a medical problem.",
       "citations": [
         {
-          "title": "FDA GRAS",
-          "url": "https://www.fda.gov/",
-          "publisher": "FDA"
+          "title": "21 CFR 582.1005 Acetic acid (GRAS)",
+          "url": "https://www.ecfr.gov/current/title-21/section-582.1005",
+          "publisher": "eCFR"
         }
       ],
       "nutritionalProfile": {
