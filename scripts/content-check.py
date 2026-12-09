@@ -88,7 +88,7 @@ def check(p, online=False):
     # 3. tag balance vs HEAD
     if old is not None:
         for t in ("div", "ul", "ol", "li", "p", "table", "tr", "td", "section", "article", "a", "h2", "h3", "strong", "em"):
-            if balance(s, t) != balance(old, t):
+            if balance(s, t) != balance(old, t) and balance(s, t) != 0:  # repairing a broken tag to 0 is allowed
                 errs.append("<%s> open/close balance changed vs HEAD (%+d)" % (t, balance(s, t) - balance(old, t)))
 
     # 4. internal links and anchors
