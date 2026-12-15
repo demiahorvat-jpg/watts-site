@@ -113,7 +113,7 @@
   "Docosahexaenoic Acid": "eicosapentaenoic-acid",
   "Dried Bacon Fat": "dried-bacon-fat",
   "Dried Chicory Root": "dried-chicory-root",
-  "Dried Egg Product": "dried-egg-product",
+  "Dried Egg Product": "egg",
   "Dried Kelp": "dried-kelp",
   "Dried Plasma": "dried-plasma",
   "Dried Sweet Potatoes": "dried-sweet-potatoes",
@@ -125,7 +125,7 @@
   "Duck Liver": "duck-liver",
   "Duck Meal": "duck-meal",
   "Egg": "egg",
-  "Egg Product": "egg-product",
+  "Egg Product": "egg",
   "Eggshell Membrane": "eggshell-membrane",
   "Eicosapentaenoic Acid": "eicosapentaenoic-acid",
   "Enterococcus Faecium": "enterococcus-faecium",
@@ -389,5 +389,6 @@
   "Squash": "butternut-squash",
   "DHA": "eicosapentaenoic-acid",
   "EPA": "eicosapentaenoic-acid",
-  "Tomato Pomace": "tomatoes"
+  "Tomato Pomace": "tomatoes",
+  "Dried Egg": "egg"
 }
