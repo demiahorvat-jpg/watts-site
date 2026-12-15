@@ -248,7 +248,7 @@
   "Pineapple": "pineapple",
   "Pinto Beans": "pinto-beans",
   "Pork": "pork",
-  "Pork By-Product Meal": "pork-by-product-meal",
+  "Pork By-Product Meal": "pork-meal",
   "Pork Fat": "pork-fat",
   "Pork Liver Flavor": "pork-liver-flavor",
   "Pork Meal": "pork-meal",
@@ -390,5 +390,6 @@
   "DHA": "eicosapentaenoic-acid",
   "EPA": "eicosapentaenoic-acid",
   "Tomato Pomace": "tomatoes",
-  "Dried Egg": "egg"
+  "Dried Egg": "egg",
+  "Pork By Product Meal": "pork-meal"
 }
