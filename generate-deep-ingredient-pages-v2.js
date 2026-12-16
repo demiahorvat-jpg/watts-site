@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+// RETIRED 2026-12-16: ingredient pages are now hand-rebuilt with sources and are the
+// source of truth. data/ingredients.json is synced FROM the pages (see the
+// ingredient-analyzer sync), so regenerating pages from it would overwrite sourced
+// content with stale text. Do not run.
+console.error('generate-deep-ingredient-pages-v2.js is retired: pages are the source of truth.');
+process.exit(1);
 
 const fs = require('fs');
 const path = require('path');
