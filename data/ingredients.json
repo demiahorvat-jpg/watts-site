@@ -3142,8 +3142,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Well-researched branded ingredient that significantly increases absorption of many nutrients, particularly curcumin (up to 2000% increase). Small amounts needed for effect (typically 5-10mg). Quality-conscious brands include it to maximize efficacy of primary ingredients. Not nutritionally significant itself but enhances overall formula.",
-      "wattsPosition": "good",
-      "wattsTake": "Excellent functional ingredient that maximizes absorption of other nutrients. Small investment that significantly boosts formula effectiveness. Particularly important in joint supplements containing curcumin/turmeric. Indicator of a well-formulated, premium product.",
+      "wattsPosition": "neutral",
+      "wattsTake": "An effective absorption enhancer, best paired with curcumin. Neutral: check with your vet if your dog takes medication.",
       "citations": [
         {
           "title": "Piperine and Nutrient Bioavailability",
@@ -3815,8 +3815,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Well-researched digestive and anti-inflammatory enzyme. Effectiveness depends on activity units (GDU or MCU), not just quantity. Most potent from pineapple stem. Anti-inflammatory effects are mild to moderate. Best taken between meals for inflammation, with meals for digestion.",
-      "wattsPosition": "good",
-      "wattsTake": "Effective multi-purpose enzyme with both digestive and anti-inflammatory benefits. Particularly valuable for senior dogs or those with joint issues. Quality and potency vary—look for standardized extracts with stated activity units.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A pineapple enzyme with interesting but inconsistent human evidence and almost no dog-specific data. Fine as a minor ingredient; don't rely on it for joints.",
       "citations": [
         {
           "title": "Proteolytic Enzymes in Pet Health",
@@ -5030,8 +5030,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Completely indigestible. Passes through unchanged. Basically sawdust.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We don't use cellulose. While it's 'safe,' it's filler with zero nutritional value. Whole-food fiber sources are vastly superior.",
+      "wattsPosition": "caution",
+      "wattsTake": "Safe, inert fiber. It has a role in some weight-loss foods, but in supplements and treats it's filler. Better Dailies contains no glycerin or cellulose.",
       "citations": [
         {
           "title": "Effects on nutrient utilization and stool quality of dogs fed diets with beet pulp, cellulose, and Miscanthus grass",
@@ -5185,8 +5185,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "One of the most antioxidant-rich natural substances. Wild-harvested from birch trees is traditional and preferred over cultivated. Quality varies significantly—look for products from cold climates (Siberia, Canada, Northern US) where beneficial compounds are highest. Dual extraction recommended.",
-      "wattsPosition": "good",
-      "wattsTake": "Powerhouse antioxidant mushroom with broad health benefits. Particularly valuable for dogs with inflammatory conditions or oxidative stress. Premium ingredient—wild-harvested from birch in cold climates is superior. One of the best natural antioxidants available.",
+      "wattsPosition": "caution",
+      "wattsTake": "Interesting lab data but very high oxalate and human kidney case reports. Small amounts in a blend are unlikely to matter; avoid regular use in dogs with kidney or stone risk.",
       "citations": [
         {
           "title": "Medicinal Mushrooms and Antioxidants",
@@ -7013,8 +7013,8 @@
       ],
       "nutritionValue": "high",
       "qualityNote": "Premium omega-3 source with added vitamin benefits. Quality varies based on sourcing, processing, and freshness. Look for products tested for heavy metals and contaminants. Can become rancid if not properly preserved.",
-      "wattsPosition": "good",
-      "wattsTake": "Excellent whole-food omega-3 source with natural vitamins A and D. Superior to basic fish oil for overall nutritional value, though ensure proper dosing to avoid vitamin A/D toxicity with long-term use.",
+      "wattsPosition": "caution",
+      "wattsTake": "Rich in omega-3s but also in vitamins A and D, which makes it risky as a daily omega-3 supplement. Caution: fine in small amounts within a formulated food, but its vitamin A and D load makes it a poor choice for omega-3 dosing; use a body fish oil instead.",
       "citations": [
         {
           "title": "Omega-3 Fatty Acids in Pet Nutrition",
@@ -7767,8 +7767,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Corn bran is a low-quality filler consisting of the outer hull of corn with minimal nutritional value. It provides insoluble fiber but little else - no quality protein, healthy fats, or meaningful vitamins/minerals. It's essentially waste material from corn milling used to add cheap bulk. While fiber has benefits, this is one of the lowest quality fiber sources. It's used primarily because it's cheap, not because it's nutritious.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Corn bran is cheap, low-quality filler with negligible nutritional value. It's used to bulk up food and create the appearance of satiety without adding nutrition or cost. We'd much prefer whole vegetables, fruits, or even whole grains for fiber. Corn bran is the part of corn that's normally discarded - seeing it in dog food tells us the manufacturer is prioritizing cost over quality. This is a red flag ingredient that signals a budget formula.",
+      "wattsPosition": "caution",
+      "wattsTake": "A safe but low-value fiber filler. We rate it Caution because better-characterized fibers are available, not because it's harmful.",
       "citations": [],
       "whatItIsExpanded": {
         "compareToSimilar": [
@@ -7805,8 +7805,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Corn gluten feed is a low-quality by-product ingredient - essentially waste from corn processing. While it contains some protein and fiber, the protein quality is poor with an incomplete amino acid profile unsuitable as a primary protein source. It's used primarily as cheap filler to bulk up food and boost crude protein numbers on the guaranteed analysis. The fiber can be beneficial, but there are far better fiber sources. This is a bottom-tier ingredient.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Corn gluten feed is low-quality filler that has no place in premium dog food. It's industrial waste from corn processing, used to cheaply inflate protein percentages without providing quality nutrition. The protein is incomplete and poorly digestible. We see this ingredient as a major red flag indicating a budget formula prioritizing cost over quality. If corn gluten feed is in the ingredient list, we'd recommend looking for a better food.",
+      "wattsPosition": "caution",
+      "wattsTake": "A variable, low-value corn byproduct made mostly for cattle. Not dangerous, but it doesn't belong near the top of a dog food label. Caution.",
       "citations": [],
       "whatItIsExpanded": {
         "compareToSimilar": [
@@ -8061,8 +8061,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Empty-calorie filler with no vitamins, minerals, or protein. Used purely for binding and bulk. High glycemic index can spike blood sugar. Sign of budget formula when listed prominently.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Nutritionally empty filler - pure refined starch with zero vitamins, minerals, or protein. Used only to thicken and bulk up food cheaply. High glycemic index. Avoid foods with corn starch high in ingredients.",
+      "wattsPosition": "caution",
+      "wattsTake": "A safe, well-digested refined starch with almost no other nutrition. We rate it Caution as a filler, especially high on the list.",
       "citations": [
         {
           "title": "Starches in Pet Food",
@@ -8187,8 +8187,8 @@
       ],
       "nutritionValue": "high",
       "qualityNote": "Beneficial for urinary tract health and antioxidant support.",
-      "wattsPosition": "good",
-      "wattsTake": "Quality ingredient for urinary health and antioxidants.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A low-calorie berry that's fine in small amounts. Neutral: fine as a fruit, but the evidence doesn't support it for preventing urinary infections.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -8330,8 +8330,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Traditional liver and digestive support herb with nutritional value. Effects are gentle and supportive rather than therapeutic. Contains inulin (prebiotic fiber). Quality depends on growing conditions and processing. Diuretic effects are mild.",
-      "wattsPosition": "good",
-      "wattsTake": "Gentle, multi-purpose herb with liver support, digestive benefits, and nutritional value. Safe long-term use. Not a replacement for medical treatment but valuable supportive ingredient for liver and digestive health.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A low-risk botanical and inulin source with mostly lab evidence and one small dog study of a herb mix. Neutral: don't expect measurable liver or diuretic effects.",
       "citations": [
         {
           "title": "Herbal Digestive Support in Pet Nutrition",
@@ -10427,8 +10427,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Well-studied herb for cognitive function and circulation. Research shows benefits for canine cognitive dysfunction. Quality depends on standardization (24% ginkgo flavone glycosides, 6% terpene lactones). Proper dosing matters.",
-      "wattsPosition": "good",
-      "wattsTake": "Good cognitive support ingredient for senior dogs. Ginkgo has research backing for memory and mental clarity. Look for standardized extracts with documented potencies. Beneficial in senior formulas targeting brain health.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A senior-support botanical with one small multi-ingredient dog study and moderate human evidence. Neutral, with caveats: check with your vet if your dog takes NSAIDs.",
       "citations": [
         {
           "title": "Ginkgo for Cognitive Function",
@@ -11282,8 +11282,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Hickory smoke flavor is essentially condensed smoke used for flavoring. It adds no nutritional value and is purely for taste and smell. While it's considered natural (derived from actual smoke), some smoke flavorings contain trace amounts of potentially carcinogenic compounds (PAHs). However, it's used in very small amounts. The need for smoke flavoring often indicates foods are lacking in real meat flavor.",
-      "wattsPosition": "caution",
-      "wattsTake": "Hickory smoke flavor is unnecessary flavoring that adds no nutrition. While it's technically natural, we question why food needs smoke flavoring - quality meat ingredients should provide flavor naturally. It's often used to mask low meat content or make plant proteins taste 'meatier.' We prefer foods where palatability comes from real ingredients, not added flavorings. It's not toxic in the amounts used, but it's a sign the food may lack real meat flavor.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A flavoring that adds smoky appeal and no nutrition; safety varies by product and hasn't been studied in dogs. Caution for daily products.",
       "citations": [],
       "whatItIsExpanded": {
         "compareToSimilar": []
@@ -12477,8 +12477,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Named fat source providing transparency. Less common than chicken/beef fat, making it useful in limited ingredient diets. Quality depends on preservation method - mixed tocopherols preferred over synthetic preservatives.",
-      "wattsPosition": "good",
-      "wattsTake": "Good named fat source, especially valuable in limited ingredient or novel protein formulas. Lamb fat is less allergenic than common fats. Check preservation method - natural preservatives (mixed tocopherols) are ideal.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A palatable, stable ruminant fat that's low in linoleic acid. Fine with a complementary oil. Neutral, like beef fat.",
       "citations": [
         {
           "title": "Fat Sources in Pet Food",
@@ -12519,8 +12519,8 @@
       ],
       "nutritionValue": "high",
       "qualityNote": "Excellent concentrated protein, especially valuable for dogs with chicken/beef sensitivities.",
-      "wattsPosition": "good",
-      "wattsTake": "High-quality protein meal. Great option for limited ingredient or novel protein diets.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A named, concentrated protein whose quality depends on processing; older dog data found lower digestibility than other meals. Neutral: a named protein, not a guaranteed allergy fix.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -13251,8 +13251,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Manufacturing convenience ingredient with no benefit to the dog. Generally recognized as safe but unnecessary.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We avoid magnesium stearate. It's added for manufacturing convenience, not for your dog's benefit.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A GRAS tablet lubricant with reassuring safety reviews. Neutral: a processing aid with no nutritional role and reassuring safety data.",
       "citations": [
         {
           "title": "FDA GRAS",
@@ -13288,8 +13288,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Well-researched immune-supporting mushroom with particular interest in cancer research. D-fraction (specific beta-glucan) is the most studied component. Quality depends on beta-glucan content and extraction method. Fruiting body extracts are superior to mycelium products.",
-      "wattsPosition": "good",
-      "wattsTake": "Excellent immune support mushroom with strong research backing. Particularly interesting for dogs with metabolic issues or those needing immune support. Look for products standardized for D-fraction beta-glucan content. Premium ingredient in therapeutic formulas.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A well-tolerated mushroom ingredient with promising lab results that haven't held up in the one dog cancer trial. Neutral: fine as an ingredient, not a treatment.",
       "citations": [
         {
           "title": "Maitake Mushroom in Veterinary Medicine",
@@ -13360,8 +13360,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Refined carbohydrate with zero nutritional value. Spikes blood sugar. Pure filler.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We never use maltodextrin. It's a refined carb with no nutritional benefit, used to bulk up products cheaply. Whole food alternatives exist.",
+      "wattsPosition": "caution",
+      "wattsTake": "A safe but empty, fast-digesting carbohydrate used mainly as a carrier. Avoid in supplements; small amounts in food aren't a concern for healthy dogs.",
       "citations": [
         {
           "title": "FDA GRAS",
@@ -13682,8 +13682,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Traditional herb with mucilage similar to slippery elm. Soothes GI tract and urinary system. Research supports use for digestive and urinary inflammation. Quality depends on root source and extraction.",
-      "wattsPosition": "good",
-      "wattsTake": "Beneficial soothing herb for digestive and urinary health. Marshmallow root's mucilage coats and protects inflamed tissues. Good in formulas for sensitive stomachs or urinary support. Quality therapeutic ingredient.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A gentle, low-risk mucilage herb with human cough evidence and no dog studies. Neutral: fine as a minor ingredient; don't expect proven digestive effects.",
       "citations": [
         {
           "title": "Herbal Support in Pet Health",
@@ -14057,8 +14057,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Microcrystalline cellulose is purified, partially depolymerized cellulose - essentially refined wood pulp. It's completely indigestible and provides no nutritional value. It's used for texture, bulk, and as an anti-caking agent. While it's Generally Recognized As Safe (GRAS), it's pure filler with no nutrients. It's functionally identical to powdered cellulose - just processed slightly differently for different textures.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Microcrystalline cellulose is wood pulp filler disguised with a scientific name. It has zero nutritional value and is used purely to add bulk and texture cheaply. We view this as a low-quality ingredient that signals cost-cutting. Quality foods use whole food ingredients for fiber and texture. If you see MCC in the ingredient list, it's a red flag that the food is prioritizing profit margins over nutritional quality.",
+      "wattsPosition": "caution",
+      "wattsTake": "Safe, but it's a binder and filler, not nutrition. Normal in tablets; in chews and powders we prefer products without it. Better Dailies contains no glycerin or cellulose.",
       "citations": [],
       "whatItIsExpanded": {
         "compareToSimilar": [
@@ -15381,8 +15381,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Effective plant-based protein-digesting enzyme. Quality depends on activity units (PU - Papain Units). Works in a wider pH range than some digestive enzymes. Often combined with other enzymes for comprehensive digestive support. Derived from unripe papaya fruit.",
-      "wattsPosition": "good",
-      "wattsTake": "Reliable digestive enzyme particularly useful for protein-heavy diets. Plant-based and works effectively across different pH levels in the digestive tract. Look for products with stated activity units for quality assurance.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A safe papaya enzyme with no proven digestive benefit for healthy dogs, and it doesn't replace prescribed enzymes for EPI. Neutral: a harmless additive.",
       "citations": [
         {
           "title": "Plant-Based Digestive Enzymes",
@@ -15470,8 +15470,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Branded, researched ingredient with clinical studies in both humans and animals. Standardized for andrographolide content (typically 30%). More reliable than generic andrographis due to standardization and quality control. Used in premium joint and immune supplements.",
-      "wattsPosition": "good",
-      "wattsTake": "Premium branded ingredient with solid research backing for inflammation and immune support. Standardization ensures consistent potency. More expensive than generic herbs but quality and efficacy are verified. Good choice for joint supplements and immune formulas.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A standardized botanical with positive human joint data and good safety, but no dog joint trials yet. Neutral: human joint data, but no dog joint trials and a null study in diabetic dogs.",
       "citations": [
         {
           "title": "Andrographis Paniculata Research",
@@ -15867,8 +15867,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Indigestible filler with no nutritional value. Used to add bulk cheaply.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We never use peanut hulls. It's essentially ground-up peanut shells—indigestible filler.",
+      "wattsPosition": "caution",
+      "wattsTake": "A cheap, mostly insoluble filler fiber with no advantage over better-characterized sources. Caution: acceptable, but better fibers are available.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -16464,8 +16464,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Pork by-product meal is rendered protein from pork organs, bone, and tissues with no transparency about specific composition or proportions. Less common than poultry or beef by-products. Higher fat content than poultry equivalents may concern dogs with sensitive digestion. Generic terminology prevents quality assessment and signals cost prioritization over transparency.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Pork by-product meal is the least common of the major by-product ingredients, appearing primarily in budget formulas as supplemental protein. Like all generic by-products, the core issue is opacity - you don't know which organs and parts are included, their proportions, or quality. Pork organs can be nutritious, and rendering creates stable protein, but the vague terminology suggests manufacturers want flexibility to use whatever is cheapest without disclosure. The higher fat content compared to poultry by-products adds another variable that may affect digestion. Premium brands avoid pork by-product meal entirely. We recommend choosing foods with named protein sources that provide transparency about what you're feeding. The generic by-product term signals: 'we prioritize cost over transparency' - and transparency usually correlates with overall quality standards.",
+      "wattsPosition": "good",
+      "wattsTake": "A named, concentrated pork protein made safe from raw-pork pathogens by rendering. Neutral; check for cross-reactions in allergic dogs.",
       "citations": [
         {
           "title": "Understanding By-Products in Pet Food",
@@ -16762,8 +16762,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Named protein meal providing transparency. Pork is less common in dog food, making it useful for allergies to chicken/beef. Quality depends on rendering process and source consistency. Better than pork by-product meal.",
-      "wattsPosition": "neutral",
-      "wattsTake": "Acceptable named protein meal. Pork is less common, making it useful for allergic dogs. Named source (pork) is far better than generic 'meat meal' or 'by-products.' Quality varies by manufacturer.",
+      "wattsPosition": "good",
+      "wattsTake": "A named, concentrated pork protein made safe from raw-pork pathogens by rendering. Neutral; check for cross-reactions in allergic dogs.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -17077,8 +17077,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Pure refined starch. Spikes blood sugar. Zero nutritional value beyond calories.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We avoid refined starches. They're used to bulk up grain-free formulas cheaply but provide no nutritional benefit.",
+      "wattsPosition": "caution",
+      "wattsTake": "Digestible but nutrient-poor starch, common in grain-free foods. We rate it Caution, especially when it's doing the job animal protein should, not as a toxin.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -18011,8 +18011,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Quercetin is generally recognized as safe but has low bioavailability when consumed orally. Some supplements combine it with bromelain to improve absorption. Evidence for effectiveness in dogs is limited but promising for allergies and inflammation.",
-      "wattsPosition": "good",
-      "wattsTake": "Promising natural alternative to pharmaceutical antihistamines for dogs with allergies. Most effective when combined with absorption enhancers like bromelain or vitamin C. Generally safe with few side effects reported.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A low-risk plant antioxidant that dogs absorb poorly, with no proven allergy benefit. Neutral: fine as an ingredient; check with your vet if your dog takes medication.",
       "citations": [
         {
           "title": "Quercetin in Veterinary Medicine",
@@ -18195,8 +18195,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Well-researched medicinal mushroom with immune-modulating properties. Quality varies significantly based on growing conditions, extraction method, and beta-glucan content. Hot water extraction is necessary to access beneficial polysaccharides. Look for products with stated beta-glucan percentages.",
-      "wattsPosition": "good",
-      "wattsTake": "Premium immune support ingredient with strong traditional use and growing research backing. Particularly valuable for senior dogs or those with immune challenges. Quality and extraction method matter greatly—mycelium-on-grain is inferior to fruiting body extracts.",
+      "wattsPosition": "neutral",
+      "wattsTake": "Well tolerated, with early signs of immune effects at 15 mg/kg in healthy dogs. Neutral: one short study isn't strong evidence, and it isn't a cancer treatment.",
       "citations": [
         {
           "title": "Medicinal Mushrooms in Veterinary Medicine",
@@ -18505,8 +18505,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Rice hulls are the inedible, indigestible outer shell of rice kernels - essentially agricultural waste. They provide virtually no nutrition - no protein, fat, vitamins, or minerals. They're mostly silica and cellulose that passes through the digestive system unchanged. They add bulk and fiber, but it's the lowest possible quality fiber. This is pure filler with no nutritional value whatsoever.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Rice hulls are bottom-tier filler with zero nutritional value. This is industrial waste from rice processing being used to cheaply bulk up dog food. We view this as a major red flag - manufacturers using rice hulls are prioritizing cost savings over any semblance of quality. There are countless better fiber sources. If rice hulls appear in the ingredient list, we'd strongly recommend finding a better food. This ingredient has no place in quality pet nutrition.",
+      "wattsPosition": "caution",
+      "wattsTake": "A cheap, silica-rich husk fiber with no pet research and little nutritional value. Caution as a filler when alternatives exist; it isn't harmful.",
       "citations": [],
       "whatItIsExpanded": {
         "compareToSimilar": [
@@ -19774,8 +19774,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Traditional digestive remedy with mucilage that coats and soothes GI tract. Clinically used for IBD, colitis, digestive upset. Quality depends on bark sourcing and processing. Most effective as powder or extract.",
-      "wattsPosition": "good",
-      "wattsTake": "Excellent digestive support herb with real clinical use. Slippery elm's mucilage soothes inflamed gut lining. Particularly beneficial for dogs with IBD, colitis, or chronic digestive issues. Quality ingredient in therapeutic formulas.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A safe traditional herb with almost no clinical evidence in pets. Good on safety, but don't rely on it for ongoing digestive problems.",
       "citations": [
         {
           "title": "Herbal Digestive Support",
@@ -20319,8 +20319,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Agricultural waste product with minimal nutrition. Used as cheap filler.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We avoid soy hulls. Whole-food fiber sources are vastly superior.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A functional, well-tolerated fiber that dilutes calories. Neutral: a useful fiber, especially in weight-control foods.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -20571,8 +20571,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Highly processed with poor omega-6 to omega-3 ratio.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We avoid soybean oil. Better fat sources available with superior fatty acid profiles.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A nutritionally adequate plant oil with a reasonable omega ratio, but no EPA or DHA and higher oxidation risk. We prefer named animal fats with marine omega-3s.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -21215,8 +21215,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Pure refined starch with no fiber or micronutrients. Rapidly digested carbohydrate.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Another refined starch we avoid. Used to replace grains in 'grain-free' products but offers no nutritional advantage.",
+      "wattsPosition": "caution",
+      "wattsTake": "Digestible, safe starch, but it's nearly pure carbohydrate with almost no protein or micronutrients. We rate it Caution as a filler, especially high on the list, not as a toxin.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -21921,7 +21921,7 @@
       "nutritionValue": "high",
       "qualityNote": "Fresh turkey is an excellent lean protein source, making it particularly valuable for weight management and dogs requiring lower-fat diets. However, its 70-73% water content means it contributes less protein than its first-position listing suggests. Look for foods with multiple turkey sources (fresh + meal + fat) for genuinely turkey-focused nutrition.",
       "wattsPosition": "good",
-      "wattsTake": "Turkey is an outstanding lean protein that excels for weight management and serves as a potential chicken alternative, though cross-reactivity means it won't work for all chicken-allergic dogs. The key is understanding that 'turkey listed first' doesn't guarantee high turkey content after cooking - we look for multiple turkey sources in the first five ingredients plus 28%+ protein to ensure meaningful contribution, not just marketing positioning.",
+      "wattsTake": "A lean, high-quality protein. Good, but not a guaranteed safe alternative for chicken-allergic dogs.",
       "citations": [
         {
           "title": "Digestibility of poultry proteins in dogs",
@@ -22202,7 +22202,7 @@
       "nutritionValue": "high",
       "qualityNote": "Quality named meal - specific source (turkey) provides transparency. Higher protein concentration than fresh turkey due to moisture removal. Look for 'turkey meal' over generic 'poultry meal' for better quality assurance.",
       "wattsPosition": "good",
-      "wattsTake": "Quality named protein meal. Turkey meal is protein-rich and digestible. Named source (turkey) is far superior to vague 'poultry meal' or 'meat meal.' Good primary or secondary protein in quality formulas.",
+      "wattsTake": "A named, concentrated poultry protein. Good from a quality supplier, but not a substitute for chicken in allergic dogs.",
       "citations": [
         {
           "title": "AAFCO - What is in Pet Food (Poultry Meal Definition)",
@@ -23354,8 +23354,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Refined grain with minimal nutrition. Common allergen.",
-      "wattsPosition": "avoid",
-      "wattsTake": "We don't use wheat flour. Refined grain that's a common allergen with little nutritional value.",
+      "wattsPosition": "caution",
+      "wattsTake": "Digestible but low-value starch, and wheat is a common canine allergen. Fine for most dogs in small amounts; avoid it for wheat-allergic dogs and Irish Setters with gluten enteropathy.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -23453,8 +23453,8 @@
       ],
       "nutritionValue": "low",
       "qualityNote": "Isolated plant protein used to inflate protein numbers cheaply. Incomplete amino acid profile compared to meat. Major allergen for dogs. Used in low-quality foods to hit protein targets without meat. Red flag ingredient.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Major red flag - used to fake protein numbers. Wheat gluten is isolated wheat protein used to meet protein minimums without expensive meat. Major allergen. Incomplete amino acids. Indicator of low-quality formula cutting corners.",
+      "wattsPosition": "caution",
+      "wattsTake": "A digestible plant protein that helps stools in some dogs, but it raises protein numbers without animal protein, is a common allergen source, and has a contamination history. We rate it Caution for its role, not its safety.",
       "citations": [
         {
           "title": "AAFCO Official Publication",
@@ -23902,8 +23902,8 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Well-researched adaptogen with strong clinical backing in humans and growing veterinary interest. Quality depends on withanolide content (standardized to 5-10% is ideal) and root vs. leaf extract. Root extract is traditional and preferred. Particularly beneficial for anxious or stressed dogs.",
-      "wattsPosition": "good",
-      "wattsTake": "Premium adaptogenic herb with solid research for stress, anxiety, and vitality. Particularly valuable for anxious dogs or those with chronic stress. Look for standardized root extracts with stated withanolide content. Quality varies significantly—cheap products may be ineffective.",
+      "wattsPosition": "neutral",
+      "wattsTake": "An adaptogen with a small but positive placebo-controlled dog trial and a real human liver-injury signal. Neutral: worth watching, not proven; avoid with liver disease.",
       "citations": [
         {
           "title": "Ashwagandha in Veterinary Medicine",
@@ -25602,8 +25602,8 @@
       ],
       "nutritionValue": "none",
       "qualityNote": "Red 3 provides zero nutritional value and serves only cosmetic purposes for human perception. Dogs are not influenced by food color. Red 3 is the most controversial synthetic dye—it was banned in cosmetics in 1990 due to cancer concerns from animal studies showing thyroid tumors. However, it remains FDA-approved for food use. Several studies link it to behavioral changes and thyroid dysfunction. There is absolutely no legitimate reason to include Red 3 in dog food.",
-      "wattsPosition": "bad",
-      "wattsTake": "Red 3 is one of the worst ingredients you can find in dog food. Banned in cosmetics for cancer concerns but still allowed in food—that alone should raise red flags. Synthetic dyes serve zero purpose for dogs and exist only to fool human buyers. Red 3 specifically has concerning research on thyroid effects and behavioral changes. Any food containing Red 3 or other FD&C dyes signals a manufacturer prioritizing marketing over health. Avoid entirely and choose brands with no artificial colors or natural colorants like beet juice.",
+      "wattsPosition": "avoid",
+      "wattsTake": "A cosmetic dye that FDA has revoked for food use, effective 2027. Avoid: there's no reason to choose it, and US food use is being revoked.",
       "compareToSimilar": [
         {
           "ingredient": "red-40",
