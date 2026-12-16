@@ -475,12 +475,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/anchovy-meal/</loc>
-    <lastmod>2026-02-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/animal-digest/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -608,12 +602,6 @@
   </url>
   <url>
     <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/beef-spleen/</loc>
-    <lastmod>2026-02-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/beef-tallow/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
