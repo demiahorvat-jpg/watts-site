@@ -223,7 +223,7 @@
   "Oat Hulls": "oat-fiber",
   "Oatmeal": "oatmeal",
   "Oats": "oats",
-  "Oil of Rosemary": "oil-of-rosemary",
+  "Oil of Rosemary": "rosemary-extract",
   "Olive Oil": "olive-oil",
   "Omega-3 Fatty Acids": "omega-3-fatty-acids",
   "Oysters": "oysters",
@@ -236,7 +236,7 @@
   "Passionflower": "passionflower",
   "Pea Fiber": "pea-fiber",
   "Pea Flour": "pea-flour",
-  "Pea Hull Fiber": "pea-hull-fiber",
+  "Pea Hull Fiber": "pea-fiber",
   "Pea Protein": "pea-protein",
   "Pea Protein Concentrate": "pea-protein-concentrate",
   "Pea Starch": "pea-starch",
@@ -301,7 +301,7 @@
   "Sodium Alginate": "sodium-alginate",
   "Sodium Benzoate": "sodium-benzoate",
   "Sodium Hexametaphosphate": "sodium-hexametaphosphate",
-  "Sodium Propionate": "sodium-propionate",
+  "Sodium Propionate": "calcium-propionate",
   "Sodium Selenite": "sodium-selenite",
   "Sodium Tripolyphosphate": "sodium-tripolyphosphate",
   "Sorbic Acid": "potassium-sorbate",
@@ -393,5 +393,7 @@
   "Dried Egg": "egg",
   "Pork By Product Meal": "pork-meal",
   "Bacon Fat": "pork-fat",
-  "Distilled Vinegar": "apple-cider-vinegar"
+  "Distilled Vinegar": "apple-cider-vinegar",
+  "Rosemary Oil": "rosemary-extract",
+  "Pea Hulls": "pea-fiber"
 }
