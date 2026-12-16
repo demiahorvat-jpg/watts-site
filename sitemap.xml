@@ -775,12 +775,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/cellulase/</loc>
-    <lastmod>2026-02-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/cellulose/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -830,12 +824,6 @@
   </url>
   <url>
     <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/chicken-liver/</loc>
-    <lastmod>2026-02-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/chicken-liver-flavor/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1010,12 +998,6 @@
   </url>
   <url>
     <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/dl-methionine/</loc>
-    <lastmod>2026-02-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/dried-bacon-fat/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1952,12 +1934,6 @@
   </url>
   <url>
     <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/shiitake/</loc>
-    <lastmod>2026-02-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://learn.wattspet.com/ingredient-analyzer/ingredients/shrimp/</loc>
     <lastmod>2026-02-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
