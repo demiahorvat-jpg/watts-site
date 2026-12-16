@@ -1967,7 +1967,6 @@
     {
       "name": "Beef Meal",
       "aliases": [
-        "beef by-product meal",
         "dehydrated beef"
       ],
       "category": "protein",
@@ -5429,7 +5428,6 @@
     {
       "name": "Chicken Meal",
       "aliases": [
-        "chicken by-product meal",
         "dehydrated chicken",
         "chicken protein"
       ],
@@ -7343,7 +7341,8 @@
     {
       "name": "Corn Starch",
       "aliases": [
-        "modified corn starch"
+        "modified corn starch",
+        "cornstarch"
       ],
       "category": "carbohydrate",
       "whatItIs": "Corn starch is the purified starch of corn: 91.3 g carbohydrate, 0.26 g protein, and 0.9 g fiber per 100 g. Dogs digest cooked corn starch almost completely; starch digestibility exceeded 99% in an extruded corn-based diet. But corn produced faster glucose and insulin responses than sorghum or legumes, and corn starch carries none of corn's protein, fiber, or vitamins. We rate it Caution as a refined filler; it's safe, but it adds calories without other nutrition.",
@@ -8913,9 +8912,7 @@
     },
     {
       "name": "Duck Meal",
-      "aliases": [
-        "duck by-product meal"
-      ],
+      "aliases": [],
       "category": "protein",
       "whatItIs": "Duck meal is duck that has been cooked, had most fat and water removed, and been ground into a concentrated protein. Like other poultry meals, it's mostly protein once dried: a poultry meal in one analysis was 94% dry matter with about 67% protein on a dry basis. It's sold as a \"novel\" protein, but in lab tests 97% of dogs with chicken-specific IgE also recognized duck, so it may not suit chicken-allergic pets.",
       "whyUsed": [
@@ -12362,7 +12359,6 @@
     {
       "name": "Lamb Meal",
       "aliases": [
-        "lamb by-product meal",
         "dehydrated lamb"
       ],
       "category": "protein",
@@ -14358,7 +14354,9 @@
       "aliases": [
         "poultry by-products",
         "animal by-products",
-        "by-product meal"
+        "by-product meal",
+        "beef by-product meal",
+        "lamb by-product meal"
       ],
       "category": "protein",
       "whatItIs": "Meat by-products are the parts of slaughtered animals left after the cuts used for human food, such as organs and other tissues. AAFCO's position is that by-products can be safely used to provide nutrition, and raw by-products must be heat-treated before use in feed. Organs like liver, heart, and kidney are nutrient-dense. Our Avoid rating reflects the lack of transparency in a generic ingredient, not a finding that by-products are unsafe.",
@@ -18809,7 +18807,10 @@
       "name": "Poultry By-Product Meal",
       "aliases": [
         "poultry meal",
-        "chicken by-product meal"
+        "chicken by-product meal",
+        "chicken byproduct meal",
+        "turkey by-product meal",
+        "duck by-product meal"
       ],
       "category": "protein",
       "whatItIs": "Poultry By-Product Meal lacks transparency—you don't know which bird species (chicken, turkey, duck) or which parts are included. Premium brands use named meals (\"chicken meal\") instead for transparency. If the content were high-quality organs, manufacturers would name them specifically rather than hiding behind vague terminology.",
@@ -24774,9 +24775,7 @@
     },
     {
       "name": "Turkey Meal",
-      "aliases": [
-        "turkey by-product meal"
-      ],
+      "aliases": [],
       "category": "protein",
       "whatItIs": "Turkey meal is rendered turkey: tissue cooked to remove fat and water, then dried and ground into a concentrated protein. Because the water is gone, it supplies far more protein per gram than fresh turkey, which is 75.4% water. Rendering does reduce amino acid digestibility compared with gentler processing. Turkey shares allergens with chicken, so it isn't a safe swap for most chicken-allergic dogs. Good: a named, concentrated poultry protein, best from a supplier with good quality control.",
       "whyUsed": [

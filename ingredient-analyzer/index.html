@@ -1376,23 +1376,36 @@ main button.secondary {
 
       if (match) return match;
 
-      // Try partial match on name
-      match = ingredientsDB.find(ing =>
-        ing.name.toLowerCase().includes(lowerSearch) ||
-        lowerSearch.includes(ing.name.toLowerCase())
-      );
-
-      if (match) return match;
-
-      // Try partial match on aliases
-      match = ingredientsDB.find(ing =>
-        ing.aliases.some(alias =>
-          alias.toLowerCase().includes(lowerSearch) ||
-          lowerSearch.includes(alias.toLowerCase())
-        )
-      );
-
-      return match || null;
+      // Partial matches must be whole words (so "unicornium" or "acorn squash"
+      // never match "corn"). Ignore parenthetical notes like "(preserved with
+      // mixed tocopherols)" first. Prefer a known term found inside the label
+      // wording (earliest position, then longest); otherwise the shortest
+      // known term that contains the label wording.
+      const esc = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const wordAt = (hay, needle) => {
+        if (needle.length < 3) return -1;
+        const m = new RegExp('(^|[^a-z0-9])' + esc(needle) + '(?:e?s)?($|[^a-z0-9])').exec(hay);
+        return m ? m.index + m[1].length : -1;
+      };
+      const partial = (search) => {
+        let inside = null, insidePos = Infinity, insideLen = 0;
+        let around = null, aroundLen = Infinity;
+        for (const ing of ingredientsDB) {
+          const terms = [ing.name.toLowerCase(), ...ing.aliases.map(a => a.toLowerCase())];
+          for (const t of terms) {
+            const pos = wordAt(search, t);
+            if (pos >= 0 && (pos < insidePos || (pos === insidePos && t.length > insideLen))) {
+              inside = ing; insidePos = pos; insideLen = t.length;
+            }
+            if (wordAt(t, search) >= 0 && t.length < aroundLen) {
+              around = ing; aroundLen = t.length;
+            }
+          }
+        }
+        return inside || around;
+      };
+      const core = lowerSearch.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+      return (core && core !== lowerSearch && partial(core)) || partial(lowerSearch);
     }
 
     // Capitalize ingredient name properly
