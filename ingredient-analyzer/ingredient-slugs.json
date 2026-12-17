@@ -36,7 +36,7 @@
   "BHA": "bha",
   "BHT": "bht",
   "Bifidobacterium Animalis": "bifidobacterium-animalis",
-  "Bifidobacterium Lactis": "bifidobacterium-lactis",
+  "Bifidobacterium Lactis": "bifidobacterium-animalis",
   "Bioperine": "bioperine",
   "Biotin": "biotin",
   "Blue 2": "blue-2",
@@ -396,5 +396,7 @@
   "Distilled Vinegar": "apple-cider-vinegar",
   "Rosemary Oil": "rosemary-extract",
   "Pea Hulls": "pea-fiber",
-  "Butternut Squash": "butternut-squash"
+  "Butternut Squash": "butternut-squash",
+  "B. lactis": "bifidobacterium-animalis",
+  "Bifidobacterium animalis subsp. lactis": "bifidobacterium-animalis"
 }
