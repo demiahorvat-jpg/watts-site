@@ -14582,23 +14582,61 @@
         "trimagnesium citrate"
       ],
       "category": "mineral",
-      "whatItIs": "Magnesium Citrate Premium magnesium form that's better absorbed and gentler on digestion than cheaper magnesium oxide. Supports over 300 enzymatic reactions including muscle function, bone development, and heart health.",
+      "whatItIs": "Magnesium citrate is magnesium bound to citric acid. It dissolves far better than magnesium oxide and was better absorbed in human studies. AAFCO's minimum for dogs is 0.06% of diet dry matter; for cats it's 0.08% for growth and 0.04% for adults. Magnesium is also part of struvite, the most common bladder stone in dogs, so the amount matters more than the form. Good: a well-absorbed way to meet a real requirement.",
       "whyUsed": [
-        "Highly absorbable magnesium source",
-        "Essential for muscle and nerve function",
-        "Required for energy metabolism",
-        "Supports bone health and enzyme activity",
-        "Gentler on digestive system than oxide forms"
+        "Meeting AAFCO magnesium minimums for dogs and cats",
+        "Better absorption than magnesium oxide",
+        "Supplements marketed for muscle function or calm"
       ],
       "nutritionValue": "high",
-      "qualityNote": "When evaluating magnesium citrate in dog products, it's important to understand chelated versus inorganic forms, bioavailability, and balanced ratios with other minerals. Magnesium citrate is more bioavailable than magnesium oxide but also more laxative at high doses — in pet food it's typically at levels well below the laxative threshold, and the improved absorption means less total mineral needs to be included to meet requirements.",
+      "qualityNote": "Most complete foods meet magnesium needs from their ingredients and premix, so the form is a detail rather than a deciding factor. Two things matter more. First, magnesium is a component of struvite (magnesium ammonium phosphate), the most common bladder stone in dogs, though most canine struvite stones are driven by urinary infection.",
       "wattsPosition": "good",
-      "wattsTake": "Magnesium citrate is a premium, bioavailable form of essential magnesium. We love seeing chelated mineral forms - they indicate manufacturers are prioritizing absorption and efficacy over cost savings. Magnesium is critical for muscle function, energy production, and hundreds of enzymatic processes. The citrate form ensures better absorption and utilization. This is the kind of formulation detail that separates quality foods from cheap alternatives.",
+      "wattsTake": "A well-absorbed form of an essential mineral; useful for meeting requirements, but the total amount matters more than the form. Good.",
       "citations": [
         {
           "title": "Lindberg et al., 1990",
           "url": "https://pubmed.ncbi.nlm.nih.gov/2407766/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Werner et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32162607/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Palma et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23677867/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ranade & Somberg, 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11550076/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Tefft et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32705911/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Dhupa & Proulx, 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9597716/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -18342,28 +18380,66 @@
         "yellow pea fiber"
       ],
       "category": "fiber",
-      "whatItIs": "Pea Fiber Processing by-product that adds bulk without nutrition. Acceptable in weight management formulas for low-calorie satiety, but high placement in regular foods suggests cost-cutting over quality. Better fiber sources like beet pulp provide prebiotic benefits pea fiber lacks.",
+      "whatItIs": "Pea fiber is the fibrous part of peas, mostly from the hulls, left after the protein and starch are separated. It's used as a low-calorie fiber source and bulking agent. In a lab test using dog fecal bacteria, pea fiber fermented to a similar extent as fruit pomaces and produced a relatively high share of butyrate. Peas are part of the FDA's heart-disease (DCM) investigation, but in an 18-month study, healthy dogs eating a grain-inclusive food with peas and pea fiber had no clinically significant heart changes. Neutral.",
       "whyUsed": [
-        "Adds dietary fiber for digestive health",
-        "Promotes healthy stool formation",
-        "Low-calorie bulking agent for weight management foods",
-        "May help with anal gland expression",
-        "Grain-free fiber alternative"
+        "Dietary fiber for stool formation",
+        "Calorie dilution in weight-management foods; fermentable fiber tended to reduce voluntary food intake in dogs",
+        "A grain-free fiber source from the same crop as pea protein and starch"
       ],
       "nutritionValue": "low",
-      "qualityNote": "When evaluating pea fiber in dog products, it's important to understand soluble versus insoluble fiber, digestive health benefits, and stool quality. Pea fiber contains both soluble and insoluble fractions — it's one of the more balanced plant fibers for simultaneously supporting stool consistency and gut microbiome activity. However, pea-derived ingredients are under ongoing DCM research scrutiny, and label position is worth noting for cardiac-risk dogs.",
+      "qualityNote": "Pea fiber itself is a low-risk ingredient. The question is what it signals: a food with pea protein, pea starch, and pea fiber can have a large total share of pulses even if no single pea ingredient is first. Since 2018, FDA has investigated heart disease (DCM) reports in dogs eating diets with a high proportion of peas, lentils, other pulses, or potatoes; in reported cases, 93% of products contained peas and/or lentils.",
       "wattsPosition": "neutral",
-      "wattsTake": "Functional fiber ingredient that serves a purpose in weight management and digestive health. Not harmful but adds bulk without much nutrition. Typical of grain-free formulas replacing traditional fiber sources. Moderate amounts are fine; excessive amounts reduce food's nutritional density.",
+      "wattsTake": "A low-calorie fiber that ferments reasonably well; the concern is the total pea content of a food, not pea fiber on its own. Neutral.",
       "citations": [
-        {
-          "title": "Source",
-          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
-          "publisher": "FDA"
-        },
         {
           "title": "Holt et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36943140/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
+          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
+          "publisher": "FDA"
+        },
+        {
+          "title": "Morris et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40642821/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, split peas",
+          "url": "https://fdc.nal.usda.gov/food-details/172428/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Bosch et al., 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19144213/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mansilla et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30615118/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quilliam et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37228111/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Bokshowan et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37565080/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -18442,28 +18518,66 @@
         "pea hull"
       ],
       "category": "fiber",
-      "whatItIs": "Pea Fiber Processing by-product that adds bulk without nutrition. Acceptable in weight management formulas for low-calorie satiety, but high placement in regular foods suggests cost-cutting over quality. Better fiber sources like beet pulp provide prebiotic benefits pea fiber lacks.",
+      "whatItIs": "Pea fiber is the fibrous part of peas, mostly from the hulls, left after the protein and starch are separated. It's used as a low-calorie fiber source and bulking agent. In a lab test using dog fecal bacteria, pea fiber fermented to a similar extent as fruit pomaces and produced a relatively high share of butyrate. Peas are part of the FDA's heart-disease (DCM) investigation, but in an 18-month study, healthy dogs eating a grain-inclusive food with peas and pea fiber had no clinically significant heart changes. Neutral.",
       "whyUsed": [
-        "Adds dietary fiber for digestive health",
-        "Promotes healthy stool formation",
-        "Low-calorie bulking agent for weight management foods",
-        "May help with anal gland expression",
-        "Grain-free fiber alternative"
+        "Dietary fiber for stool formation",
+        "Calorie dilution in weight-management foods; fermentable fiber tended to reduce voluntary food intake in dogs",
+        "A grain-free fiber source from the same crop as pea protein and starch"
       ],
       "nutritionValue": "low",
-      "qualityNote": "When evaluating pea fiber in dog products, it's important to understand soluble versus insoluble fiber, digestive health benefits, and stool quality. Pea fiber contains both soluble and insoluble fractions — it's one of the more balanced plant fibers for simultaneously supporting stool consistency and gut microbiome activity. However, pea-derived ingredients are under ongoing DCM research scrutiny, and label position is worth noting for cardiac-risk dogs.",
+      "qualityNote": "Pea fiber itself is a low-risk ingredient. The question is what it signals: a food with pea protein, pea starch, and pea fiber can have a large total share of pulses even if no single pea ingredient is first. Since 2018, FDA has investigated heart disease (DCM) reports in dogs eating diets with a high proportion of peas, lentils, other pulses, or potatoes; in reported cases, 93% of products contained peas and/or lentils.",
       "wattsPosition": "neutral",
-      "wattsTake": "Functional fiber ingredient that serves a purpose in weight management and digestive health. Not harmful but adds bulk without much nutrition. Typical of grain-free formulas replacing traditional fiber sources. Moderate amounts are fine; excessive amounts reduce food's nutritional density.",
+      "wattsTake": "A low-calorie fiber that ferments reasonably well; the concern is the total pea content of a food, not pea fiber on its own. Neutral.",
       "citations": [
-        {
-          "title": "Source",
-          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
-          "publisher": "FDA"
-        },
         {
           "title": "Holt et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36943140/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
+          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
+          "publisher": "FDA"
+        },
+        {
+          "title": "Morris et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40642821/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, split peas",
+          "url": "https://fdc.nal.usda.gov/food-details/172428/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Bosch et al., 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19144213/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mansilla et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30615118/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quilliam et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37228111/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Bokshowan et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37565080/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -18476,19 +18590,102 @@
         "yellow pea protein"
       ],
       "category": "protein",
-      "whatItIs": "Pea Protein is a major red flag when used as a primary protein source (top 5 ingredients). It's significantly cheaper than meat and lacks essential amino acids like methionine and taurine. Linked to FDA's DCM investigation in grain-free diets. Look for multiple animal proteins before pea protein on ingredient lists.",
+      "whatItIs": "Pea protein is a protein concentrate separated from peas. In digestibility tests, pea protein concentrate's essential amino acids were 88-96% digestible, but methionine was its first limiting amino acid for dogs, so it needs other proteins alongside it. Pea protein lets a food reach a high protein percentage with less meat. Peas appear in most diets in FDA's heart-disease (DCM) reports, and short-term studies found pulse-based diets lowered amino acid digestibility in dogs, while an 18-month study of complete foods with peas found no clinically significant heart changes. Caution.",
       "whyUsed": [
-        "Pea protein appears in dog food primarily to boost crude protein percentage economically without using expensive meat."
+        "Raising the protein percentage on the guaranteed analysis without more meat",
+        "Grain-free formulas that avoid wheat gluten and corn gluten",
+        "Novel or limited-ingredient diets that avoid common animal proteins",
+        "Lower cost per unit of protein than most meat ingredients"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Pea protein signals economical formulation and protein manipulation. It's major red flag when used as primary protein (top 5 ingredients) instead of meat. Pea protein in lower positions (8-12) as supplementary boost is acceptable with adequate meat protein.",
+      "qualityNote": "Pea protein isn't a poor-quality protein on its own; it's digestible but low in methionine, so it works when combined with animal proteins or added methionine. The concern is how it's used. A food can list meat first and still get a large share of its protein from pea protein and other pea fractions, and the guaranteed analysis shows only crude protein, not where it comes from.",
       "wattsPosition": "caution",
-      "wattsTake": "Useful as a supplementary protein but concerning as a primary protein source. FDA investigation into grain-free, legume-heavy diets and DCM includes pea protein. Dogs are carnivores and thrive on animal proteins—pea protein should enhance, not replace them.",
+      "wattsTake": "A digestible but methionine-limited plant protein that's fine as a minor ingredient; be cautious when it props up the protein number in a pulse-heavy food. Caution.",
       "citations": [
         {
-          "title": "Source",
+          "title": "Reilly et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32832856/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
           "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
           "publisher": "FDA"
+        },
+        {
+          "title": "Quilliam et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34026892/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Morris et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40642821/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, split peas",
+          "url": "https://fdc.nal.usda.gov/food-details/172428/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Oba et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37422915/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Guillin et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32713356/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mansilla et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30615118/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, chicken breast",
+          "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "Crosbie et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39252579/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quilliam et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37228111/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Pezzali et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31943028/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Freid et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33345431/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "McCauley et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32542359/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Jiménez-Munoz et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36099815/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -18500,22 +18697,92 @@
         "yellow pea flour"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Pea Starch Refined carbohydrate stripped of fiber, protein, and nutrients from whole peas. Essentially empty calories used as kibble binder. Budget alternative to whole peas—its presence suggests cost optimization over nutritional optimization. Part of FDA's DCM investigation in legume-heavy diets.",
+      "whatItIs": "Pea starch is the starch fraction separated from peas, used as the main carbohydrate and binder in many grain-free kibbles. In dogs, diets based on pea starch sources produced a slower, later blood-sugar rise than rice or corn diets, though overall digestibility was lower. In 20-day studies, pea starch diets lowered triglycerides, cholesterol, and leptin compared with a corn diet. Pea starch adds energy but little else, and it's part of the pulse content FDA has examined in its heart-disease (DCM) investigation. Caution, like other refined starches.",
       "whyUsed": [
-        "Grain-free carbohydrate alternative (appeals to grain-free market, unlike corn starch)",
-        "Binds ingredients in grain-free kibble during extrusion, similar to potato starch and tapioca starch",
-        "Gelatinization properties at 145-155°F make it effective for binding during kibble production",
-        "Allows manufacturers to fractionate peas into pea protein, pea starch, and pea fiber for separate ingredient listing"
+        "Binding in extrusion: kibble needs starch to expand and hold its shape",
+        "Grain-free positioning in place of corn, wheat, or rice",
+        "Balancing a formula: researchers used pea starch to equalize energy and protein across test diets",
+        "Use of the whole pea crop after protein and fiber are separated"
       ],
       "nutritionValue": "low",
-      "qualityNote": "When evaluating pea starch in dog products, it's important to understand digestibility, glycemic index, fiber content, and grain-free alternatives. Pea starch is a refined carbohydrate with much higher glycemic impact than whole peas — the fiber and protein that moderate the glycemic response of intact legumes are removed during starch extraction, leaving primarily rapidly digestible glucose chains with minimal nutritional complexity.",
+      "qualityNote": "Pea starch is energy without much protein, vitamins, or minerals. Dogs choosing their own diets picked only about 7% of energy from carbohydrate, so a kibble built on pea starch, pea protein, and pea fiber is far from what dogs select. Splitting peas into fractions also means each pea ingredient sits lower on the label than whole peas would.",
       "wattsPosition": "caution",
-      "wattsTake": "Common filler in grain-free foods. Provides bulk but minimal nutrition. Whole peas would be better; pea starch is just cheap carbohydrate.",
+      "wattsTake": "A refined starch with a gentler blood-sugar profile than cereal starches, but little nutrition, often part of pulse-heavy formulas. Caution.",
       "citations": [
         {
-          "title": "Source",
+          "title": "Carciofi et al., 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18477314/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Curso-Almeida et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40552080/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
           "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
           "publisher": "FDA"
+        },
+        {
+          "title": "USDA, split peas",
+          "url": "https://fdc.nal.usda.gov/food-details/172428/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Curso-Almeida et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38375687/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quilliam et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34026892/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Singh et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36972833/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Hewson-Hughes et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23243377/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "Mansilla et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30615118/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quilliam et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37228111/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Morris et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40642821/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Teixeira et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30132436/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Teixeira et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31900155/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -23169,6 +23436,21 @@
           "title": "EFSA, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39421729/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Osborne et al., 1981",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/6268585/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mendoza-López et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34285795/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Jugdaohsingh et al., 2002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11976163/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -26551,21 +26833,71 @@
         "vitamin A supplement"
       ],
       "category": "vitamin",
-      "whatItIs": "Vitamin A Supplement is essential, but CATS convert very little beta-carotene to vitamin A, unlike dogs—they need preformed vitamin A from animal sources. Dogs can convert beta-carotene into vitamin A and can meet their needs this way. Complete foods for both species include added vitamin A.",
+      "whatItIs": "Vitamin A supplement means preformed vitamin A, usually retinyl acetate or palmitate, added to meet a required nutrient. AAFCO sets 5,000 IU/kg minimum and 250,000 IU/kg maximum for dog food (dry matter), and 3,332-6,668 IU/kg minimum and 333,300 IU/kg maximum for cat food. Dogs can make some vitamin A from beta-carotene, but cats convert too little to meet their needs and require preformed vitamin A. In puppies, intakes up to 100,000 IU per 1,000 kcal caused no harm over a year. Good.",
       "whyUsed": [
-        "Essential vitamin supplementation",
-        "Vision and immune support",
-        "Required nutrient"
+        "Meeting AAFCO minimums for dogs and cats",
+        "Covering processing losses during extrusion and storage",
+        "Cats' need for preformed vitamin A"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Vitamin A quality is consistent across synthetic forms (retinyl acetate, retinyl palmitate)—both provide identical biological activity. What matters is dosing: AAFCO requires 5,000 IU/kg minimum, with upper limits at 250,000 IU/kg. Most foods target 15,000-30,000 IU/kg.",
+      "qualityNote": "The form matters little; the dose matters a lot. AAFCO's dog range is wide, from 5,000 to 250,000 IU/kg of dry matter, and the cat maximum is 333,300 IU/kg. A study in growing Labrador Retrievers and Miniature Schnauzers found no effect on growth, blood chemistry, or bone markers at 5,000 to 100,000 IU per 1,000 kcal from weaning to one year, and proposed 100,000 IU per 1,000 kcal as a safe upper limit for puppy food.",
       "wattsPosition": "good",
-      "wattsTake": "Necessary vitamin supplementation in complete foods.",
+      "wattsTake": "An essential vitamin with a wide safe range in commercial foods; the real risk is excess from liver-heavy home diets, especially for cats. Good.",
       "citations": [
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Green et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21797934/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Morris et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22370147/",
+          "publisher": "PubMed"
+        },
         {
           "title": "Riaz et al., 2009",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19234945/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Chew et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10867051/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, beef liver",
+          "url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, raw chicken liver",
+          "url": "https://fdc.nal.usda.gov/food-details/171060/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Goldman, 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1639706/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Raila et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11129798/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -26578,21 +26910,71 @@
         "vitamin a"
       ],
       "category": "vitamin",
-      "whatItIs": "Vitamin A Supplement is essential, but CATS convert very little beta-carotene to vitamin A, unlike dogs—they need preformed vitamin A from animal sources. Dogs can convert beta-carotene into vitamin A and can meet their needs this way. Complete foods for both species include added vitamin A.",
+      "whatItIs": "Vitamin A supplement means preformed vitamin A, usually retinyl acetate or palmitate, added to meet a required nutrient. AAFCO sets 5,000 IU/kg minimum and 250,000 IU/kg maximum for dog food (dry matter), and 3,332-6,668 IU/kg minimum and 333,300 IU/kg maximum for cat food. Dogs can make some vitamin A from beta-carotene, but cats convert too little to meet their needs and require preformed vitamin A. In puppies, intakes up to 100,000 IU per 1,000 kcal caused no harm over a year. Good.",
       "whyUsed": [
-        "Essential vitamin supplementation",
-        "Vision and immune support",
-        "Required nutrient"
+        "Meeting AAFCO minimums for dogs and cats",
+        "Covering processing losses during extrusion and storage",
+        "Cats' need for preformed vitamin A"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Vitamin A quality is consistent across synthetic forms (retinyl acetate, retinyl palmitate)—both provide identical biological activity. What matters is dosing: AAFCO requires 5,000 IU/kg minimum, with upper limits at 250,000 IU/kg. Most foods target 15,000-30,000 IU/kg.",
+      "qualityNote": "The form matters little; the dose matters a lot. AAFCO's dog range is wide, from 5,000 to 250,000 IU/kg of dry matter, and the cat maximum is 333,300 IU/kg. A study in growing Labrador Retrievers and Miniature Schnauzers found no effect on growth, blood chemistry, or bone markers at 5,000 to 100,000 IU per 1,000 kcal from weaning to one year, and proposed 100,000 IU per 1,000 kcal as a safe upper limit for puppy food.",
       "wattsPosition": "good",
-      "wattsTake": "Necessary vitamin supplementation in complete foods.",
+      "wattsTake": "An essential vitamin with a wide safe range in commercial foods; the real risk is excess from liver-heavy home diets, especially for cats. Good.",
       "citations": [
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Green et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21797934/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Morris et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22370147/",
+          "publisher": "PubMed"
+        },
         {
           "title": "Riaz et al., 2009",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19234945/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Chew et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10867051/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, beef liver",
+          "url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, raw chicken liver",
+          "url": "https://fdc.nal.usda.gov/food-details/171060/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Goldman, 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1639706/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Raila et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11129798/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -26755,18 +27137,37 @@
         "vitamin D"
       ],
       "category": "vitamin",
-      "whatItIs": "Vitamin D3 (cholecalciferol) is essential for calcium absorption in dogs and cats. Unlike humans, neither species can make vitamin D from sunlight—they must get it from food. Cats especially need D3 rather than D2, which they metabolize poorly.",
+      "whatItIs": "Vitamin D3 (cholecalciferol) is the form of vitamin D added to most pet foods. Dogs and cats make little vitamin D in their skin, and in dogs fed the same diet for a year, vitamin D status didn't follow the seasons, pointing to diet as the main source. AAFCO sets 500-3,000 IU/kg for dog food and a 280 IU/kg minimum for cat food. Too much is dangerous: formulation errors have caused vitamin D poisoning and recalls. Good: essential, as long as the dose is right.",
       "whyUsed": [
-        "Neither species can make enough vitamin D from sunlight",
-        "Essential for calcium and phosphorus absorption",
-        "Required for bone health and immune function",
-        "Processing destroys natural vitamin D in ingredients"
+        "Dogs and cats depend on dietary vitamin D",
+        "Meeting AAFCO's minimum without exceeding its maximum",
+        "Calcium and bone metabolism, especially for growth"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Deficiency is rare with complete commercial foods but can occur with homemade or all-meat diets. Signs to watch for:",
+      "qualityNote": "Deficiency is rare in pets eating complete commercial foods. It's a risk with home-made or all-meat diets that aren't balanced, and shows up as bone problems in growing animals. Because dogs can't make up the shortfall from sunlight, a home-cooked diet needs a properly formulated supplement.",
       "wattsPosition": "good",
-      "wattsTake": "Essential vitamin that must come from food for both dogs and cats. Always verify cat food uses D3, not D2.",
+      "wattsTake": "An essential vitamin dogs and cats must get from food, with a narrow safe range in dogs; good when the food is tested and accurate. Good.",
       "citations": [
+        {
+          "title": "How et al., 1994",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7843559/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Hurst et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32432371/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
         {
           "title": "Mellanby et al., 2005",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16035450/",
@@ -26776,6 +27177,26 @@
           "title": "de Brito Galvão et al., 2020",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7761812/",
           "publisher": "pmc.ncbi.nlm.nih.gov"
+        },
+        {
+          "title": "USDA, raw Atlantic herring",
+          "url": "https://fdc.nal.usda.gov/food-details/175116/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Morris, 2002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15379909/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Bischoff & Rumbeiha, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22381176/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -26787,28 +27208,66 @@
         "alpha-tocopherol acetate"
       ],
       "category": "vitamin",
-      "whatItIs": "Vitamin E Supplement protects cell membranes from oxidation. Look for 'd-alpha' (natural, 100% bioactive) vs 'dl-alpha' (synthetic, ~50% bioactive). Natural costs 3-4x more but works twice as well. Also preserves fats in kibble, preventing rancidity. Higher-fat diets need more vitamin E.",
+      "whatItIs": "Vitamin E supplement is added vitamin E, usually alpha-tocopheryl acetate, that protects cell membranes and dietary fats from oxidation. AAFCO sets a 50 IU/kg minimum for dog food and asks for more when a diet is high in polyunsaturated fat; cat food needs 40 IU/kg plus 10 IU per gram of fish oil per kg. Natural vitamin E has about 1.36 times the activity of synthetic. Extra vitamin E didn't help dogs with osteoarthritis in a placebo-controlled trial. Good: an essential nutrient.",
       "whyUsed": [
-        "Antioxidant protection for cell membranes",
-        "Cell membrane integrity",
-        "Immune support",
-        "Protects against oxidative damage from dietary fats",
-        "Supports skin and coat health"
+        "Meeting AAFCO minimums for dogs and cats",
+        "Matching fat content: diets rich in polyunsaturated fats or fish oil need more",
+        "Covering processing losses"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Natural vitamin E (d-alpha-tocopherol or mixed tocopherols) is 1.36x more bioavailable than synthetic (dl-alpha-tocopheryl acetate). The \"d\" prefix indicates natural; \"dl\" indicates synthetic. For high-fat or omega-3-rich foods, verify vitamin E levels are adequate (200-400 IU/kg) to prevent fat oxidation.",
+      "qualityNote": "The question isn't whether a food has vitamin E; every complete food does. It's whether there's enough for the fat it contains, especially fish oil, which is prone to oxidation. In young dogs whose diet was supplemented with 7 g of menhaden fish oil for 12 weeks, the authors concluded standard vitamin E levels were enough, since adding more didn't change oxidation markers.",
       "wattsPosition": "good",
-      "wattsTake": "Essential antioxidant. Natural vitamin E is superior to synthetic forms.",
+      "wattsTake": "A required antioxidant vitamin that scales with dietary fat; important in every complete food, but extra supplements haven't shown benefits in healthy dogs. Good.",
       "citations": [
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
         {
           "title": "Lodge, 2005",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16008106/",
           "publisher": "PubMed"
         },
         {
+          "title": "Gordon et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37522795/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Riaz et al., 2009",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19234945/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Lenox & Bauer, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323770/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "LeBlanc et al., 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16550494/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Plevnik Kapun et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323961/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "McLellan et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22831287/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -26820,28 +27279,66 @@
         "d-alpha tocopheryl acid succinate"
       ],
       "category": "vitamin",
-      "whatItIs": "Vitamin E Supplement protects cell membranes from oxidation. Look for 'd-alpha' (natural, 100% bioactive) vs 'dl-alpha' (synthetic, ~50% bioactive). Natural costs 3-4x more but works twice as well. Also preserves fats in kibble, preventing rancidity. Higher-fat diets need more vitamin E.",
+      "whatItIs": "Vitamin E supplement is added vitamin E, usually alpha-tocopheryl acetate, that protects cell membranes and dietary fats from oxidation. AAFCO sets a 50 IU/kg minimum for dog food and asks for more when a diet is high in polyunsaturated fat; cat food needs 40 IU/kg plus 10 IU per gram of fish oil per kg. Natural vitamin E has about 1.36 times the activity of synthetic. Extra vitamin E didn't help dogs with osteoarthritis in a placebo-controlled trial. Good: an essential nutrient.",
       "whyUsed": [
-        "Antioxidant protection for cell membranes",
-        "Cell membrane integrity",
-        "Immune support",
-        "Protects against oxidative damage from dietary fats",
-        "Supports skin and coat health"
+        "Meeting AAFCO minimums for dogs and cats",
+        "Matching fat content: diets rich in polyunsaturated fats or fish oil need more",
+        "Covering processing losses"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Natural vitamin E (d-alpha-tocopherol or mixed tocopherols) is 1.36x more bioavailable than synthetic (dl-alpha-tocopheryl acetate). The \"d\" prefix indicates natural; \"dl\" indicates synthetic. For high-fat or omega-3-rich foods, verify vitamin E levels are adequate (200-400 IU/kg) to prevent fat oxidation.",
+      "qualityNote": "The question isn't whether a food has vitamin E; every complete food does. It's whether there's enough for the fat it contains, especially fish oil, which is prone to oxidation. In young dogs whose diet was supplemented with 7 g of menhaden fish oil for 12 weeks, the authors concluded standard vitamin E levels were enough, since adding more didn't change oxidation markers.",
       "wattsPosition": "good",
-      "wattsTake": "Essential antioxidant. Natural vitamin E is superior to synthetic forms.",
+      "wattsTake": "A required antioxidant vitamin that scales with dietary fat; important in every complete food, but extra supplements haven't shown benefits in healthy dogs. Good.",
       "citations": [
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
         {
           "title": "Lodge, 2005",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16008106/",
           "publisher": "PubMed"
         },
         {
+          "title": "Gordon et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37522795/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Riaz et al., 2009",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19234945/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Lenox & Bauer, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323770/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "LeBlanc et al., 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16550494/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Plevnik Kapun et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323961/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "McLellan et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22831287/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -26853,28 +27350,66 @@
         "dl-alpha tocopherol"
       ],
       "category": "vitamin",
-      "whatItIs": "Vitamin E Supplement protects cell membranes from oxidation. Look for 'd-alpha' (natural, 100% bioactive) vs 'dl-alpha' (synthetic, ~50% bioactive). Natural costs 3-4x more but works twice as well. Also preserves fats in kibble, preventing rancidity. Higher-fat diets need more vitamin E.",
+      "whatItIs": "Vitamin E supplement is added vitamin E, usually alpha-tocopheryl acetate, that protects cell membranes and dietary fats from oxidation. AAFCO sets a 50 IU/kg minimum for dog food and asks for more when a diet is high in polyunsaturated fat; cat food needs 40 IU/kg plus 10 IU per gram of fish oil per kg. Natural vitamin E has about 1.36 times the activity of synthetic. Extra vitamin E didn't help dogs with osteoarthritis in a placebo-controlled trial. Good: an essential nutrient.",
       "whyUsed": [
-        "Antioxidant protection for cell membranes",
-        "Cell membrane integrity",
-        "Immune support",
-        "Protects against oxidative damage from dietary fats",
-        "Supports skin and coat health"
+        "Meeting AAFCO minimums for dogs and cats",
+        "Matching fat content: diets rich in polyunsaturated fats or fish oil need more",
+        "Covering processing losses"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Natural vitamin E (d-alpha-tocopherol or mixed tocopherols) is 1.36x more bioavailable than synthetic (dl-alpha-tocopheryl acetate). The \"d\" prefix indicates natural; \"dl\" indicates synthetic. For high-fat or omega-3-rich foods, verify vitamin E levels are adequate (200-400 IU/kg) to prevent fat oxidation.",
+      "qualityNote": "The question isn't whether a food has vitamin E; every complete food does. It's whether there's enough for the fat it contains, especially fish oil, which is prone to oxidation. In young dogs whose diet was supplemented with 7 g of menhaden fish oil for 12 weeks, the authors concluded standard vitamin E levels were enough, since adding more didn't change oxidation markers.",
       "wattsPosition": "good",
-      "wattsTake": "Essential antioxidant. Natural vitamin E is superior to synthetic forms.",
+      "wattsTake": "A required antioxidant vitamin that scales with dietary fat; important in every complete food, but extra supplements haven't shown benefits in healthy dogs. Good.",
       "citations": [
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
         {
           "title": "Lodge, 2005",
           "url": "https://pubmed.ncbi.nlm.nih.gov/16008106/",
           "publisher": "PubMed"
         },
         {
+          "title": "Gordon et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37522795/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Riaz et al., 2009",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19234945/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Lenox & Bauer, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323770/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "LeBlanc et al., 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16550494/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Plevnik Kapun et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323961/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "McLellan et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22831287/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -27048,21 +27583,97 @@
         "whole grain wheat"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Wheat Whole wheat grains. Common grain allergen for dogs.",
+      "whatItIs": "Wheat is a cereal grain; \"ground wheat\" or \"whole wheat\" on a label means the whole kernel, with 12.6 g protein and 12.2 g fiber per 100 g. Dogs carry extra copies of starch-digesting genes and digest cooked starch well. Wheat is among the more commonly reported food allergens in dogs, though beef, dairy, and chicken are reported more often, and Irish Setters can inherit a wheat-sensitive enteropathy. Like other cereals, wheat can carry mycotoxins, so quality control matters. Caution: a filler-level carbohydrate that some dogs can't tolerate.",
       "whyUsed": [
-        "Carbohydrate source",
-        "Fiber content",
-        "Cheap and available"
+        "Digestible carbohydrate once cooked",
+        "Binding: gluten and starch hold kibble and treats together",
+        "Fiber and minerals from the bran and germ",
+        "Low cost"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Wheat is one of the most common food allergens in dogs and appears primarily in budget formulas. It contains gluten that can trigger sensitivities and provides less nutritional value than animal proteins or alternative carbohydrates.",
+      "qualityNote": "Most dogs handle wheat fine. Dogs have more copies of the amylase gene than wolves, and starch digestibility exceeded 98% for every starch tested in extruded diets. Still, dogs choosing their own diet picked only about 7% of energy from carbohydrate, so wheat is an energy source rather than a nutritional highlight.",
       "wattsPosition": "caution",
-      "wattsTake": "Wheat is one of the more commonly reported food allergens in dogs, along with beef, dairy, and chicken. For dogs without a wheat allergy it's a usable energy source; the caution is about wheat-heavy formulas and wheat gluten used to raise protein cheaply.",
+      "wattsTake": "A digestible grain that most dogs tolerate, with more fiber as whole wheat, but a known allergen for some and a mycotoxin risk without good controls. Caution.",
       "citations": [
+        {
+          "title": "USDA, hard red winter wheat",
+          "url": "https://fdc.nal.usda.gov/food-details/168890/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Axelsson et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23354050/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Carciofi et al., 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18477314/",
+          "publisher": "PubMed"
+        },
         {
           "title": "Mueller et al., 2016",
           "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Garden et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10772115/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Böhm et al., 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23605379/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, white all-purpose flour",
+          "url": "https://fdc.nal.usda.gov/food-details/168894/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, brown rice",
+          "url": "https://fdc.nal.usda.gov/food-details/169703/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Hewson-Hughes et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23243377/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Bryan & Frank, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26310322/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Hall & Batt, 1990",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2389896/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Yang et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37105098/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Freid et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33345431/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -28471,21 +29082,56 @@
         "yucca"
       ],
       "category": "additive",
-      "whatItIs": "Yucca Schidigera Extract reduces stool odor by binding ammonia in the gut—research supports this claim (26-38% ammonia reduction). Does NOT reduce gas volume, just makes it smell less. Some anti-inflammatory properties claimed but less evidence. Works best with consistent use. If your dog's poop is extremely odorous, this actually helps.",
+      "whatItIs": "Yucca schidigera extract comes from a desert plant rich in saponins and is added to pet food to reduce stool odor. In Beagles, 500 mg/kg of diet reduced fecal odor on a high-protein diet and yucca lowered fecal ammonia, but 750 mg/kg raised the liver enzyme ALT. In combination with charcoal and zinc acetate, it cut the share of foul-smelling gas episodes by 86%. In cats it improved stool aroma but raised blood urea. Neutral: a low-dose odor additive with no proven health benefit.",
       "whyUsed": [
-        "Reduces stool and urine odor",
-        "May reduce inflammation",
-        "Traditional use in pet foods"
+        "Less fecal odor, especially on high-protein diets",
+        "Lower fecal ammonia",
+        "Less smelly gas, in combination with other agents"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Quality varies by extraction method and saponin concentration. Cold-pressed or enzymatic extraction preserves more active compounds than harsh chemical processing. Standardized extracts (listing saponin percentage) indicate quality control.",
+      "qualityNote": "Dose matters. In the Beagle study, 500 mg/kg of diet reduced odor on a 34% protein diet, but 750 mg/kg raised ALT, a liver enzyme, and mean corpuscular hemoglobin and tended to raise cholesterol; the authors warned higher doses may cause adverse effects. In cats, yucca raised blood urea, possibly because saponins affect gut wall permeability.",
       "wattsPosition": "neutral",
-      "wattsTake": "Not harmful and may help with stool odor. Limited proven benefits beyond odor control.",
+      "wattsTake": "A low-dose odor additive that works modestly in dogs, with signs that higher doses aren't harmless. Neutral.",
       "citations": [
         {
-          "title": "Source",
+          "title": "dos Reis et al., 2016",
           "url": "https://pubmed.ncbi.nlm.nih.gov/26800023/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Giffard et al., 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11294313/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Lowe & Kershaw, 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9368958/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Xue et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42589018/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Vierbaum et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31137970/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Pinna et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28758797/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Lowe et al., 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9368959/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
         }
       ],
       "lastUpdated": "2026-12-16"
