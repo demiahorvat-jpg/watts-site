@@ -374,27 +374,77 @@
         "anchovy fish meal"
       ],
       "category": "protein",
-      "whatItIs": "Anchovy Meal Rendered anchovy fish meal providing concentrated protein and omega-3 fatty acids from whole anchovies.",
+      "whatItIs": "Fish meal is fish or fish parts that have been cooked, pressed, dried, and ground into a concentrated protein. In senior dogs, diets where fish meals replaced poultry by-product meal were just as digestible. Fish-based dog foods carried more arsenic, cadmium, and mercury than poultry or red meat foods in one analysis, though chronic toxic exposure was judged unlikely. Unnamed \"fish meal\" and possible ethoxyquin preservation are the main label questions.",
       "whyUsed": [
-        "High-quality fish protein",
-        "Rich in omega-3s (EPA/DHA)",
-        "Sustainable small fish source",
-        "Novel protein for allergies"
+        "Concentrated protein: dried and defatted, so most of the weight is protein",
+        "Amino acid quality: lysine digestibility of fish meals averaged about 90% in lab assays",
+        "Alternative protein: for pets not eating fish before, or rotating proteins",
+        "Palatability for many cats and dogs"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Anchovy meal is concentrated fish protein (60-72%) with built-in omega-3s. Look for it in positions 1-5 as a primary protein source. \"Low-temperature rendered\" or \"gently processed\" preserves more nutrients.",
-      "wattsPosition": "good",
-      "wattsTake": "Excellent fish-based protein with built-in omega-3s. Anchovies are small, sustainable fish lower on food chain with less mercury risk. Named source provides transparency. Premium ingredient for fish-based formulas.",
+      "qualityNote": "\"Fish meal\" without a species can be any fish. That matters for pets with food allergies, since fish is among the most commonly reported food allergens in cats, and an elimination trial needs a known protein.",
+      "wattsPosition": "neutral",
+      "wattsTake": "A concentrated, digestible protein. Choose named species, ask about ethoxyquin and metal testing, and rotate with other proteins.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://bsmpartners.net/insights/understanding-omega-3-fatty-acids-their-benefits-for-dogs-and-cats/",
-          "publisher": "bsmpartners.net"
+          "title": "Zinn et al., 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18492029/",
+          "publisher": "PubMed"
         },
         {
-          "title": "Source",
-          "url": "https://www.yourfishguide.com/mercury-levels-in-popular-fish-species-complete-safety-guide-2025/",
-          "publisher": "www.yourfishguide.com"
+          "title": "Kim et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30410919/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "EFSA FEEDAP, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42169841/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Folador et al., 2006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16971577/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Tjernsbekk et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28045202/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Bryan & Frank, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Dunham-Cheatham et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33714808/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Olivry et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28818076/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Feedipedia, fish meal",
+          "url": "https://www.feedipedia.org/node/208",
+          "publisher": "Feedipedia"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -407,20 +457,105 @@
         "digest"
       ],
       "category": "additive",
-      "whatItIs": "Animal Digest Material from clean animal tissue broken down by chemical or enzymatic hydrolysis. Used as palatability enhancer.",
+      "whatItIs": "Animal digest is, in AAFCO's definition, material from chemical and/or enzymatic breakdown of clean, undecomposed animal tissue, excluding hair, horns, teeth, hooves, and feathers. It's sprayed on kibble as a palatant, and digests count as natural flavor on pet food labels. Digests are effective: cats preferred diets built on hydrolyzed chicken liver, and dogs respond strongly to the savory compounds in meat digests. The problem is the unnamed source, which matters for allergic pets. Caution: a safe flavoring, but not a transparent one.",
       "whyUsed": [
-        "Improves palatability",
-        "Makes food more appealing",
-        "Cost-effective flavoring"
+        "Palatability: dry food is the least palatable format, and coatings help",
+        "Savory taste dogs respond to: umami compounds in meat digests",
+        "Aroma for cats: specific aroma compounds from liver hydrolysates increased cat food palatability"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Generic \"animal digest\" is the least transparent palatability enhancer—you don't know what animals or tissues were used. Named alternatives like \"chicken digest\" or \"salmon digest\" are slightly better because at least you know the source species. If a food relies heavily on digest (listed in positions 1-10), the base ingredients likely aren't palatable on their own.",
-      "wattsPosition": "avoid",
-      "wattsTake": "Vague, unspecified ingredient made from boiled-down animal tissue. Quality and source unknown—could be anything. Used to mask poor palatability of low-quality base ingredients. Major red flag for quality.",
+      "qualityNote": "Animal digest is a legitimate, widely used palatant. Two issues matter: transparency and allergy. An unnamed digest can come from any species, and chicken-sensitized dogs recognized turkey and duck 97% of the time, so you can't rule poultry in or out.",
+      "wattsPosition": "caution",
+      "wattsTake": "An effective, safe palatant that doesn't name its source. Caution: fine for most pets, a problem for allergy trials.",
       "citations": [
         {
-          "title": "Source",
+          "title": "AAFCO Official Publication, 9.68",
           "url": "https://www.aafco.org/wp-content/uploads/2025/04/2024_OP_Chapter_6_enc.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "21 CFR 501.22",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol6/xml/CFR-2024-title21-vol6-sec501-22.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "Sezerotto et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40497555/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Kumazawa et al., 1991",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1653430/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28818076/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Samant et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34828880/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Wei et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38959426/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Klinmalai et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40870736/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "McCracken et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41551234/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quigley et al., 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15216995/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ricci et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23639015/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Pagani et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30208880/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26310322/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry & Bizikova, 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19552700/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Aldrich & Koppel, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26479136/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "AAFCO, Byproducts",
+          "url": "https://www.aafco.org/consumers/understanding-pet-food/byproducts/",
           "publisher": "AAFCO"
         }
       ],
@@ -1585,18 +1720,110 @@
         "beef muscle"
       ],
       "category": "protein",
-      "whatItIs": "Beef is a nutrient-dense protein rich in iron, zinc, and B12, making it excellent for active dogs and cats. Note: beef is the most common food allergen in dogs. Contains about 70% water before cooking, so \"beef first\" doesn't guarantee high protein after processing. Look for both fresh beef and beef meal in the first 5 ingredients.",
+      "whatItIs": "Beef is a nutrient-dense red meat: raw 80% lean ground beef has 17.2 g protein, 20.0 g fat, 4.18 mg zinc, 1.94 mg iron, and 2.14 µg vitamin B12 per 100 g. It's also the most commonly reported food allergen in dogs, ahead of dairy, chicken, and wheat. Grass-finished beef has more omega-3s and CLA per gram of fat than grain-fed beef and tends to be leaner, though total saturated fat is similar. Good: a high-quality protein for dogs without a beef allergy.",
       "whyUsed": [
-        "Beef is a nutritionally dense protein source — rich in heme iron, zinc, and B12 — that's highly palatable to most dogs, though it also holds the distinction of being the most common food allergen in dogs, making it a less suitable choice for pets with known food sensitivities."
+        "Complete, palatable animal protein",
+        "Zinc, iron, selenium, and B12",
+        "Named species that owners recognize"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Grass-fed beef contains 2-5 times more omega-3 fatty acids and higher CLA than grain-fed beef. Quality conventional beef (hormone-free, antibiotic-free, USDA-inspected) still provides excellent protein. Geographic source matters—U.S. and Australian grass-fed beef are premium options.",
+      "qualityNote": "Beef is good-quality protein; the main issue is allergy. In a review of the evidence, beef was the most commonly implicated food allergen in dogs and among the most common in cats. IgE tests from 760 suspected allergic dogs showed strong beef-lamb correlations, so lamb isn't a reliable swap.",
       "wattsPosition": "good",
-      "wattsTake": "Nutrient powerhouse with exceptional iron, zinc, and B12—great for active dogs and cats. However, beef is the most common food allergen in dogs. \"Beef listed first\" doesn't guarantee high content after cooking—look for multiple beef sources in the first five ingredients plus 28%+ protein. Outstanding choice for pets without beef sensitivities.",
+      "wattsTake": "A nutrient-dense red meat and a good protein for most dogs, but the most common dog food allergen. Good.",
       "citations": [
         {
-          "title": "Hurrell & Egli, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20200263/",
+          "title": "USDA, 80% lean ground beef",
+          "url": "https://fdc.nal.usda.gov/food-details/174036/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Daley et al., 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20219103/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, 95% lean ground beef",
+          "url": "https://fdc.nal.usda.gov/food-details/171790/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "USDA, ground lamb",
+          "url": "https://fdc.nal.usda.gov/food-details/174370/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, chicken breast",
+          "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Cramer et al., 2007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17609474/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Baumann et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33276389/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, beef liver",
+          "url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "USDA, beef heart",
+          "url": "https://fdc.nal.usda.gov/food-details/168625/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Olivry et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26310322/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Loftus & Wakshlag, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ricci et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23639015/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO, Byproducts",
+          "url": "https://www.aafco.org/consumers/understanding-pet-food/byproducts/",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Oba et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30535325/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Nemser et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
           "publisher": "PubMed"
         }
       ],
@@ -1970,19 +2197,131 @@
         "dehydrated beef"
       ],
       "category": "protein",
-      "whatItIs": "Beef Meal Rendered beef with moisture removed, concentrated protein source similar to chicken meal.",
+      "whatItIs": "Beef meal is rendered beef: tissue cooked to separate fat and water, then dried and ground into a concentrated protein. Fresh beef is 61.9% water (80% lean), so a dry meal supplies far more protein per gram. Rendering lowers amino acid digestibility compared with gentler processing. Beef is the most commonly reported food allergen in dogs, and beef and lamb reactions are strongly linked. Good: a named, concentrated protein whose quality depends on the supplier.",
       "whyUsed": [
-        "Beef meal is rendered beef with moisture removed, concentrating the protein significantly — a 30% protein kibble listing beef meal may contain more actual beef protein than one listing fresh beef first, since fresh beef loses most of its weight to water during cooking."
+        "Concentrated, shelf-stable protein",
+        "Named species for beef-flavored formulas",
+        "Uses parts of the animal not sold for human food, which keeps cost down and reduces waste"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Quality varies considerably among beef meal sources. Premium beef meal comes from grass-fed cattle or cattle raised without hormones and antibiotics. Geographic sourcing matters—U.S., Canadian, Australian, and New Zealand beef meals typically meet higher quality standards.",
+      "qualityNote": "Rendering quality varies by supplier: rendered meals had 79-85% total amino acid digestibility versus 90-96% for freeze-dried raw meals in one assay, and processing temperature affected digestibility more than ash in a dog study. Rendered fats oxidize in storage, so the preservative named on the fat and the food's freshness both matter. Complete diets built on rendered meals still performed well in healthy dogs.",
       "wattsPosition": "good",
-      "wattsTake": "Quality protein source for dogs who tolerate beef. Look for 'beef meal' specifically, not generic 'meat meal.'",
+      "wattsTake": "A named, concentrated protein that's less digestible than gently cooked beef. Good from a quality supplier; not for beef-allergic dogs.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://www.aafco.org/consumers/understanding-pet-food/whats-in-the-ingredients-list/",
+          "title": "AAFCO, Byproducts",
+          "url": "https://www.aafco.org/consumers/understanding-pet-food/byproducts/",
           "publisher": "AAFCO"
+        },
+        {
+          "title": "USDA, 80% lean ground beef",
+          "url": "https://fdc.nal.usda.gov/food-details/174036/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Cramer et al., 2007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17609474/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Oba et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30535325/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Baumann et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33276389/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "de-Oliveira et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21954906/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "Swanson et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23493530/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Gagné et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23971845/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Spitze et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Johnson et al., 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9581935/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Sieja et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36807528/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ricci et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23639015/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Backus et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584742/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Fascetti et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584743/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
+          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
+          "publisher": "FDA"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Olivry et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26310322/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Nemser et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Daley et al., 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20219103/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -2058,22 +2397,86 @@
         "rendered beef fat"
       ],
       "category": "fat",
-      "whatItIs": "Beef Tallow Rendered fat from beef tissue, providing concentrated energy and palatability.",
+      "whatItIs": "Beef fat (beef tallow when rendered) is the most saturated of the common animal fats: 49.8 g saturated fat and only 3.1 g linoleic acid per 100 g, versus 19.5 g linoleic acid in chicken fat. Dogs digest added fat very efficiently, and it adds palatability, but beef fat contributes little of the essential omega-6 that AAFCO requires. Beef is a common allergen, though rendered fat contains little protein. Neutral.",
       "whyUsed": [
-        "High-energy fat source",
-        "Improves palatability",
-        "Named fat for transparency",
-        "Stable at high temperatures"
+        "Energy: fat is the most concentrated calorie source",
+        "Palatability: fat coatings are central to kibble palatants",
+        "Stability: highly saturated fats resist oxidation better than polyunsaturated oils"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Look for \"preserved with mixed tocopherols\" (natural vitamin E) rather than synthetic preservatives like BHA/BHT. Named fat (\"beef tallow\") is better than generic \"animal fat.\" Position 6-14 is normal for a primary fat source. High saturated fat content makes it shelf-stable but low in omega-3s—check that fish oil or flaxseed appear elsewhere in the formula.",
+      "qualityNote": "Dogs digested about 98% of fat in a high-fat diet. Saturated fats are relatively stable, but coated fats on kibble still oxidize over time. A 2026 review found the link between dietary fat and pancreatitis in dogs weaker than long assumed, though dogs with a history should follow their vet's advice.",
       "wattsPosition": "neutral",
-      "wattsTake": "Acceptable named fat source. Beef tallow is clear about source (better than 'animal fat'). High in saturated fats, less omega-3s than fish oil. Check preservation method - natural preservatives preferred.",
+      "wattsTake": "A stable, palatable energy source that supplies little essential linoleic acid. Neutral.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://www.merckmanuals.com/home/disorders-of-nutrition/overview-of-nutrition/carbohydrates-proteins-and-fats",
-          "publisher": "www.merckmanuals.com"
+          "title": "USDA, beef tallow",
+          "url": "https://fdc.nal.usda.gov/food-details/171400/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, chicken fat",
+          "url": "https://fdc.nal.usda.gov/food-details/173564/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Kienzle et al., 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11686786/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Klinmalai et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40870736/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, lard",
+          "url": "https://fdc.nal.usda.gov/food-details/171401/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, sardine oil",
+          "url": "https://fdc.nal.usda.gov/food-details/173578/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Yamka et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41707322/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "Barbeau-Grégoire et al., 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36142319/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Baumann et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33276389/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Loftus & Wakshlag, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -2400,21 +2803,86 @@
         "butylated hydroxyanisole"
       ],
       "category": "preservative",
-      "whatItIs": "BHA (butylated hydroxyanisole) is a synthetic preservative that prevents fats from going rancid. Classified as \"reasonably anticipated to be a human carcinogen\" by the National Toxicology Program. While FDA-approved, premium brands have eliminated BHA in favor of natural alternatives like mixed tocopherols and rosemary extract. If your pet's food contains BHA, consider switching.",
+      "whatItIs": "BHA (butylated hydroxyanisole) is a synthetic antioxidant that keeps fats from going rancid. In animal feed it's allowed when total antioxidants stay at or below 0.02% of the fat. The US National Toxicology Program lists it as \"reasonably anticipated to be a human carcinogen\" because high dietary doses caused forestomach tumors in rats, mice, and hamsters. In 104-week rat studies, those tumors appeared at 1-2% of the diet, far above food-use levels. A large Dutch cohort found no link between usual BHA intake and stomach cancer. We rate it Avoid because natural preservatives do the same job without the uncertainty.",
       "whyUsed": [
-        "Effective synthetic preservative",
-        "Cheaper than natural alternatives",
-        "Long shelf life extension"
+        "Prevents fat rancidity: fats and oils in pet foods oxidize during storage",
+        "Protects vitamin A and oils in feeds",
+        "Heat stable and inexpensive"
       ],
       "nutritionValue": "none",
-      "qualityNote": "BHA's presence signals budget-focused formulation. Premium brands universally avoid it. Look for \"preserved with mixed tocopherols\" or \"preserved with rosemary extract\" instead.",
+      "qualityNote": "Rancid fat is a real problem: oxidation products reduce quality and palatability, and lipid peroxidation is a recognized concern with oils. So the question isn't whether a food needs antioxidant protection, but which antioxidant. BHA works well, but its carcinogen listing and reported endocrine and other effects in lab studies make natural options preferable when they're available.",
       "wattsPosition": "avoid",
-      "wattsTake": "We never use BHA. Natural preservatives like mixed tocopherols are safer and just as effective.",
+      "wattsTake": "An effective but outdated preservative with an animal-carcinogen listing. Levels in food are low, but natural alternatives exist. Avoid.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009650/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "title": "21 CFR 582.3169",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol6/xml/CFR-2024-title21-vol6-sec582-3169.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "NTP Report on Carcinogens",
+          "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/butylatedhydroxyanisole.pdf",
+          "publisher": "ntp.niehs.nih.gov"
+        },
+        {
+          "title": "Ito et al., 1986",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3467116/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Botterweck et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10942321/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "21 CFR 172.110",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol3/xml/CFR-2024-title21-vol3-sec172-110.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "21 CFR 172.115",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol3/xml/CFR-2024-title21-vol3-sec172-115.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "EFSA FEEDAP, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35058988/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Lenox & Bauer, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323770/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Zhang et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37127924/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Pop et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26527908/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "EFSA FEEDAP, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42169841/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "21 CFR 501.22",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol6/xml/CFR-2024-title21-vol6-sec501-22.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "EFSA ANS Panel, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42111992/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -2425,21 +2893,80 @@
         "butylated hydroxytoluene"
       ],
       "category": "preservative",
-      "whatItIs": "BHT (butylated hydroxytoluene) is a synthetic preservative chemically similar to BHA, used to prevent fats from going rancid. While FDA-approved, some animal studies show liver and thyroid effects at high doses. Premium brands have eliminated BHT in favor of natural alternatives like mixed tocopherols and rosemary extract. If your pet's food contains BHT, consider switching.",
+      "whatItIs": "BHT (butylated hydroxytoluene) is a synthetic antioxidant that keeps fats from going rancid, allowed in animal feed when total antioxidants stay at or below 0.02% of the fat. Unlike BHA, it isn't listed as a carcinogen: a 2012 EU review concluded it isn't genotoxic, that any liver tumors in long-term rat studies occurred above a safe threshold, and set an acceptable daily intake of 0.25 mg/kg body weight. High doses have caused liver, kidney, and lung effects in rodents. A Dutch cohort found no link between usual BHT intake and stomach cancer. We rate it Avoid because natural antioxidants can do the same job.",
       "whyUsed": [
-        "Prevents fat oxidation",
-        "Extends shelf life",
-        "Cheaper than natural options"
+        "Prevents fat rancidity during long storage",
+        "Inexpensive and effective at low levels"
       ],
       "nutritionValue": "none",
-      "qualityNote": "BHT's presence signals budget-focused formulation. Premium brands universally avoid it. Look for \"preserved with mixed tocopherols\" or \"preserved with rosemary extract\" instead.",
+      "qualityNote": "Fats in dry dog food oxidize over months of storage, especially highly unsaturated oils, and a single natural antioxidant at one dose didn't protect every fat type in a 2026 study. BHT's appeal is that it's cheap and forgiving. Its safety record is better than BHA's: the EU panel found it not genotoxic and set an intake limit based on reproductive and liver enzyme effects in rats.",
       "wattsPosition": "avoid",
-      "wattsTake": "We avoid BHT. Natural alternatives exist and are preferable.",
+      "wattsTake": "A synthetic antioxidant with a better safety record than BHA, but natural alternatives exist for daily foods. Avoid.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9088867/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "title": "21 CFR 582.3173",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol6/xml/CFR-2024-title21-vol6-sec582-3173.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "EFSA ANS Panel, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42111992/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Lanigan & Yamarik, 2002",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12396675/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Botterweck et al., 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10942321/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "21 CFR 172.115",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol3/xml/CFR-2024-title21-vol3-sec172-115.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "21 CFR 172.110",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol3/xml/CFR-2024-title21-vol3-sec172-110.xml",
+          "publisher": "U.S. Code of Federal Regulations"
+        },
+        {
+          "title": "NTP Report on Carcinogens",
+          "url": "https://ntp.niehs.nih.gov/sites/default/files/ntp/roc/content/profiles/butylatedhydroxyanisole.pdf",
+          "publisher": "ntp.niehs.nih.gov"
+        },
+        {
+          "title": "EFSA FEEDAP, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42169841/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Malkinson et al., 1989",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2554532/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "EFSA FEEDAP, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35058988/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Lenox & Bauer, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23323770/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "21 CFR 501.22",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol6/xml/CFR-2024-title21-vol6-sec501-22.xml",
+          "publisher": "U.S. Code of Federal Regulations"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -5147,33 +5674,111 @@
         "chicken hearts"
       ],
       "category": "protein",
-      "whatItIs": "Chicken Heart Chicken heart is a nutrient-dense organ meat rich in protein, taurine, CoQ10, and B vitamins. Small muscle organ with exceptional nutritional value.",
+      "whatItIs": "Chicken heart is a muscular organ: raw, it has 153 kcal, 15.6 g protein, 9.33 g fat, 6.59 mg zinc, 5.96 mg iron, and 7.29 µg vitamin B12 per 100 g. Unlike liver, it's very low in vitamin A (9 µg vs 3,300 µg RAE in chicken liver), so it can be fed more freely. Heart muscle is a natural taurine source, though amounts vary and drop with water-based cooking, and meat is among the richer dietary sources of CoQ10. Chicken is one of the most common dog food allergens. Good.",
       "whyUsed": [
-        "Complete protein source",
-        "Excellent source of taurine (critical for heart health)",
-        "High in CoQ10 for cardiovascular support",
-        "Rich in B vitamins (especially B12)",
-        "Iron and zinc"
+        "Nutrient-dense muscle: zinc, iron, B12, riboflavin (0.728 mg), and folate (72 µg) per 100 g",
+        "Natural taurine source as a muscle tissue",
+        "Palatability in treats and raw or freeze-dried products"
       ],
       "nutritionValue": "high",
-      "qualityNote": "When evaluating chicken heart in dog products, it's important to understand protein density, amino acid profile, digestibility, and sourcing quality. Chicken heart is naturally high in taurine and CoQ10 — two nutrients relevant to cardiac health that are present in meaningful quantities, not trace amounts. It's a legitimately functional protein source, not filler, and its label position reflects real nutritional contribution.",
+      "qualityNote": "Chicken heart has few drawbacks. Its fat (9.33 g per 100 g) is higher than beef heart's, which matters for calorie counting; keep treats within about 10% of daily calories. Organ and muscle meats are purine-rich, a consideration for dogs prone to urate stones.",
       "wattsPosition": "good",
-      "wattsTake": "Nutritionally superior organ meat—excellent taurine source for heart health. Safe to feed regularly (unlike liver). Particularly valuable in grain-free diets where taurine deficiency is a concern.",
+      "wattsTake": "A nutrient-dense, low-vitamin-A heart muscle with natural taurine. Good, but not for chicken-allergic dogs.",
       "citations": [
+        {
+          "title": "USDA, raw chicken heart",
+          "url": "https://fdc.nal.usda.gov/food-details/171458/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, raw chicken liver",
+          "url": "https://fdc.nal.usda.gov/food-details/171060/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
         {
           "title": "Spitze et al., 2003",
           "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
           "publisher": "PubMed"
         },
         {
-          "title": "Source",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10297063/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "title": "Pravst et al., 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20301015/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, chicken breast",
+          "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, raw turkey heart",
+          "url": "https://fdc.nal.usda.gov/food-details/171484/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, raw beef heart",
+          "url": "https://fdc.nal.usda.gov/food-details/168625/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Loftus & Wakshlag, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Kaneko et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24553148/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Nemser et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Backus et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584742/",
+          "publisher": "PubMed"
         },
         {
           "title": "Kaplan et al., 2018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30543707/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
+          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
+          "publisher": "FDA"
+        },
+        {
+          "title": "Olivry et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28818076/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "AAFCO, Byproducts",
+          "url": "https://www.aafco.org/consumers/understanding-pet-food/byproducts/",
+          "publisher": "AAFCO"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -5432,19 +6037,126 @@
         "chicken protein"
       ],
       "category": "protein",
-      "whatItIs": "Chicken Meal often delivers more protein than the \"fresh chicken\" listed first on labels. Here's why: 1 lb of chicken meal = 3-4 lbs of fresh chicken after water loss. When you see \"Chicken, rice, chicken meal,\" position #3 may actually contribute more protein than position #1. Look for \"chicken meal\" specifically—avoid vague \"poultry meal\" or \"meat meal.\"",
+      "whatItIs": "Chicken meal is rendered chicken: tissue cooked to separate fat and drive off water, then dried and ground into a concentrated protein. Because the water is gone, it supplies far more protein per gram than fresh chicken, which is 66% water with skin. Rendering lowers amino acid digestibility compared with gentler cooking: chicken meal was less digestible than raw, retorted, or steamed chicken in one study. Chicken is one of the most common food allergens in dogs. Good: a named, concentrated protein whose quality depends on the supplier.",
       "whyUsed": [
-        "Chicken meal often delivers more usable protein than fresh chicken listed first on a label — one pound of chicken meal represents three to four pounds of fresh chicken after moisture removal, meaning a formula with 'chicken meal, rice' may contain more chicken protein than one listing 'chicken, chicken meal, rice.'"
+        "Concentrated, shelf-stable protein",
+        "Named species, more transparent than \"meat meal\" or \"poultry meal\"",
+        "Supply and cost: widely available from poultry processing"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Quality varies significantly among chicken meal sources. Premium chicken meal comes from USDA-inspected facilities using human-grade chicken or chicken raised without antibiotics. The best manufacturers specify the source on their labels (e.g., 'chicken meal from free-range chickens' or 'organic chicken meal').",
+      "qualityNote": "Rendering quality varies by supplier. In one assay, rendered meals had 79% to 85% total amino acid digestibility versus 90% to 96% for freeze-dried raw meals, and processing temperature affected digestibility more than ash content in an earlier dog study. Rendered fats oxidize during storage, so preservation matters.",
       "wattsPosition": "good",
-      "wattsTake": "High-quality protein source when from a named animal source. We prefer chicken meal over generic 'poultry meal' or unspecified 'meat meal.'",
+      "wattsTake": "A named, concentrated protein that's less digestible than gently cooked chicken. Good from a quality supplier; avoid for chicken-allergic dogs.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://www.aafco.org/consumers/understanding-pet-food/whats-in-the-ingredients-list/",
+          "title": "AAFCO, Byproducts",
+          "url": "https://www.aafco.org/consumers/understanding-pet-food/byproducts/",
           "publisher": "AAFCO"
+        },
+        {
+          "title": "USDA, raw chicken with skin",
+          "url": "https://fdc.nal.usda.gov/food-details/171447/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Oba et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30535325/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "USDA, chicken breast",
+          "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Olivry et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28818076/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Gagné et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23971845/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Crosbie et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39252579/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Spitze et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Cramer et al., 2007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17609474/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Johnson et al., 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9581935/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Sieja et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36807528/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ricci et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23639015/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Backus et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584742/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Fascetti et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584743/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, DCM investigation",
+          "url": "https://www.fda.gov/animal-veterinary/outbreaks-and-advisories/fda-investigation-potential-link-between-certain-diets-and-canine-dilated-cardiomyopathy",
+          "publisher": "FDA"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Nemser et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26310322/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -9777,6 +10489,11 @@
           "title": "Olivry et al., 2017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/28818076/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Feedipedia, fish meal",
+          "url": "https://www.feedipedia.org/node/208",
+          "publisher": "Feedipedia"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -18813,20 +19530,147 @@
         "duck by-product meal"
       ],
       "category": "protein",
-      "whatItIs": "Poultry By-Product Meal lacks transparency—you don't know which bird species (chicken, turkey, duck) or which parts are included. Premium brands use named meals (\"chicken meal\") instead for transparency. If the content were high-quality organs, manufacturers would name them specifically rather than hiding behind vague terminology.",
+      "whatItIs": "Poultry by-product meal is rendered poultry parts other than the main meat cuts, such as organs and other tissues not normally used for human food. AAFCO considers by-products safe sources of nutrition for animals. In dog studies, diets with poultry by-product meal were well accepted and digested, and digestibility was higher than soybean-based diets. The drawbacks are unnamed species, variable quality, and that rendering lowers amino acid digestibility. Caution: a usable protein of variable quality, not a harmful one.",
       "whyUsed": [
-        "Poultry by-product meal appears in dog food primarily as an economical protein source.",
-        "Similar to chicken by-products, meat by-products, and pork by-product meal, this ingredient faces consumer skepticism despite potential nutritional value."
+        "Concentrated animal protein at lower cost",
+        "Organs supply nutrients that muscle meat lacks, such as vitamin A from liver",
+        "Good acceptance: dogs readily ate by-product meal diets in trials, and rendered poultry materials don't reduce the palatability of diets",
+        "Uses parts of the animal that would otherwise go unused"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Quality ranges from potentially good to questionable, with no transparency. Best case: poultry by-product meal includes substantial organ meats (liver, heart, gizzards) from healthy, properly raised chickens and turkeys, with quality control ensuring cleanliness and proper rendering. This represents genuine nutritional value at affordable prices.",
-      "wattsPosition": "avoid",
-      "wattsTake": "The frustrating truth about poultry by-product meal is that it COULD be a good ingredient - poultry organs are nutritious and the rendering process creates stable, concentrated protein. If manufacturers were transparent about including substantial liver, heart, and gizzards from quality birds, this would be defensible. Instead, the vague term allows flexibility to use whatever parts are cheapest (often feet and necks) from unspecified birds (could be chicken one batch, turkey the next). Premium brands avoid this opacity, using 'chicken meal' or naming organs specifically. The generic by-product term signals: 'we want flexibility to use whatever is cheapest without telling you.' That lack of transparency typically correlates with overall lower quality standards. We recommend avoiding when possible - not because by-products are inherently bad, but because transparency matters and this ingredient offers none.",
+      "qualityNote": "The main issue is variability, not safety. Rendering temperature and raw material freshness drive digestibility: rendered meals had 79-85% total amino acid digestibility versus 90-96% for freeze-dried raw meals, and processing temperature mattered more than ash content in an earlier dog study. In meat and bone meal, a high-temperature, high-pressure process changed protein digestibility and post-meal urea in dogs.",
+      "wattsPosition": "caution",
+      "wattsTake": "A digestible, safe protein that varies in quality and doesn't name its species. Caution: acceptable, but named meals give you more information.",
       "citations": [
         {
-          "title": "Source",
-          "url": "https://health.clevelandclinic.org/organ-meat-benefits",
-          "publisher": "health.clevelandclinic.org"
+          "title": "AAFCO, Byproducts",
+          "url": "https://www.aafco.org/consumers/understanding-pet-food/byproducts/",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Chuppava et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36984005/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Yamka et al., 2006",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16426217/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Cramer et al., 2007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17609474/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Oba et al., 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30535325/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, chicken liver",
+          "url": "https://fdc.nal.usda.gov/food-details/171060/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Gagné et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23971845/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Spitze et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Johnson et al., 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9581935/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "de-Oliveira et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21954906/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28818076/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "FDA, Pet Food Labels",
+          "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
+          "publisher": "FDA (archived)"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Abd El-Wahab et al., 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36395166/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Nemser et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Olivry et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26310322/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Sieja et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36807528/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Swanson et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23493530/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Lewis et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40406274/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, raw chicken with skin",
+          "url": "https://fdc.nal.usda.gov/food-details/171447/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "AAFCO nutrient profile report, 2013",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Mueller et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26753610/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Crosbie et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39252579/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Backus et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584742/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Fascetti et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584743/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
