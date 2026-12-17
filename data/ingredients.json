@@ -5344,15 +5344,15 @@
         "german chamomile"
       ],
       "category": "active",
-      "whatItIs": "Chamomile is a daisy-family flower used in calming and digestive products. In people, an 8-week placebo-controlled trial found modest reductions in generalized anxiety, and a longer trial found lower symptoms but no significant drop in relapse. We found no trials of oral chamomile in dogs. The ASPCA lists Roman chamomile as toxic to dogs and cats, citing vomiting, diarrhea, allergic reactions, and bleeding tendencies with long-term use. Neutral: small amounts are unlikely to matter, but calming claims are unproven in pets.",
+      "whatItIs": "Chamomile is a daisy-family flower used in calming and digestive products. In people, an 8-week placebo-controlled trial found modest reductions in generalized anxiety, and a longer trial found lower symptoms but no significant drop in relapse. We found no trials of oral chamomile in dogs. The ASPCA lists Roman chamomile as toxic to dogs and cats, citing vomiting, diarrhea, allergic reactions, and bleeding tendencies with long-term use. Caution: small amounts are unlikely to matter, but calming claims are unproven in pets and the ASPCA lists Roman chamomile as toxic.",
       "whyUsed": [
         "Calming positioning based on human anxiety trials",
         "Digestive and skin traditions"
       ],
       "nutritionValue": "low",
       "qualityNote": "The calming evidence comes from people with diagnosed anxiety taking standardized extracts: 57 patients over 8 weeks and 1,500 mg daily in the longer trial. Amounts in dog chews are usually not disclosed, and supplement contents don't always match labels. The ASPCA toxicity listing is for the Roman chamomile plant and lists signs including contact dermatitis and allergic reactions.",
-      "wattsPosition": "neutral",
-      "wattsTake": "Human anxiety data, no oral dog trials, and an ASPCA toxicity listing for Roman chamomile. Small amounts are unlikely to matter. Neutral.",
+      "wattsPosition": "caution",
+      "wattsTake": "Human anxiety data, no oral dog trials, and an ASPCA toxicity listing for Roman chamomile. Small amounts are unlikely to matter, but there's no proven benefit to offset the risk. Caution.",
       "citations": [
         {
           "title": "Amsterdam et al., 2009",
