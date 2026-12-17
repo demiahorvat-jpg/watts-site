@@ -112,7 +112,7 @@
   "Dl-Methionine": "dl-methionine",
   "Docosahexaenoic Acid": "eicosapentaenoic-acid",
   "Dried Bacon Fat": "pork-fat",
-  "Dried Chicory Root": "dried-chicory-root",
+  "Dried Chicory Root": "inulin",
   "Dried Egg Product": "egg",
   "Dried Kelp": "dried-kelp",
   "Dried Plasma": "dried-plasma",
@@ -398,5 +398,8 @@
   "Pea Hulls": "pea-fiber",
   "Butternut Squash": "butternut-squash",
   "B. lactis": "bifidobacterium-animalis",
-  "Bifidobacterium animalis subsp. lactis": "bifidobacterium-animalis"
+  "Bifidobacterium animalis subsp. lactis": "bifidobacterium-animalis",
+  "Chicory Root": "inulin",
+  "Chicory Root Extract": "inulin",
+  "Chicory": "inulin"
 }
