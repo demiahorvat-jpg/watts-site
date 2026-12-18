@@ -1078,6 +1078,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "McNulty et al., 2007",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17070769/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Brendler & Williamson, 2019",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31788888/",
           "publisher": "PubMed"
@@ -3609,17 +3614,17 @@
       "citations": [
         {
           "title": "Avramia & Amariei, 2021",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7829969/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
-        },
-        {
-          "title": "Source",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11205328/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33467670/",
+          "publisher": "PubMed"
         },
         {
           "title": "Baker & Farver, 1983",
           "url": "https://pubmed.ncbi.nlm.nih.gov/6885593/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Amaral et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38930453/",
           "publisher": "PubMed"
         },
         {
@@ -6707,6 +6712,11 @@
           "title": "Kealy et al., 2002",
           "url": "https://pubmed.ncbi.nlm.nih.gov/11991408/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Scott et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28763523/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -9235,14 +9245,14 @@
         "chicory root fiber"
       ],
       "category": "fiber",
-      "whatItIs": "Inulin is a fermentable fiber made of fructose chains, most often extracted from chicory root, the richest source. Dogs can't digest it, so it reaches the colon, where bacteria ferment it into short-chain fatty acids. In dogs, 0.3-0.9% of the diet raised fecal short-chain fatty acids without seriously affecting digestibility or stool quality, though responses to inulin were more variable than to oligofructose. In senior dogs, 1% chicory raised fecal bifidobacteria. Dried chicory root is listed as a whole-root source of the same fiber. Good.",
+      "whatItIs": "Inulin is a fermentable fiber made of fructose chains, most often extracted from chicory root, the richest source. Dogs can't digest it, so it reaches the colon, where bacteria ferment it into short-chain fatty acids. In dogs, 0.3-0.9% of the diet raised fecal short-chain fatty acids without seriously affecting digestibility or stool quality, though oligofructose gave the best overall responses. In senior dogs, 1% chicory raised fecal bifidobacteria. Dried chicory root is listed as a whole-root source of the same fiber. Good.",
       "whyUsed": [
         "Prebiotic fiber fermented into short-chain fatty acids",
         "Fecal odor compounds: fructans may lower putrefactive compounds such as phenols",
         "Gut bacteria: chicory raised bifidobacteria in senior dogs"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Dose and chain length matter. At 0.3-0.9% of the diet, inulin and oligofructose slightly lowered total-tract digestibility of dry matter and protein and made stools a little wetter, yet the authors judged the effects on stool quality minor; oligofructose gave the most consistent results. At 7% of the diet, inulin lowered protein and fat digestibility and increased water intake.",
+      "qualityNote": "Dose and chain length matter. At 0.3-0.9% of the diet, inulin and oligofructose slightly lowered total-tract digestibility of dry matter and protein and made stools a little wetter, yet the authors judged the effects on stool quality minor; 0.9% oligofructose gave the best overall responses. At 7% of the diet, inulin lowered protein and fat digestibility and increased water intake.",
       "wattsPosition": "good",
       "wattsTake": "A well-studied prebiotic fiber that changes gut fermentation in dogs at about 1% of the diet, with small effects on digestibility. Good.",
       "citations": [
@@ -11362,6 +11372,11 @@
           "title": "Kealy et al., 2002",
           "url": "https://pubmed.ncbi.nlm.nih.gov/11991408/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Towheed et al., 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15846645/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -12413,14 +12428,14 @@
         "fructooligosaccharides"
       ],
       "category": "fiber",
-      "whatItIs": "Inulin is a fermentable fiber made of fructose chains, most often extracted from chicory root, the richest source. Dogs can't digest it, so it reaches the colon, where bacteria ferment it into short-chain fatty acids. In dogs, 0.3-0.9% of the diet raised fecal short-chain fatty acids without seriously affecting digestibility or stool quality, though responses to inulin were more variable than to oligofructose. In senior dogs, 1% chicory raised fecal bifidobacteria. Dried chicory root is listed as a whole-root source of the same fiber. Good.",
+      "whatItIs": "Inulin is a fermentable fiber made of fructose chains, most often extracted from chicory root, the richest source. Dogs can't digest it, so it reaches the colon, where bacteria ferment it into short-chain fatty acids. In dogs, 0.3-0.9% of the diet raised fecal short-chain fatty acids without seriously affecting digestibility or stool quality, though oligofructose gave the best overall responses. In senior dogs, 1% chicory raised fecal bifidobacteria. Dried chicory root is listed as a whole-root source of the same fiber. Good.",
       "whyUsed": [
         "Prebiotic fiber fermented into short-chain fatty acids",
         "Fecal odor compounds: fructans may lower putrefactive compounds such as phenols",
         "Gut bacteria: chicory raised bifidobacteria in senior dogs"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Dose and chain length matter. At 0.3-0.9% of the diet, inulin and oligofructose slightly lowered total-tract digestibility of dry matter and protein and made stools a little wetter, yet the authors judged the effects on stool quality minor; oligofructose gave the most consistent results. At 7% of the diet, inulin lowered protein and fat digestibility and increased water intake.",
+      "qualityNote": "Dose and chain length matter. At 0.3-0.9% of the diet, inulin and oligofructose slightly lowered total-tract digestibility of dry matter and protein and made stools a little wetter, yet the authors judged the effects on stool quality minor; 0.9% oligofructose gave the best overall responses. At 7% of the diet, inulin lowered protein and fat digestibility and increased water intake.",
       "wattsPosition": "good",
       "wattsTake": "A well-studied prebiotic fiber that changes gut fermentation in dogs at about 1% of the diet, with small effects on digestibility. Good.",
       "citations": [
@@ -26613,7 +26628,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Cochrane review, Shirinsky et al., 2026",
+          "title": "Shirinsky et al., 2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43051256/",
           "publisher": "PubMed"
         },
@@ -26635,6 +26650,11 @@
         {
           "title": "Kothaplly et al., 2022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/35294738/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Scott et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28763523/",
           "publisher": "PubMed"
         }
       ],
@@ -29867,12 +29887,12 @@
       "category": "supplement",
       "whatItIs": "Krill oil comes from Antarctic krill and supplies EPA and DHA largely as phospholipids, along with the red pigment astaxanthin. In Alaskan Huskies given the same 1.7 g of EPA+DHA, krill meal raised the red blood cell omega-3 index to 6.3% versus 4.7% for fish oil. Flaxseed didn't raise it at all. The dog studies were small, and some were funded by krill suppliers, and krill oil can contain traces of tropomyosin, the main crustacean allergen.",
       "whyUsed": [
-        "EPA and DHA for skin, coat, and joints",
+        "EPA and DHA for joints and skin",
         "Phospholipid form with good uptake in dog studies",
-        "Natural astaxanthin that helps stabilize the oil"
+        "Natural astaxanthin; krill oils had a lower median peroxide value than fish oils in a large database of samples"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Krill oil typically contains less EPA+DHA per gram than concentrated fish oils, so the dose per capsule matters. As with any omega-3, freshness and accurate labeling are concerns.",
+      "qualityNote": "Krill oil typically contains less EPA+DHA per gram than concentrated fish oils: in one human trial, 3.0 g of krill oil supplied 543 mg of EPA+DHA, while 1.8 g of fish oil supplied 864 mg. The dose per capsule matters. As with any omega-3, freshness and accurate labeling are concerns.",
       "wattsPosition": "good",
       "wattsTake": "A good omega-3 source that raises omega-3 levels well in dogs. Dose by EPA+DHA, and choose fish oil for dogs with shellfish allergy.",
       "lastUpdated": "2026-12-16",
@@ -29907,8 +29927,23 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Mueller et al., 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15206474/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Lindqvist et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36851466/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "De Boer et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29548449/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ulven et al., 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21042875/",
           "publisher": "PubMed"
         },
         {
@@ -29956,14 +29991,14 @@
     {
       "name": "Prebiotics",
       "category": "supplement",
-      "whatItIs": "Prebiotics are substrates that gut microbes selectively use in a way that benefits the host; most are fermentable fibers such as inulin, FOS, and resistant starch. In dogs, FOS lowered fecal putrefactive compounds and MOS increased Lactobacillus, and resistant starch raised fecal butyrate. Effects depend on the fiber and dose, and highly fermentable fibers can loosen stools at higher amounts. Good: useful when named and dosed sensibly.",
+      "whatItIs": "Prebiotics are substrates that gut microbes selectively use in a way that benefits the host; most are fermentable fibers such as inulin, FOS, and resistant starch. In dogs, FOS lowered fecal putrefactive compounds and MOS increased Lactobacillus, and resistant starch raised fecal butyrate. Effects depend on the fiber and dose, and a highly fermentable fiber blend loosened stools in dogs. Good: useful when named and dosed sensibly.",
       "whyUsed": [
         "Gut microbiota support",
         "Stool quality: moderately fermentable fibers support good stools without hurting digestibility",
         "Lower fecal odor compounds"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Type and dose matter. Fiber type shapes stool quality and fermentation in dogs, and very fermentable fibers can make stools looser at higher intakes. Fiber additions often lower digestibility of other nutrients slightly.",
+      "qualityNote": "Type and dose matter. Fiber type shapes stool quality and fermentation in dogs, and a highly fermentable fiber blend gave looser stools in dogs. Fiber additions often lower digestibility of other nutrients slightly.",
       "wattsPosition": "good",
       "wattsTake": "Named, fermentable fibers with real but modest effects in dog studies. Good when dosed sensibly.",
       "lastUpdated": "2026-12-16",
