@@ -943,8 +943,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Bryan & Frank, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
+          "title": "Pagani et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30208880/",
           "publisher": "PubMed"
         },
         {
@@ -955,11 +955,6 @@
         {
           "title": "Ricci et al., 2013",
           "url": "https://pubmed.ncbi.nlm.nih.gov/23639015/",
-          "publisher": "PubMed"
-        },
-        {
-          "title": "Pagani et al., 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30208880/",
           "publisher": "PubMed"
         },
         {
@@ -979,7 +974,7 @@
       "whatItIs": "Ascorbic acid is vitamin C. Dogs and cats make their own, so AAFCO sets no dietary requirement for it. It's GRAS in food and feed and used mainly as an antioxidant. Supplement studies in dogs are underwhelming: 1 g a day made racing Greyhounds slightly slower, and an antioxidant mix with vitamin C didn't reduce muscle damage in sled dogs.",
       "whyUsed": [
         "Antioxidant preservative: GRAS for this use",
-        "Natural preservative systems: often combined with tocopherols and rosemary",
+        "Natural preservative systems: listed as a GRAS chemical preservative for animal feed, and natural kibble preservative blends commonly rely on tocopherols and rosemary",
         "Label appeal: \"vitamin C\" sounds beneficial even though dogs don't require it"
       ],
       "nutritionValue": "moderate",
@@ -3902,7 +3897,7 @@
         "Grain-inclusive formulas: an alternative to legume-heavy grain-free recipes"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Rice takes up more inorganic arsenic from soil and water than most grains, and the bran layer holds a larger share. In a Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors concluded long-term rice-based feeding is a risk for chronic arsenic exposure. Rotating carbohydrate sources or choosing foods where rice isn't the main ingredient reduces that exposure.",
+      "qualityNote": "Rice plants move arsenic into the grain more efficiently than other cereal crops, and in a lab digestion study, brown rice released about 1.6 times as much arsenic as milled white rice. In a Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors concluded long-term rice-based feeding is a risk for chronic arsenic exposure.",
       "wattsPosition": "neutral",
       "wattsTake": "A digestible, rarely allergenic carbohydrate with more minerals and fiber than white rice. Fine in moderation; don't rely on rice as the main ingredient long-term.",
       "citations": [
@@ -3974,6 +3969,16 @@
         {
           "title": "Laflamme, 2005",
           "url": "https://pubmed.ncbi.nlm.nih.gov/15833567/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Islam et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27649473/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Ma et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40467237/",
           "publisher": "PubMed"
         },
         {
@@ -4085,7 +4090,7 @@
       "whatItIs": "Ascorbic acid is vitamin C. Dogs and cats make their own, so AAFCO sets no dietary requirement for it. It's GRAS in food and feed and used mainly as an antioxidant. Supplement studies in dogs are underwhelming: 1 g a day made racing Greyhounds slightly slower, and an antioxidant mix with vitamin C didn't reduce muscle damage in sled dogs.",
       "whyUsed": [
         "Antioxidant preservative: GRAS for this use",
-        "Natural preservative systems: often combined with tocopherols and rosemary",
+        "Natural preservative systems: listed as a GRAS chemical preservative for animal feed, and natural kibble preservative blends commonly rely on tocopherols and rosemary",
         "Label appeal: \"vitamin C\" sounds beneficial even though dogs don't require it"
       ],
       "nutritionValue": "moderate",
@@ -4212,6 +4217,11 @@
           "title": "Lauten et al., 2002",
           "url": "https://pubmed.ncbi.nlm.nih.gov/12118666/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "USDA, raw ground beef",
+          "url": "https://fdc.nal.usda.gov/food-details/174036/nutrients",
+          "publisher": "USDA FoodData Central"
         },
         {
           "title": "Taylor et al., 2009",
@@ -4754,9 +4764,9 @@
         "seaweed extract"
       ],
       "category": "additive",
-      "whatItIs": "Carrageenan is a seaweed-derived thickener used in wet foods. EU scientists considered semi-refined carrageenan safe for dogs at up to 6,000 mg/kg of wet food, but, lacking cat data, set a much lower safe level for cats of 750 mg/kg. Most inflammation concerns come from degraded carrageenan (poligeenan) and animal models; human and pet trials at realistic intakes are lacking. We rate it Caution.",
+      "whatItIs": "Carrageenan is a seaweed-derived thickener used in wet foods. EU scientists considered semi-refined carrageenan safe for dogs at up to 6,000 mg/kg of wet food, but, lacking cat data, set a much lower safe level for cats of 750 mg/kg. Most inflammation findings come from animal and cell models; some used degraded carrageenan, and human trials at realistic intakes are lacking. We rate it Caution.",
       "whyUsed": [
-        "Gelling and thickening in loaf and chunks-in-gravy wet foods",
+        "Gelling and thickening in wet foods",
         "Stabilizing fat and water mixtures",
         "Texture pets accept"
       ],
@@ -5833,7 +5843,7 @@
         "Palatability in treats and raw or freeze-dried products"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Chicken heart has few drawbacks. Its fat (9.33 g per 100 g) is higher than beef heart's, which matters for calorie counting; keep treats within about 10% of daily calories. Organ and muscle meats are purine-rich, a consideration for dogs prone to urate stones.",
+      "qualityNote": "Chicken heart has few drawbacks. Its fat (9.33 g per 100 g) is higher than beef heart's, which matters for calorie counting when 30% to 40% of dogs are overweight or obese. Veterinary guidelines keep treats within 10% of daily calories.",
       "wattsPosition": "good",
       "wattsTake": "A nutrient-dense, low-vitamin-A heart muscle with natural taurine. Good, but not for chicken-allergic dogs.",
       "citations": [
@@ -5880,6 +5890,11 @@
         {
           "title": "Loftus & Wakshlag, 2015",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Príncipe et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40266981/",
           "publisher": "PubMed"
         },
         {
@@ -5953,7 +5968,7 @@
         "Lower copper than beef liver: useful in diets for copper-sensitive dogs"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Vitamin A builds up in the body. In growing dogs, no adverse effects were seen across a wide range of intakes, but excess vitamin A in pregnancy has been linked to cleft palate in puppies and kittens. Cats are more vulnerable: cats fed large amounts of liver have developed hypervitaminosis A with bony changes of the spine and joints, which is why liver should stay a small part of a cat's diet.",
+      "qualityNote": "Vitamin A builds up in the body. In growing dogs, no adverse effects were seen across a wide range of intakes, but excess vitamin A in pregnancy has been proposed as a possible cause of cleft palate in puppies and kittens. Cats are more vulnerable: cats fed large amounts of liver have developed hypervitaminosis A with bony changes of the spine and joints, which is why liver should stay a small part of a cat's diet.",
       "wattsPosition": "excellent",
       "wattsTake": "An excellent, nutrient-dense ingredient in small amounts. Lower in copper than beef liver, but rich in vitamin A, so keep it a minor part of the diet, especially for cats.",
       "citations": [
@@ -6008,8 +6023,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Loftus & Wakshlag, 2015",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "title": "Príncipe et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40266981/",
           "publisher": "PubMed"
         },
         {
@@ -6020,6 +6035,11 @@
         {
           "title": "Center et al., 2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41275602/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Nemser et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
           "publisher": "PubMed"
         },
         {
@@ -6189,14 +6209,14 @@
         "chicken protein"
       ],
       "category": "protein",
-      "whatItIs": "Chicken meal is rendered chicken: tissue cooked to separate fat and drive off water, then dried and ground into a concentrated protein. Because the water is gone, it supplies far more protein per gram than fresh chicken, which is 66% water with skin. Rendering lowers amino acid digestibility compared with gentler cooking: chicken meal was less digestible than raw, retorted, or steamed chicken in one study. Chicken is one of the most common food allergens in dogs. Good: a named, concentrated protein whose quality depends on the supplier.",
+      "whatItIs": "Chicken meal is rendered chicken: tissue cooked to separate fat and drive off water, then dried and ground into a concentrated protein. Because the water is gone, it supplies far more protein per gram than fresh chicken, which is 66% water with skin. Rendering lowers amino acid digestibility compared with gentler cooking: chicken meal was less digestible than raw, retorted, or steamed chicken in a rooster digestibility assay. Chicken is one of the most common food allergens in dogs. Good: a named, concentrated protein whose quality depends on the supplier.",
       "whyUsed": [
         "Concentrated, shelf-stable protein",
         "Named species, more transparent than \"meat meal\" or \"poultry meal\"",
         "Supply and cost: widely available from poultry processing"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Rendering quality varies by supplier. In one assay, rendered meals had 79% to 85% total amino acid digestibility versus 90% to 96% for freeze-dried raw meals, and processing temperature affected digestibility more than ash content in an earlier dog study. Rendered fats oxidize during storage, so preservation matters.",
+      "qualityNote": "Rendering quality varies by supplier. In one rooster assay, rendered meals had 79% to 85% total amino acid digestibility versus 90% to 96% for freeze-dried raw meals, and processing temperature affected digestibility more than ash content in an earlier rooster and dog study. Fats coated onto kibble, including chicken fat, oxidized during storage in a 2026 study, so preservation matters.",
       "wattsPosition": "good",
       "wattsTake": "A named, concentrated protein that's less digestible than gently cooked chicken. Good from a quality supplier; avoid for chicken-allergic dogs.",
       "citations": [
@@ -6303,6 +6323,16 @@
         {
           "title": "Nemser et al., 2014",
           "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Coyner & Schick, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30371955/",
           "publisher": "PubMed"
         },
         {
@@ -7827,7 +7857,7 @@
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Products vary widely: mycelium grown on grain, fruiting bodies, and extracts aren't equivalent, and few labels state active compound content. Mushroom-based supplements should come from controlled cultivation, never wild-picked mushrooms, given the dangers of mushroom poisoning in dogs and cats.",
-      "wattsPosition": "good",
+      "wattsPosition": "neutral",
       "wattsTake": "Appears safe, but there's no pet research behind its claims. Don't use it in place of veterinary care for kidney or immune problems.",
       "citations": [
         {
@@ -7859,6 +7889,11 @@
           "title": "Puschner & Wegenast, 2018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30077439/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "Krishna et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37518188/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -7871,7 +7906,7 @@
         "whole grain corn"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Corn is a cereal grain used mainly for starch energy. Cooked properly, it's well digested: in a study of six starch sources in dogs, starch digestibility exceeded 98% for every diet, including corn. It isn't a common allergen; beef, dairy, chicken, and wheat top the list. The real safety issue is mold toxins: aflatoxin-contaminated corn products have caused fatal outbreaks in dogs. Our Caution rating reflects a preference for animal-based ingredients, not a safety finding.",
+      "whatItIs": "Corn is a cereal grain used mainly for starch energy. Cooked properly, it's well digested: in a study of six starch sources in dogs, starch digestibility exceeded 98% for every diet, including corn. It isn't a common allergen; beef, dairy, chicken, and wheat top the list. The real safety issue is mold toxins: aflatoxin-contaminated commercial diets and corn products have caused fatal outbreaks in dogs. Our Caution rating reflects a preference for animal-based ingredients, not a safety finding.",
       "whyUsed": [
         "Energy: about 74% carbohydrate, mostly starch",
         "Extrusion: starch helps kibble expand and hold its shape",
@@ -9548,7 +9583,7 @@
         "Binding and texture in treats"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Adverse food reactions affect roughly 1–2% of dogs and cats. In dogs the most commonly implicated foods are beef, dairy, chicken, and wheat. Signs are usually itching of the paws, face, ears, and belly, or diarrhea and vomiting, and the diagnosis is made with an elimination diet using proteins and carbohydrates the dog hasn't eaten before; blood, saliva, and hair tests aren't reliable.",
+      "qualityNote": "Cutaneous adverse food reactions affect roughly 1–2% of dogs and cats. In dogs the most commonly implicated foods are beef, dairy, chicken, and wheat. Signs are usually itching of the paws, face, ears, and belly, or diarrhea and vomiting, and the diagnosis is made with an elimination diet using proteins and carbohydrates the dog hasn't eaten before; blood, saliva, and hair tests aren't reliable.",
       "wattsPosition": "neutral",
       "wattsTake": "Fine in small amounts as a flavor for dogs that tolerate dairy. Whey powder is mostly lactose, not protein, and dairy is a common allergen, so skip it for dairy-sensitive dogs.",
       "citations": [
@@ -9656,6 +9691,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Bryan & Frank, 2010",
           "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
           "publisher": "PubMed"
@@ -9671,8 +9711,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Loftus & Wakshlag, 2015",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "title": "Príncipe et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40266981/",
           "publisher": "PubMed"
         },
         {
@@ -9796,7 +9836,7 @@
         "Micronutrients: vitamin A, iron, folate, B12, and selenium"
       ],
       "nutritionValue": "high",
-      "qualityNote": "One ounce of raw duck liver has about 11,300 IU of vitamin A. Growing dogs showed no adverse effects across a wide range of vitamin A intakes, but excess vitamin A in pregnancy has been linked to cleft palate in puppies and kittens, and cats fed liver-heavy diets have developed hypervitaminosis A with bone changes.",
+      "qualityNote": "One ounce of raw duck liver has about 11,300 IU of vitamin A. Growing dogs showed no adverse effects across a wide range of vitamin A intakes, but excess vitamin A in pregnancy has been proposed as a possible cause of cleft palate in puppies and kittens, and cats fed liver-heavy diets have developed hypervitaminosis A with bone changes.",
       "wattsPosition": "good",
       "wattsTake": "Very nutrient-dense, with more than twice the vitamin A of beef liver. Useful in small amounts and in some elimination diets, but not as a daily staple.",
       "citations": [
@@ -9856,8 +9896,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Loftus & Wakshlag, 2015",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "title": "Príncipe et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40266981/",
           "publisher": "PubMed"
         },
         {
@@ -9876,8 +9916,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Bryan & Frank, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
           "publisher": "PubMed"
         },
         {
@@ -9900,7 +9940,7 @@
         "Limited-ingredient positioning"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Rendering conditions affect digestibility. Poultry meals vary between suppliers and batches, more than plant ingredients do. Ask manufacturers about digestibility testing.",
+      "qualityNote": "Rendering conditions affect digestibility. A systematic review found that animal-derived meals vary more in composition than plant ingredients, and that ingredient processing affects digestibility results. Ask manufacturers about digestibility testing.",
       "wattsPosition": "good",
       "wattsTake": "A concentrated, palatable protein. Good for many dogs, but not a guaranteed safe swap for chicken-allergic pets because of cross-reactivity.",
       "citations": [
@@ -9950,8 +9990,18 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Ricci et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23639015/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Olivry & Bizikova, 2010",
           "url": "https://pubmed.ncbi.nlm.nih.gov/19552700/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
           "publisher": "PubMed"
         },
         {
@@ -9965,8 +10015,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Loftus & Wakshlag, 2015",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
+          "title": "Príncipe et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40266981/",
           "publisher": "PubMed"
         },
         {
@@ -10773,12 +10823,12 @@
         "fish body oil"
       ],
       "category": "fat",
-      "whatItIs": "Fish oil supplies the long-chain omega-3s EPA and DHA, which dogs make little of from plant ALA. Its strongest evidence is for arthritis: in a randomized trial, a food with fish oil improved weight bearing in 82% of arthritic dogs versus 38% on a control food, and a 2022 meta-analysis found clear pain relief from omega-3s. For therapeutic use, about 50–220 mg of combined EPA+DHA per kg daily, capped at the safe upper limit, which for most dogs over 10 lb falls below the top of that range; ask your vet.",
+      "whatItIs": "Fish oil supplies the long-chain omega-3s EPA and DHA, which dogs make little of from plant ALA. Its strongest evidence is for arthritis: in a randomized trial, a food with fish oil improved weight bearing in 82% of arthritic dogs versus 38% on a control food, and a 2022 meta-analysis found clear pain relief from omega-3s. For therapeutic use, about 50–220 mg of combined EPA+DHA per kg daily, capped at the safe upper limit, which for a 20 kg (44 lb) dog is about 3,500 mg a day, roughly 175 mg/kg and below the top of that range; ask your vet.",
       "whyUsed": [
         "Joint support: the best-studied use; omega-3 diets and supplements had clear pain-relieving effects in a meta-analysis",
         "Skin and coat: a common reason for adding omega-3s",
         "Development: growth foods must contain at least 0.05% EPA+DHA, and a high-DHA puppy food improved learning and retinal responses",
-        "Dry eye support: added to topical treatment, oral omega-3s improved tear film stability in dogs with dry eye"
+        "Dry eye support: added to topical tacrolimus, an EPA-rich oral omega-3 made treatment more effective in dogs with dry eye"
       ],
       "nutritionValue": "high",
       "qualityNote": "In tests of 11 dog fish oil products from 2010 and 2021, EPA and DHA varied widely, with six cases of products missing their claims by more than 5%. Heavy metals and PCBs weren't detected.",
@@ -10894,7 +10944,7 @@
         "Plant protein and minerals, including magnesium"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Flaxseed's polyunsaturated oil oxidizes easily once the seed is ground; omega-3 fats are among the most vulnerable to oxidation in stored foods. Whole seeds can pass through undigested, so ground flax is more usable but must be fresh.",
+      "qualityNote": "Flaxseed's polyunsaturated oil is exposed to air once the seed is ground. In a 15-month storage study of coated kibble, oils rich in polyunsaturated fats, including flaxseed oil, oxidized faster and failed sooner than more saturated fats. Whole seeds can pass through undigested, so ground flax is more usable but must be fresh.",
       "wattsPosition": "neutral",
       "wattsTake": "A nutritious seed with ALA, fiber, and minerals that may support coat condition, but dogs can't turn it into DHA. Neutral: fine as an extra, not as a fish oil substitute.",
       "citations": [
@@ -14425,7 +14475,7 @@
         "lutein from marigold"
       ],
       "category": "active",
-      "whatItIs": "Lutein is a yellow carotenoid antioxidant found in egg yolk, leafy greens, corn, and marigold extracts. Dogs and cats absorb it well: blood lutein rose quickly in Beagles given 5–20 mg a day, and in cats given 1–10 mg a day. Both studies found improved immune responses. Lutein is promoted for eye health based on human research, but eye-specific trials in dogs and cats are lacking.",
+      "whatItIs": "Lutein is a yellow carotenoid antioxidant found in egg yolk, leafy greens, corn, and marigold extracts. Dogs and cats absorb it well: blood lutein rose quickly in Beagles given 5–20 mg a day, and in cats given 1–10 mg a day. Both studies found improved immune responses. Lutein is promoted for eye health based on human research, but controlled eye trials in dogs are lacking.",
       "whyUsed": [
         "Antioxidant support: a well-absorbed carotenoid antioxidant",
         "Immune research in pets: immune responses improved in both dogs and cats given lutein",
@@ -16099,7 +16149,7 @@
         "milk thistle extract"
       ],
       "category": "active",
-      "whatItIs": "Milk thistle (Silybum marianum) supplies silymarin, a group of flavonolignans led by silybin. In Beagles poisoned with death cap mushroom, silibinin given after poisoning prevented deaths (0 of the treated dogs vs 4 of 12 untreated) and reduced liver damage. Absorption is poor unless silybin is bound to phosphatidylcholine, which roughly tripled blood levels in dogs. Clinical evidence for common liver diseases is limited.",
+      "whatItIs": "Milk thistle (Silybum marianum) supplies silymarin, a group of flavonolignans led by silybin. In Beagles poisoned with death cap mushroom, silibinin given after poisoning prevented deaths (0 of the treated dogs vs 4 of 12 untreated) and reduced liver damage. Absorption is poor unless silybin is bound to phosphatidylcholine, which roughly tripled blood levels in dogs. A review of animal studies found that many don't clearly report what was given or at what dose, which makes the evidence for common liver diseases hard to judge.",
       "whyUsed": [
         "Liver support in senior and liver formulas",
         "Antioxidant positioning",
@@ -16552,7 +16602,7 @@
       "whyUsed": [
         "Gut bacteria: lowered fecal aerobes and tended to raise Lactobacillus",
         "Immune markers: raised lymphocytes; with FOS, raised gut IgA",
-        "Pathogen binding positioning"
+        "Diarrhea recovery: MOS is marketed for pathogen binding; one dog study found faster recovery from experimental E. coli diarrhea"
       ],
       "nutritionValue": "moderate",
       "qualityNote": "MOS products vary: some are purified, others are whole yeast cell wall with beta-glucans. A cell-wall product with 27.5% beta-glucans and 22.5% MOS increased short-chain fatty acids in a simulated dog gut in a dose-dependent way. Studies used about 1 g per meal in cannulated dogs and 0.1% of the diet in dogs with mild IBD.",
@@ -18717,7 +18767,7 @@
         "yellow pea flour"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Pea starch is the starch fraction separated from peas, used as the main carbohydrate and binder in many grain-free kibbles. In dogs, diets based on pea starch sources produced a slower, later blood-sugar rise than rice or corn diets, though overall digestibility was lower. In 20-day studies, pea starch diets lowered triglycerides, cholesterol, and leptin compared with a corn diet. Pea starch adds energy but little else, and it's part of the pulse content FDA has examined in its heart-disease (DCM) investigation. Caution, like other refined starches.",
+      "whatItIs": "Pea starch is the starch fraction separated from peas, used as the main carbohydrate and binder in many grain-free kibbles. In dogs, diets using peas as the starch source produced a later, more gradual blood-sugar rise than rice or corn diets, though overall digestibility was lower. In a 20-day study in dogs and cats, pea starch diets lowered triglycerides, cholesterol, and leptin compared with a corn diet. Pea starch adds energy but little else, and it's part of the pulse content FDA has examined in its heart-disease (DCM) investigation. Caution, like other refined starches.",
       "whyUsed": [
         "Binding in extrusion: kibble needs starch to expand and hold its shape",
         "Grain-free positioning in place of corn, wheat, or rice",
@@ -20309,7 +20359,7 @@
         "Uses parts of the animal that would otherwise go unused"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "The main issue is variability, not safety. Rendering temperature and raw material freshness drive digestibility: rendered meals had 79-85% total amino acid digestibility versus 90-96% for freeze-dried raw meals, and processing temperature mattered more than ash content in an earlier dog study. In meat and bone meal, a high-temperature, high-pressure process changed protein digestibility and post-meal urea in dogs.",
+      "qualityNote": "The main issue is variability, not safety. Processing drives digestibility: in rooster assays, rendered meals had 79-85% total amino acid digestibility versus 90-96% for freeze-dried raw meals, and processing temperature mattered more than ash content in an earlier study in roosters and dogs. In meat and bone meal, a high-temperature, high-pressure process raised protein digestibility in cats but raised post-meal urea in dogs.",
       "wattsPosition": "caution",
       "wattsTake": "A digestible, safe protein that varies in quality and doesn't name its species. Caution: acceptable, but named meals give you more information.",
       "citations": [
@@ -20379,18 +20429,23 @@
           "publisher": "AAFCO"
         },
         {
-          "title": "Rankovic et al., 2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
-          "publisher": "PubMed"
-        },
-        {
           "title": "Abd El-Wahab et al., 2022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36395166/",
           "publisher": "PubMed"
         },
         {
+          "title": "Rankovic et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Nemser et al., 2014",
           "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
           "publisher": "PubMed"
         },
         {
@@ -20593,7 +20648,7 @@
       "whyUsed": [
         "Energy: fat is the most concentrated calorie source",
         "Linoleic acid: an essential fatty acid; AAFCO requires at least 1.1% of dry matter for adults and 1.3% for growth",
-        "Palatability: fat coatings make kibble appealing",
+        "Palatability: fat coatings make kibble appealing; in a two-bowl test, dogs preferred a food made with 6% poultry fat over one in which the poultry fat was replaced with insect fat.",
         "Coat and skin: dietary fat and linoleic acid support the skin barrier and coat"
       ],
       "nutritionValue": "moderate",
@@ -20617,6 +20672,31 @@
           "publisher": "PubMed"
         },
         {
+          "title": "USDA, beef tallow",
+          "url": "https://fdc.nal.usda.gov/food-details/171400/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, lard",
+          "url": "https://fdc.nal.usda.gov/food-details/171401/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, cod liver oil",
+          "url": "https://fdc.nal.usda.gov/food-details/173577/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Piette et al., 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11297289/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Kahraman et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40284813/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Popa et al., 2018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29995261/",
           "publisher": "PubMed"
@@ -20630,6 +20710,21 @@
           "title": "Kealy et al., 2000",
           "url": "https://pubmed.ncbi.nlm.nih.gov/11110459/",
           "publisher": "PubMed"
+        },
+        {
+          "title": "21 CFR 582.3169",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-E/part-582/subpart-D/section-582.3169",
+          "publisher": "www.ecfr.gov"
+        },
+        {
+          "title": "21 CFR 582.3173",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-E/part-582/subpart-D/section-582.3173",
+          "publisher": "www.ecfr.gov"
+        },
+        {
+          "title": "21 CFR 573.380",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-E/part-573/subpart-B/section-573.380",
+          "publisher": "www.ecfr.gov"
         },
         {
           "title": "Szczepanik et al., 2022",
@@ -21131,7 +21226,7 @@
         "Precise dosing: a standardized ingredient in vitamin premixes"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Toxicity in dogs has only been produced at very high doses. Beagles given 3 g orally every day developed uncoordinated gait and severe illness, with lasting damage to large sensory neurons. Dogs injected with 150 mg/kg daily for 7 days developed loss of position sense in the hind limbs and degeneration of sensory nerve roots.",
+      "qualityNote": "Toxicity in dogs has only been produced at very high doses. Two Beagles given 3 g orally every day developed uncoordinated gait and severe illness; their symptoms mostly faded over the next 2 months, but sensory nerve conduction didn't fully recover, and lesions were confined to large sensory neurons. Dogs injected with 150 mg/kg daily for 7 days developed loss of position sense in the hind limbs and degeneration of sensory nerve roots.",
       "wattsPosition": "good",
       "wattsTake": "A stable, standard way to meet the vitamin B6 requirement. Toxicity has only occurred at doses far above food levels.",
       "citations": [
@@ -22076,7 +22171,7 @@
         "ground rye"
       ],
       "category": "grain",
-      "whatItIs": "Rye Meal is ground whole rye grain. Dark rye flour has about 16 g of protein and 24 g of fiber per 100 g. Whole grains like rye lower blood glucose in people, but in a 2026 dog study, fasting insulin was highest after a rye diet, and whole wheat gave more favorable glucose and lipid responses than oats. Rye contains gluten-type proteins.",
+      "whatItIs": "Rye Meal is ground whole rye grain. Dark rye flour has about 16 g of protein and 24 g of fiber per 100 g. Whole grains like rye lower blood glucose in people, but in a 2026 dog study, fasting insulin was highest after a rye diet, and overall glucose responses were similar to or lower with wheat than with oats. Rye contains gluten-type proteins.",
       "whyUsed": [
         "Carbohydrate for energy",
         "Fiber, much higher than refined grains",
@@ -22098,6 +22193,36 @@
           "publisher": "PubMed"
         },
         {
+          "title": "USDA, rye grain",
+          "url": "https://fdc.nal.usda.gov/food-details/168884/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, light rye flour",
+          "url": "https://fdc.nal.usda.gov/food-details/168887/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Piro et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36840085/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "İnanç et al., 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42010583/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Palmqvist et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37407634/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Fraś et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40733259/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Garden et al., 2000",
           "url": "https://pubmed.ncbi.nlm.nih.gov/10772115/",
           "publisher": "PubMed"
@@ -22110,6 +22235,16 @@
         {
           "title": "Corsato Alvarenga et al., 2022",
           "url": "https://pubmed.ncbi.nlm.nih.gov/34078195/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Babič et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33233446/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Coufal-Majewski et al., 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26942186/",
           "publisher": "PubMed"
         },
         {
@@ -22130,6 +22265,16 @@
         {
           "title": "Mueller & Unterer, 2018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29871756/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Palmqvist et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37161401/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Murray et al., 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10461997/",
           "publisher": "PubMed"
         },
         {
@@ -23817,7 +23962,7 @@
         "Dental claims: used in dry foods and chews positioned for oral health"
       ],
       "nutritionValue": "low",
-      "qualityNote": "In the Beagle studies, anticalculus agents worked best on the surface of food: pyrophosphate mixed into kibble reduced calculus only modestly, while HMP coated on dry food or plain biscuits gave the largest reductions. A single daily snack of two HMP-coated biscuits (0.6% HMP) cut calculus formation by nearly 80%. Kibble size helps too: making kibble 50% larger reduced calculus by 42%, and adding a polyphosphate coating brought it to 55%.",
+      "qualityNote": "In the Beagle studies, anticalculus agents worked best on the surface of food: pyrophosphate mixed into kibble reduced calculus only modestly, while HMP coated on dry food or plain biscuits gave the largest reductions. A single daily snack of two HMP-coated biscuits (0.6% HMP) cut calculus formation by nearly 80%. Kibble size helps too: in 40 Beagles, making kibble 50% larger reduced calculus by 42%, and coating the kibble with sodium tripolyphosphate gave a 55% reduction.",
       "wattsPosition": "neutral",
       "wattsTake": "A proven anti-tartar coating for dogs when used daily. It complements brushing; it doesn't replace dental cleanings.",
       "citations": [
@@ -24019,7 +24164,7 @@
         "Sequestrant and emulsifier: binds minerals and stabilizes mixtures"
       ],
       "nutritionValue": "low",
-      "qualityNote": "In 40 Beagles, increasing kibble diameter by 50% cut calculus by 42%, and coating the larger kibble with STPP brought the reduction to 55%. The effect was strongest on the back crushing teeth and weaker on incisors and canines.",
+      "qualityNote": "In 40 Beagles, increasing kibble diameter by 50% cut calculus by 42%, and coating the kibble with STPP gave a 55% reduction. The effect was strongest on the back crushing teeth and weaker on incisors and canines.",
       "wattsPosition": "caution",
       "wattsTake": "An effective anti-tartar coating for dogs and safe in balanced diets. For cats with kidney disease, watch total added phosphate.",
       "citations": [
@@ -24315,10 +24460,10 @@
         "Concentrated, inexpensive protein",
         "Digestibility: similar to poultry by-product meal in extruded foods",
         "Processing: soy protein concentrate improved kibble expansion during extrusion",
-        "Hypoallergenic diets: hydrolyzed soy isolate is used as the protein in some veterinary elimination diets"
+        "Hypoallergenic diets: hydrolyzed soy protein is used as the protein in some veterinary elimination diets"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Processed plant protein with inferior amino acid profile. Common allergen. Contains anti-nutritional factors. Used to inflate protein numbers without meat. Less processed than soy protein isolate but still concerning.",
+      "qualityNote": "Per 100 g, USDA lists alcohol-extracted soy protein concentrate at 3.93 g lysine, 4.92 g leucine, 2.47 g threonine, 0.84 g tryptophan, and 4.64 g arginine, with 0.81 g methionine and 0.89 g cystine. The sulfur amino acids add up to about 2.7 g per 100 g of protein, and they are the ones that run short first when soy supplies much of a dog food's protein.",
       "wattsPosition": "caution",
       "wattsTake": "We rate soy protein concentrate Caution because we prefer foods built on animal protein and it can raise protein figures cheaply. To be fair to the evidence: dogs digest it well, and hydrolyzed soy has a legitimate role in hypoallergenic diets.",
       "citations": [
@@ -24358,8 +24503,13 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Oba et al., 2023",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37422915/",
+          "title": "Reilly et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32832856/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Spitze et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
           "publisher": "PubMed"
         },
         {
@@ -24416,10 +24566,10 @@
         "Concentrated, inexpensive protein",
         "Digestibility: similar to poultry by-product meal in extruded foods",
         "Processing: soy protein concentrate improved kibble expansion during extrusion",
-        "Hypoallergenic diets: hydrolyzed soy isolate is used as the protein in some veterinary elimination diets"
+        "Hypoallergenic diets: hydrolyzed soy protein is used as the protein in some veterinary elimination diets"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Highly processed, isolated plant protein with inferior amino acid profile. Common allergen. Contains anti-nutritional factors and phytoestrogens. Used in low-quality foods to hit protein targets without meat. Major red flag.",
+      "qualityNote": "Per 100 g, USDA lists soy protein isolate at 5.33 g lysine, 6.78 g leucine, 3.14 g threonine, 1.12 g tryptophan, and 6.67 g arginine, but only 1.13 g methionine and 1.05 g cystine. Those two sulfur amino acids together come to about 2.5 g per 100 g of protein, which is why methionine is the amino acid formulators watch when soy supplies a large share of the protein. The essential amino acids in soy protein concentrate were highly digestible in that assay, at 88% to 96%.",
       "wattsPosition": "caution",
       "wattsTake": "We rate soy protein isolate Caution because we prefer foods built on animal protein and it can raise protein figures cheaply. To be fair to the evidence: dogs digest it well, and hydrolyzed soy has a legitimate role in hypoallergenic diets.",
       "citations": [
@@ -24459,8 +24609,13 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Oba et al., 2023",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/37422915/",
+          "title": "Reilly et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32832856/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Spitze et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
           "publisher": "PubMed"
         },
         {
@@ -24603,6 +24758,11 @@
           "title": "USDA, full-fat roasted soy flour",
           "url": "https://fdc.nal.usda.gov/food-details/174274/nutrients",
           "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Félix et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23572259/",
+          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -25523,7 +25683,7 @@
         "Neutral flavor and color"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Tapioca starch is safe and digestible in cooked foods; its limitation is nutritional. It supplies calories without protein, fiber, or meaningful vitamins and minerals. Dogs can digest starch well, carrying more starch-digestion genes than wolves, but given a free choice they selected only about 7% of energy from carbohydrate.",
+      "qualityNote": "Tapioca starch is safe and digestible in cooked foods; its limitation is nutritional. It supplies calories without protein, fiber, or meaningful vitamins and minerals. Dogs can digest starch well, with genetic adaptations for better starch digestion than wolves, but given a free choice they selected only about 7% of energy from carbohydrate.",
       "wattsPosition": "caution",
       "wattsTake": "A safe, digestible binder that adds calories without much else. Caution: fine in small amounts, a concern when it replaces animal protein.",
       "citations": [
@@ -27209,9 +27369,9 @@
           "publisher": "PubMed"
         },
         {
-          "title": "de Brito Galvão et al., 2020",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7761812/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "title": "Zafalon et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33287408/",
+          "publisher": "PubMed"
         },
         {
           "title": "USDA, raw Atlantic herring",
@@ -27766,6 +27926,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Lowrie et al., 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26500168/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Lowrie et al., 2018",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29424456/",
           "publisher": "PubMed"
@@ -27934,8 +28099,23 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Lenox & Bauer, 2013",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/23323770/",
+          "title": "USDA, white flour, unenriched",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "USDA, whole-grain wheat flour",
+          "url": "https://fdc.nal.usda.gov/food-details/168944/nutrients",
+          "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Marzocchi et al., 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35407119/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Gili et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28242905/",
           "publisher": "PubMed"
         },
         {
@@ -27959,8 +28139,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Corsato Alvarenga et al., 2022",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/34078195/",
+          "title": "Murray et al., 1999",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10461997/",
           "publisher": "PubMed"
         },
         {
@@ -28136,7 +28316,7 @@
         "Binding and texture in treats"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Adverse food reactions affect roughly 1–2% of dogs and cats. In dogs the most commonly implicated foods are beef, dairy, chicken, and wheat. Signs are usually itching of the paws, face, ears, and belly, or diarrhea and vomiting, and the diagnosis is made with an elimination diet using proteins and carbohydrates the dog hasn't eaten before; blood, saliva, and hair tests aren't reliable.",
+      "qualityNote": "Cutaneous adverse food reactions affect roughly 1–2% of dogs and cats. In dogs the most commonly implicated foods are beef, dairy, chicken, and wheat. Signs are usually itching of the paws, face, ears, and belly, or diarrhea and vomiting, and the diagnosis is made with an elimination diet using proteins and carbohydrates the dog hasn't eaten before; blood, saliva, and hair tests aren't reliable.",
       "wattsPosition": "neutral",
       "wattsTake": "Fine in small amounts as a flavor for dogs that tolerate dairy. Whey powder is mostly lactose, not protein, and dairy is a common allergen, so skip it for dairy-sensitive dogs.",
       "citations": [
