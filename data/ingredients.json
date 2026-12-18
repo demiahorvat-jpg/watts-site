@@ -1138,7 +1138,7 @@
         "milk vetch"
       ],
       "category": "active",
-      "whatItIs": "Astragalus (Astragalus membranaceus) is a legume root used in traditional Chinese medicine for more than 2,000 years, with over 400 identified compounds, mainly saponins and polysaccharides. In one study, 18 weanling Beagles fed astragalus polysaccharide for eight weeks after castration had lower inflammatory markers and higher antioxidant enzymes; there are no trials in pet dogs measuring health outcomes. A review of its use in pet diets highlighted the limited pet-specific research. Neutral: low toxicity, unproven benefit.",
+      "whatItIs": "Astragalus (Astragalus membranaceus) is a legume root used in traditional Chinese medicine for more than 2,000 years, with over 400 identified compounds, mainly saponins and flavonoids. In one study, 18 weanling Beagles fed astragalus polysaccharide for eight weeks after castration had lower inflammatory markers and higher antioxidant enzymes; there are no trials in pet dogs measuring health outcomes. A review of its use in pet diets highlighted the limited pet-specific research. Neutral: low toxicity, unproven benefit.",
       "whyUsed": [
         "Immune support positioning based on traditional use and lab research",
         "Antioxidant claims: APS raised antioxidant enzymes in young Beagles",
@@ -7231,7 +7231,7 @@
         "coq10"
       ],
       "category": "active",
-      "whatItIs": "Coenzyme Q10 (CoQ10) is a compound that cells use to make energy in mitochondria and that also acts as an antioxidant. Cavalier King Charles Spaniels in heart failure from mitral valve disease had lower heart CoQ10 than earlier-stage dogs. In supplement trials, 100 mg twice daily raised blood levels and lowered some inflammatory markers, but didn't improve heart disease severity or quality of life in the short term. Beagles tolerated very high doses for 39 weeks.",
+      "whatItIs": "Coenzyme Q10 (CoQ10) is a compound that cells use to make energy in mitochondria and that also acts as an antioxidant. Cavalier King Charles Spaniels in heart failure from mitral valve disease had lower heart CoQ10 than earlier-stage dogs. In supplement trials, 100 mg twice daily raised blood levels but didn't improve heart disease severity or quality of life in the short term. Beagles tolerated very high doses for 39 weeks.",
       "whyUsed": [
         "Heart support: studied in dogs with mitral valve disease",
         "Senior and antioxidant formulas",
@@ -7260,6 +7260,11 @@
         {
           "title": "Yerramilli-Rao et al., 2012",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22267890/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Pravst et al., 2010",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20301015/",
           "publisher": "PubMed"
         },
         {
@@ -23300,6 +23305,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Hosaka et al., 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15966055/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Park et al., 2013",
           "url": "https://pubmed.ncbi.nlm.nih.gov/23100599/",
           "publisher": "PubMed"
@@ -23383,6 +23393,11 @@
         {
           "title": "Sieja et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36807528/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Hosaka et al., 2005",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15966055/",
           "publisher": "PubMed"
         },
         {
