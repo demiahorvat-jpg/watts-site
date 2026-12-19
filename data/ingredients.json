@@ -133,11 +133,11 @@
         "alfalfa concentrate"
       ],
       "category": "additive",
-      "whatItIs": "Alfalfa nutrient concentrate is a protein-and-pigment concentrate made by pressing juice from fresh alfalfa leaves and drying the coagulated solids; dehydrated alfalfa meal or pellets are simply the dried, ground plant. EU authorities have approved alfalfa protein concentrate as a novel food for people. Alfalfa contains L-canavanine, an amino acid linked to lupus-like disease in monkeys fed alfalfa sprouts, and saponins that bind cholesterol. Neither has been studied in dogs at pet food levels. Neutral: a minor plant ingredient with little dog-specific evidence.",
+      "whatItIs": "Alfalfa nutrient concentrate is a protein-and-pigment concentrate made by pressing juice from fresh alfalfa leaves and drying the coagulated solids; dehydrated alfalfa meal or pellets are simply the dried, ground plant. EU authorities have approved alfalfa protein concentrate as a novel food for people. Alfalfa contains L-canavanine, an amino acid linked to lupus-like disease in monkeys fed alfalfa sprouts, and saponins that lowered cholesterol in cholesterol-fed rabbits. Neither has been studied in dogs at pet food levels. Neutral: a minor plant ingredient with little dog-specific evidence.",
       "whyUsed": [
         "\"Green superfood\" label appeal",
         "Plant protein and pigments in concentrate form",
-        "Fiber in dehydrated meal or pellet form"
+        "Fiber in dehydrated meal or pellet form; in Beagles, the type of fiber in a diet changed stool consistency"
       ],
       "nutritionValue": "low",
       "qualityNote": "Alfalfa is used in small amounts, so its nutritional contribution to a complete food is modest. Two natural compounds deserve mention. L-canavanine, an arginine look-alike in alfalfa, was implicated when a volunteer and monkeys fed alfalfa seed or sprouts developed lupus-like autoimmunity; it alters immune cell function in lab studies.",
@@ -457,10 +457,10 @@
         "digest"
       ],
       "category": "additive",
-      "whatItIs": "Animal digest is, in AAFCO's definition, material from chemical and/or enzymatic breakdown of clean, undecomposed animal tissue, excluding hair, horns, teeth, hooves, and feathers. It's sprayed on kibble as a palatant, and digests count as natural flavor on pet food labels. Digests are effective: cats preferred diets built on hydrolyzed chicken liver, and dogs respond strongly to the savory compounds in meat digests. The problem is the unnamed source, which matters for allergic pets. Caution: a safe flavoring, but not a transparent one.",
+      "whatItIs": "Animal digest is, in AAFCO's definition, material from chemical and/or enzymatic breakdown of clean, undecomposed animal tissue, excluding hair, horns, teeth, hooves, and feathers. It's sprayed on kibble as a palatant, and digests count as natural flavor on pet food labels. Hydrolyzed animal proteins are palatable: cats preferred diets built on hydrolyzed chicken liver, and dogs' taste nerves respond strongly to umami compounds, the savory tastes of glutamate and nucleotides. The problem is the unnamed source, which matters for allergic pets. Caution: a safe flavoring, but not a transparent one.",
       "whyUsed": [
         "Palatability: dry food is the least palatable format, and coatings help",
-        "Savory taste dogs respond to: umami compounds in meat digests",
+        "Savory taste: dogs' taste nerves respond strongly to umami compounds such as glutamate and nucleotides",
         "Aroma for cats: specific aroma compounds from liver hydrolysates increased cat food palatability"
       ],
       "nutritionValue": "low",
@@ -509,7 +509,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "McCracken et al., 2026",
+          "title": "McCracken et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41551234/",
           "publisher": "PubMed"
         },
@@ -1327,7 +1327,7 @@
         "Green banana flour: fiber, resistant starch, color, and texture in wet foods"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Bananas are safe, but sugar and calories add up: a 100 g piece is 89 kcal, which is a large share of a small dog's treat allowance. Diabetic dogs are better managed on consistent diets without added simple sugars. Given free choice, dogs pick diets low in carbohydrate.",
+      "qualityNote": "Bananas are safe, but sugar and calories add up: a 100 g piece is 89 kcal, which is a large share of a small dog's treat allowance. Diabetic dogs are usually managed on fiber-enriched diets, so check sugary extras with your vet. Given free choice, dogs pick diets low in carbohydrate.",
       "wattsPosition": "neutral",
       "wattsTake": "A safe, potassium-rich fruit that's high in sugar for a treat. Fine in small amounts. Neutral.",
       "citations": [
@@ -1419,7 +1419,7 @@
         "Kibble structure: starch is needed for extrusion"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Dogs handle cooked starch well; they carry extra copies of starch-digesting genes compared with wolves, and in a study of six extruded flours, barley starch was more than 99% digested. Barley produced the highest wet fecal weight (175 g a day) of the six flours, reflecting its fiber. Given free choice, though, dogs chose diets with only about 7% of energy from carbohydrate, so barley should support, not replace, animal protein.",
+      "qualityNote": "Dogs handle cooked starch well; they carry extra copies of starch-digesting genes compared with wolves, and in a study of six extruded flours, barley starch was more than 99% digested. Barley tended to produce the highest wet fecal weight (175 g a day) of the six flours, and the loosest stools, reflecting its fiber. Given free choice, though, dogs chose diets with only about 7% of energy from carbohydrate, so barley should support, not replace, animal protein.",
       "wattsPosition": "neutral",
       "wattsTake": "A digestible grain with useful fiber, best in whole-grain form. Neutral; avoid for dogs with diagnosed gluten sensitivity.",
       "citations": [
@@ -1880,6 +1880,16 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Coyner & Schick, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30371955/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Loftus & Wakshlag, 2015",
           "url": "https://pubmed.ncbi.nlm.nih.gov/30101096/",
           "publisher": "PubMed"
@@ -2287,7 +2297,7 @@
         "Uses parts of the animal not sold for human food, which keeps cost down and reduces waste"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Rendering quality varies by supplier: rendered meals had 79-85% total amino acid digestibility versus 90-96% for freeze-dried raw meals in one assay, and processing temperature affected digestibility more than ash in a dog study. Rendered fats oxidize in storage, so the preservative named on the fat and the food's freshness both matter. Complete diets built on rendered meals still performed well in healthy dogs.",
+      "qualityNote": "Rendering quality varies by supplier: rendered meals had 79-85% total amino acid digestibility versus 90-96% for freeze-dried raw meals in a rooster assay, and in rooster and dog assays, processing temperature changed the amino acid digestibility of meat and bone meal while ash content had no consistent effect.",
       "wattsPosition": "good",
       "wattsTake": "A named, concentrated protein that's less digestible than gently cooked beef. Good from a quality supplier; not for beef-allergic dogs.",
       "citations": [
@@ -2337,18 +2347,13 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Gagné et al., 2013",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/23971845/",
+          "title": "Johnson et al., 1998",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9581935/",
           "publisher": "PubMed"
         },
         {
           "title": "Spitze et al., 2003",
           "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
-          "publisher": "PubMed"
-        },
-        {
-          "title": "Johnson et al., 1998",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/9581935/",
           "publisher": "PubMed"
         },
         {
@@ -2399,6 +2404,11 @@
         {
           "title": "Nemser et al., 2014",
           "url": "https://pubmed.ncbi.nlm.nih.gov/24824368/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Gagné et al., 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23971845/",
           "publisher": "PubMed"
         },
         {
@@ -2608,7 +2618,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Donadelli et al., 2019",
+          "title": "Donadelli & Aldrich, 2019",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31414126/",
           "publisher": "PubMed"
         },
@@ -2684,7 +2694,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Donadelli et al., 2019",
+          "title": "Donadelli & Aldrich, 2019",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31414126/",
           "publisher": "PubMed"
         },
@@ -2818,7 +2828,7 @@
         "Color and as part of whole-food ingredients like carrots and sweet potato"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Beta-carotene is well tolerated in dogs at the doses studied (up to 100 mg a day for 30 days). Absorption varies between individuals: some dogs were low absorbers and had weaker immune responses at the same dose. Like other carotenoids, it's sensitive to oxidation, so freshness matters.",
+      "qualityNote": "Dog absorption studies have fed up to 200 mg as a single dose and up to 100 mg a day for 30 days. Absorption varies between individuals: some dogs were low absorbers and had weaker immune responses at the same dose. Like other carotenoids, it breaks down in storage: provitamin A carotenoids in milled maize fell 28 to 68% over 90 days, so freshness matters.",
       "wattsPosition": "good",
       "wattsTake": "A well-absorbed provitamin A with good immune data in dogs. Good for dogs; cats still need preformed vitamin A.",
       "citations": [
@@ -2861,6 +2871,11 @@
           "title": "USDA, beef liver",
           "url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
           "publisher": "USDA FoodData Central"
+        },
+        {
+          "title": "Ortiz et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29543454/",
+          "publisher": "PubMed"
         },
         {
           "title": "Riaz et al., 2009",
@@ -2978,8 +2993,8 @@
       "category": "preservative",
       "whatItIs": "BHT (butylated hydroxytoluene) is a synthetic antioxidant that keeps fats from going rancid, allowed in animal feed when total antioxidants stay at or below 0.02% of the fat. Unlike BHA, it isn't listed as a carcinogen: a 2012 EU review concluded it isn't genotoxic, that any liver tumors in long-term rat studies occurred above a safe threshold, and set an acceptable daily intake of 0.25 mg/kg body weight. High doses have caused liver, kidney, and lung effects in rodents. A Dutch cohort found no link between usual BHT intake and stomach cancer. We rate it Avoid because natural antioxidants can do the same job.",
       "whyUsed": [
-        "Prevents fat rancidity during long storage",
-        "Inexpensive and effective at low levels"
+        "Slows fat rancidity, a real problem since fats in dry dog food oxidize over months of storage",
+        "Used at low levels, with total antioxidants capped at 0.02% of the fat"
       ],
       "nutritionValue": "none",
       "qualityNote": "Fats in dry dog food oxidize over months of storage, especially highly unsaturated oils, and a single natural antioxidant at one dose didn't protect every fat type in a 2026 study. BHT's appeal is that it's cheap and forgiving. Its safety record is better than BHA's: the EU panel found it not genotoxic and set an intake limit based on reproductive and liver enzyme effects in rats.",
@@ -3662,15 +3677,15 @@
         "broken rice"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Rice is one of the most digestible starches for dogs: in a six-starch study, rice diets had among the highest digestibility, with starch digestibility over 98%. White and brown rice have similar calories and protein, but brown rice keeps more fiber and minerals. Rice takes up arsenic, and dogs on rice-based diets had higher hair arsenic in a small study. Neutral: a good energy source when it isn't the bulk of the diet.",
+      "whatItIs": "Rice is one of the most digestible starches for dogs: in a six-starch study, rice diets had among the highest digestibility, with starch digestibility over 98%. White and brown rice have similar calories and protein, but brown rice keeps more fiber and minerals. Rice is a dietary source of inorganic arsenic, and dogs on rice-based diets had higher hair arsenic in a small study. Neutral: a good energy source when it isn't the bulk of the diet.",
       "whyUsed": [
         "Highly digestible energy",
         "Kibble structure: starch helps kibble expand and hold together",
-        "Rarely allergenic",
+        "Not among the common dog food allergens",
         "Mild flavor and low cost"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Arsenic: rice takes up more inorganic arsenic than most grains. In a small Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors flagged long-term rice-based feeding as a chronic exposure risk. The study had 16 dogs and measured hair, not health.",
+      "qualityNote": "Arsenic: rice is a known dietary source of inorganic arsenic. In a small Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors flagged long-term rice-based feeding as a chronic exposure risk. The study had 16 dogs and measured hair, not health.",
       "wattsPosition": "neutral",
       "wattsTake": "A highly digestible, rarely allergenic carbohydrate. Neutral: fine as an energy source, not as the bulk of the diet, partly because of arsenic.",
       "citations": [
@@ -3763,7 +3778,7 @@
         "dried broccoli"
       ],
       "category": "produce",
-      "whatItIs": "Broccoli is a low-calorie cruciferous vegetable: 34 kcal, 89.2 mg vitamin C, 102 µg vitamin K, and 1,400 µg lutein plus zeaxanthin per 100 g raw. Dogs absorb its sulforaphane, which peaked in blood 4 hours after a broccoli sprout supplement. Concerns that brassicas harm the thyroid mostly haven't held up in a large review, especially with adequate iodine. Good in modest amounts as part of a balanced diet.",
+      "whatItIs": "Broccoli is a low-calorie cruciferous vegetable: 34 kcal, 89.2 mg vitamin C, 102 µg vitamin K, and 1,400 µg lutein plus zeaxanthin per 100 g raw. Dogs absorb its sulforaphane, which peaked in blood 4 hours after a broccoli sprout supplement. Concerns that brassicas harm the thyroid mostly haven't held up in people in a large review, especially with adequate iodine. Good in modest amounts as part of a balanced diet.",
       "whyUsed": [
         "Vitamins and antioxidants: vitamin C, vitamin K, folate, lutein",
         "Fiber (2.6 g per 100 g)",
@@ -4016,7 +4031,7 @@
         "organic butternut squash"
       ],
       "category": "vegetable",
-      "whatItIs": "Butternut squash is a winter squash with 45 kcal, 2.0 g fiber, 352 mg potassium, and 4,230 µg beta-carotene per 100 g raw, more fiber and beta-carotene than raw pumpkin. Dogs absorb beta-carotene and can use it for vitamin A, and in Beagles it raised some immune responses. Cooked plain squash is safe. Bitter-tasting squash is a different matter: it has caused vomiting and diarrhea in people. Good: a nutritious vegetable in small amounts. This page also covers squash listed generically on labels.",
+      "whatItIs": "Butternut squash is a winter squash with 45 kcal, 2.0 g fiber, 352 mg potassium, and 4,230 µg beta-carotene per 100 g raw, more fiber and beta-carotene than raw pumpkin. Dogs absorb beta-carotene, and in Beagles it raised some immune responses. Cooked plain squash is safe. Bitter-tasting squash is a different matter: it has caused vomiting and diarrhea in people. Good: a nutritious vegetable in small amounts. This page also covers squash listed generically on labels.",
       "whyUsed": [
         "Beta-carotene and vitamin A activity",
         "Fiber for stool quality",
@@ -4063,8 +4078,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         },
         {
@@ -4327,7 +4342,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "de Jonge & Gans, 2012",
+          "title": "de Jonge et al., 2012",
           "url": "https://pubmed.ncbi.nlm.nih.gov/22914054/",
           "publisher": "PubMed"
         }
@@ -4453,7 +4468,7 @@
         "calcium d-pantothenate"
       ],
       "category": "vitamin",
-      "whatItIs": "Calcium pantothenate is the stable, supplemental form of pantothenic acid (vitamin B5), which the body uses to make coenzyme A for energy metabolism. AAFCO requires at least 12 mg/kg in dog food and 5.75 mg/kg in cat food (dry matter). Calcium pantothenate is stable through extrusion. A dog study showed how important B5 is: a drug that blocks pantothenic acid caused liver failure that added pantothenic acid prevented. Good: a standard, necessary vitamin.",
+      "whatItIs": "Calcium pantothenate is the stable, supplemental form of pantothenic acid (vitamin B5), which the body uses to make coenzyme A for energy metabolism. AAFCO requires at least 12 mg/kg in dog food and 5.75 mg/kg in cat food (dry matter). Calcium pantothenate is stable through extrusion. A dog study showed how important B5 is: a drug that blocks pantothenic acid caused fatty liver and coma, which added pantothenic acid prevented. Good: a standard, necessary vitamin.",
       "whyUsed": [
         "Meeting AAFCO minimums for dogs and cats",
         "Stability: calcium pantothenate survives extrusion well"
@@ -4620,7 +4635,7 @@
       "wattsTake": "A plant protein and fiber with some antinutrients and little dog-specific evidence. Neutral as a minor ingredient.",
       "citations": [
         {
-          "title": "Kandel et al., 2025",
+          "title": "Kandel et al., 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40034462/",
           "publisher": "PubMed"
         },
@@ -4668,14 +4683,14 @@
         "rapeseed oil"
       ],
       "category": "fat",
-      "whatItIs": "Canola oil is low erucic acid rapeseed oil: US rules cap erucic acid at 2% of its fatty acids. Per 100 g it has 63.3 g monounsaturated fat, 18.6 g linoleic acid (omega-6), and 9.14 g alpha-linolenic acid (plant omega-3), a ratio of about 2:1, far inside AAFCO's 30:1 maximum. In a 16-week study, dogs given canola, flaxseed, or camelina oil all had softer, shinier coats with no differences between oils. It has no EPA or DHA, and dogs convert little ALA into them. Neutral: a reasonable plant oil, not a substitute for fish oil.",
+      "whatItIs": "Canola oil is low erucic acid rapeseed oil: US rules cap erucic acid at 2% of its fatty acids. Per 100 g it has 63.3 g monounsaturated fat, 18.6 g linoleic acid (omega-6), and 9.14 g alpha-linolenic acid (plant omega-3), a ratio of about 2:1, far inside AAFCO's 30:1 maximum. In a 16-week study, dogs given canola, flaxseed, or camelina oil all had softer, shinier coats with no differences between oils. It has no EPA or DHA, and in dogs fed ALA-rich flaxseed, blood EPA rose but no DHA appeared. Neutral: a reasonable plant oil, not a substitute for fish oil.",
       "whyUsed": [
         "Essential linoleic acid: AAFCO requires at least 1.1% (adult) and 1.3% (growth) of dry matter",
         "Plant omega-3 (ALA)",
         "Energy and palatability at moderate cost"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Canola oil's profile is balanced compared with most plant oils, and its lower polyunsaturated content makes it less prone to oxidation than soybean or sunflower oil, though any unsaturated oil needs antioxidant protection. Its ALA doesn't replace EPA and DHA, which carry the evidence for arthritis pain relief in dogs. In a crossover study in 12 dogs, a high-fat meal with canola oil didn't raise pancreatic markers more than butter or a medium-chain fat blend.",
+      "qualityNote": "Canola oil's profile is balanced compared with most plant oils. In a kibble storage study, oils highest in polyunsaturated fat (algae, flax, and camelina) oxidized fastest, and an added antioxidant blend didn't consistently slow oxidation. Its ALA doesn't replace EPA and DHA, which carry the evidence for arthritis pain relief in dogs.",
       "wattsPosition": "neutral",
       "wattsTake": "A balanced plant oil with a favorable omega ratio and low saturated fat, but no EPA or DHA. Neutral.",
       "citations": [
@@ -4835,7 +4850,7 @@
         "dried carrots"
       ],
       "category": "produce",
-      "whatItIs": "Carrots are a low-calorie vegetable rich in beta-carotene: about 8,280 mcg per 100 g raw, plus 2.8 g of fiber and 41 kcal. Dogs absorb beta-carotene and can convert it to vitamin A, and supplemental beta-carotene improved some immune measures in Beagle studies. Carrots are safe for dogs; cut them to a safe size, and keep them within the 10% limit for extras.",
+      "whatItIs": "Carrots are a low-calorie vegetable rich in beta-carotene: about 8,280 mcg per 100 g raw, plus 2.8 g of fiber and 41 kcal. Dogs absorb beta-carotene into their blood and white blood cells, and supplemental beta-carotene improved some immune measures in Beagle studies. Carrots are safe for dogs; cut them to a safe size, and keep them within the 10% limit for extras.",
       "whyUsed": [
         "Carotenoids: beta-carotene and alpha-carotene, which dogs can convert to vitamin A",
         "Fiber: about 2.8 g per 100 g raw",
@@ -5125,8 +5140,8 @@
           "publisher": "USDA FoodData Central"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         },
         {
@@ -5135,7 +5150,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Celery allergy review, 2025",
+          "title": "Kosztulska et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40565300/",
           "publisher": "PubMed"
         },
@@ -5204,8 +5219,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Toresson et al., 2017",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/28128683/",
+          "title": "Chang et al., 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36054643/",
           "publisher": "PubMed"
         },
         {
@@ -5320,7 +5335,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Dog bladder cancer organoid study, 2025",
+          "title": "Shinohara et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/39756955/",
           "publisher": "PubMed"
         },
@@ -5365,7 +5380,7 @@
         "Digestive and skin traditions"
       ],
       "nutritionValue": "low",
-      "qualityNote": "The calming evidence comes from people with diagnosed anxiety taking standardized extracts: 57 patients over 8 weeks and 1,500 mg daily in the longer trial. Amounts in dog chews are usually not disclosed, and supplement contents don't always match labels. The ASPCA toxicity listing is for the Roman chamomile plant and lists signs including contact dermatitis and allergic reactions.",
+      "qualityNote": "The calming evidence comes from people with diagnosed anxiety taking standardized extracts: 57 patients over 8 weeks and 1,500 mg daily in the longer trial. Amounts in dog chews are usually not disclosed, and pet supplements don't always match their labels: only 4 of 15 pet probiotics with specific counts met their label claims. The ASPCA toxicity listing is for the Roman chamomile plant and lists signs including contact dermatitis and allergic reactions.",
       "wattsPosition": "caution",
       "wattsTake": "Human anxiety data, no oral dog trials, and an ASPCA toxicity listing for Roman chamomile. Small amounts are unlikely to matter, but there's no proven benefit to offset the risk. Caution.",
       "citations": [
@@ -5414,7 +5429,7 @@
         "agaricus bisporus extract"
       ],
       "category": "supplement",
-      "whatItIs": "Champignon mushroom extract comes from white button mushrooms (Agaricus bisporus) and is added to pet foods to reduce stool and breath odor. The idea rests on human research: mushroom extract reduced sulfur compounds after garlic in people, likely through reactions between its polyphenols and odorous thiols. We found no published studies of champignon extract in dogs or cats. In dogs, other agents (charcoal, yucca, zinc acetate) did cut odorous hydrogen sulfide in flatulence. Neutral: plausible, but unproven in pets.",
+      "whatItIs": "Champignon mushroom extract comes from white button mushrooms (Agaricus bisporus) and is added to pet foods to reduce stool and breath odor. The idea rests on human research: mushroom extract reduced sulfur compounds after garlic in people, likely through reactions between its polyphenols and odorous thiols. We found no published studies of champignon extract in dogs or cats. In dogs, other agents (charcoal, yucca, zinc acetate) cut the share of bad-smelling flatulence episodes. Neutral: plausible, but unproven in pets.",
       "whyUsed": [
         "Stool and breath odor claims based on human research",
         "Natural-sounding odor control for indoor pets"
@@ -5558,7 +5573,7 @@
         "chicken meat"
       ],
       "category": "protein",
-      "whatItIs": "Chicken is the most common named protein in pet food. Raw chicken meat and skin is about 66% water, with 18.6 g protein per 100 g, which is why \"chicken\" can be listed first while contributing less protein than it seems. Gently cooked chicken had the highest amino acid digestibility in one comparison, above chicken meal. Chicken is also among the most commonly reported food allergens in dogs and cats.",
+      "whatItIs": "Chicken is the most common named protein in pet food. Raw chicken meat and skin is about 66% water, with 18.6 g protein per 100 g, which is why \"chicken\" can be listed first while contributing less protein than it seems. In a rooster digestibility assay used to test pet food ingredients, steamed chicken had the highest amino acid digestibility, above chicken meal. Chicken is also among the most commonly reported food allergens in dogs and cats.",
       "whyUsed": [
         "High-quality protein with a strong amino acid profile",
         "Palatability for dogs and cats",
@@ -5803,7 +5818,7 @@
           "publisher": "ntp.niehs.nih.gov"
         },
         {
-          "title": "McCracken et al., 2026",
+          "title": "McCracken et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41551234/",
           "publisher": "PubMed"
         },
@@ -6193,11 +6208,6 @@
           "title": "Salaun et al., 2017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/27278300/",
           "publisher": "PubMed"
-        },
-        {
-          "title": "Bryan & Frank, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
-          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -6351,7 +6361,7 @@
         "gram flour"
       ],
       "category": "vegetable",
-      "whatItIs": "Chickpeas (garbanzo beans) are pulses with 20.5 g protein and 12.2 g fiber per 100 g dried. In a lab assay, garbanzo bean amino acids were highly digestible, with the highest energy of five pulses tested, but methionine was the first-limiting amino acid for dogs in every pulse. Chickpeas are among the pulses in FDA's DCM investigation of grain-free diets. Neutral: fine as a minor ingredient; avoid pulse-heavy formulas.",
+      "whatItIs": "Chickpeas (garbanzo beans) are pulses with 20.5 g protein and 12.2 g fiber per 100 g dried. In a rooster digestibility assay, garbanzo bean amino acids were highly digestible, with the highest energy of five pulses tested, but methionine was the first-limiting amino acid for dogs in every pulse. Chickpeas are among the pulses in FDA's DCM investigation of grain-free diets. Neutral: fine as a minor ingredient; avoid pulse-heavy formulas.",
       "whyUsed": [
         "Grain-free carbohydrate and binder",
         "Plant protein and fiber",
@@ -6448,7 +6458,7 @@
         "whole chickpeas"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Chickpeas (garbanzo beans) are pulses with 20.5 g protein and 12.2 g fiber per 100 g dried. In a lab assay, garbanzo bean amino acids were highly digestible, with the highest energy of five pulses tested, but methionine was the first-limiting amino acid for dogs in every pulse. Chickpeas are among the pulses in FDA's DCM investigation of grain-free diets. Neutral: fine as a minor ingredient; avoid pulse-heavy formulas.",
+      "whatItIs": "Chickpeas (garbanzo beans) are pulses with 20.5 g protein and 12.2 g fiber per 100 g dried. In a rooster digestibility assay, garbanzo bean amino acids were highly digestible, with the highest energy of five pulses tested, but methionine was the first-limiting amino acid for dogs in every pulse. Chickpeas are among the pulses in FDA's DCM investigation of grain-free diets. Neutral: fine as a minor ingredient; avoid pulse-heavy formulas.",
       "whyUsed": [
         "Grain-free carbohydrate and binder",
         "Plant protein and fiber",
@@ -6544,14 +6554,14 @@
         "chlorella powder"
       ],
       "category": "active",
-      "whatItIs": "Chlorella (Chlorella vulgaris) is a single-celled green microalga. In an analysis for dog nutrition, its essential amino acids exceeded dog requirements except methionine and cysteine, but it lacked linoleic acid, arachidonic acid, and EPA. In a 2023 dog study, adding up to 1.5% chlorella didn't harm intake or digestibility, raised protein digestibility, and shifted gut bacteria, though dogs preferred the diet without it. Human trials on weight and metabolic markers are inconclusive. Neutral: promising but early.",
+      "whatItIs": "Chlorella (Chlorella vulgaris) is a single-celled green microalga. In an analysis for dog nutrition, its essential amino acids exceeded dog requirements except methionine and cysteine, but it was deficient in linoleic acid, arachidonic acid, and EPA relative to dog requirements. In a 2023 dog study, adding up to 1.5% chlorella didn't harm intake or digestibility, raised protein digestibility, and shifted gut bacteria, though dogs preferred the diet without it. Human trials on weight and metabolic markers are inconclusive. Neutral: promising but early.",
       "whyUsed": [
         "Sustainable protein and micronutrient positioning",
         "Gut and immune marketing based on microbiota changes",
         "\"Green superfood\" label appeal"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Chlorella has a reasonable nutrient profile but gaps for dogs: low methionine and cysteine, and no linoleic acid, arachidonic acid, or EPA. At 1.5% of the diet, dogs ate normally but preferred the reference diet in palatability tests. Algae supplements vary in quality, and pet supplement labels aren't always accurate.",
+      "qualityNote": "Chlorella has a reasonable nutrient profile but gaps for dogs: low methionine and cysteine, and too little linoleic acid, arachidonic acid, and EPA to meet dog requirements. At 1.5% of the diet, dogs ate normally but preferred the reference diet in palatability tests. Algae supplements vary in quality, and pet supplement labels aren't always accurate.",
       "wattsPosition": "neutral",
       "wattsTake": "A nutrient-rich microalga with early, mildly positive dog data and lower palatability. Neutral.",
       "citations": [
@@ -7400,7 +7410,7 @@
         "Gut support: higher fecal IgA and microbiota stability in that trial"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "The positive dog trial used 0.1% of the diet for 40 weeks; the atopic dermatitis trial used 0.2% of dry matter for 4 weeks and found no differences in itch, skin scores, immune cell activity, or inflammation markers. Products vary in collection timing and processing, and supplement contents don't always match labels. A 2025 review notes that research on colostrum in dogs is still limited.",
+      "qualityNote": "The positive dog trial used 0.1% of the diet for 40 weeks; the atopic dermatitis trial used 0.2% of dry matter for 4 weeks and found no differences in itch, skin scores, immune cell activity, or inflammation markers. Products vary in collection timing and processing, and pet supplements such as probiotics often haven't matched their labels. A 2025 review notes that research on colostrum in dogs is still limited.",
       "wattsPosition": "good",
       "wattsTake": "A bioactive dairy ingredient with one encouraging dog immune study and one null trial. Good, but don't expect it to treat disease.",
       "citations": [
@@ -7504,7 +7514,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Zentek & Dämmrich, 1991",
+          "title": "Zentek et al., 1991",
           "url": "https://pubmed.ncbi.nlm.nih.gov/1771977/",
           "publisher": "PubMed"
         },
@@ -7598,7 +7608,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Zentek & Dämmrich, 1991",
+          "title": "Zentek et al., 1991",
           "url": "https://pubmed.ncbi.nlm.nih.gov/1771977/",
           "publisher": "PubMed"
         },
@@ -7672,7 +7682,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Center et al., 2026",
+          "title": "Center et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41275602/",
           "publisher": "PubMed"
         },
@@ -7707,7 +7717,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Zentek & Dämmrich, 1991",
+          "title": "Zentek et al., 1991",
           "url": "https://pubmed.ncbi.nlm.nih.gov/1771977/",
           "publisher": "PubMed"
         },
@@ -7793,7 +7803,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Zentek & Dämmrich, 1991",
+          "title": "Zentek et al., 1991",
           "url": "https://pubmed.ncbi.nlm.nih.gov/1771977/",
           "publisher": "PubMed"
         },
@@ -8145,10 +8155,10 @@
         "CGM"
       ],
       "category": "protein",
-      "whatItIs": "Corn Gluten Meal is the protein-rich fraction left after corn wet-milling. It's highly digestible: in a 2023 study it had among the highest amino acid digestibilities of the protein ingredients tested, and dogs digested plant protein as well as animal protein in feeding trials. Its weakness is amino acid balance, and it raises a food's protein percentage cheaply. We rate it Caution because we prefer foods built on animal protein, not because it's unsafe.",
+      "whatItIs": "Corn Gluten Meal is the protein-rich fraction left after corn wet-milling. It's highly digestible: in a 2023 rooster assay used to estimate digestibility for pet food ingredients, it had among the highest amino acid digestibilities of the protein ingredients tested, and dogs digested plant protein as well as animal protein in feeding trials. Its weakness is amino acid balance, and it raises a food's protein percentage cheaply. We rate it Caution because we prefer foods built on animal protein, not because it's unsafe.",
       "whyUsed": [
         "Protein at low cost: it raises the crude protein figure on the label more cheaply than meat or meat meals.",
-        "High digestibility: its amino acids are well digested.",
+        "High digestibility: its amino acids were well digested in a rooster assay used for pet food ingredients.",
         "Firm stools: in a 2025 feeding study, dogs fed a corn gluten meal diet had firmer, drier stools than dogs fed a newer corn protein ingredient.",
         "Color: it contains yellow carotenoid pigments, which a review notes may support immune health if concentrated."
       ],
@@ -8301,7 +8311,7 @@
       "category": "carbohydrate",
       "whatItIs": "Corn starch is the purified starch of corn: 91.3 g carbohydrate, 0.26 g protein, and 0.9 g fiber per 100 g. Dogs digest cooked corn starch almost completely; starch digestibility exceeded 99% in an extruded corn-based diet. But corn produced faster glucose and insulin responses than sorghum or legumes, and corn starch carries none of corn's protein, fiber, or vitamins. We rate it Caution as a refined filler; it's safe, but it adds calories without other nutrition.",
       "whyUsed": [
-        "Kibble expansion and binding during extrusion",
+        "Kibble expansion and binding during extrusion; starch is a major part of dry dog foods",
         "Thickening in wet foods and gravies",
         "Low-cost digestible energy",
         "Very low protein, which makes it useful in some limited-ingredient and hydrolyzed formulas"
@@ -8471,7 +8481,7 @@
         "Kibble structure: starch is needed for extrusion"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Dogs handle cooked starch well; they carry extra copies of starch-digesting genes compared with wolves, and in a study of six extruded flours, barley starch was more than 99% digested. Barley produced the highest wet fecal weight (175 g a day) of the six flours, reflecting its fiber. Given free choice, though, dogs chose diets with only about 7% of energy from carbohydrate, so barley should support, not replace, animal protein.",
+      "qualityNote": "Dogs handle cooked starch well; they carry extra copies of starch-digesting genes compared with wolves, and in a study of six extruded flours, barley starch was more than 99% digested. Barley tended to produce the highest wet fecal weight (175 g a day) of the six flours, and the loosest stools, reflecting its fiber. Given free choice, though, dogs chose diets with only about 7% of energy from carbohydrate, so barley should support, not replace, animal protein.",
       "wattsPosition": "neutral",
       "wattsTake": "A digestible grain with useful fiber, best in whole-grain form. Neutral; avoid for dogs with diagnosed gluten sensitivity.",
       "citations": [
@@ -8656,7 +8666,7 @@
         "Low-calorie bulk in treats"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Cucumber is safe but nutritionally light; its main value is as a crunchy, low-calorie snack. Watch for bitterness: bitter-tasting cucurbits contain compounds that caused digestive illness in people in French poison center reports, so discard any cucumber that tastes unusually bitter. Pickles are a different food: 809 mg sodium per 100 g, and some recipes include garlic or onion, which are toxic to dogs.",
+      "qualityNote": "Cucumber is safe but nutritionally light; its main value is as a crunchy, low-calorie snack. Watch for bitterness: bitter-tasting squash, a cucumber relative, caused digestive illness in people in French poison center reports, so discard any cucumber that tastes unusually bitter. Pickles are a different food: 809 mg sodium per 100 g, and some recipes include garlic or onion, which are toxic to dogs.",
       "wattsPosition": "neutral",
       "wattsTake": "A safe, very low-calorie snack. Nutritionally minor in dog food. Neutral.",
       "citations": [
@@ -8671,8 +8681,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         },
         {
@@ -8789,7 +8799,7 @@
         "Traditional diuretic use"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Most dandelion research is in cells and rodents, covering antioxidant, anti-inflammatory, and antibacterial effects. The diuretic claim has mixed human data: a fresh-leaf extract increased urination frequency after the first dose but not the third, and root powder showed no significant extra urine output (p = 0.13). Botanical products vary, and supplement contents don't always match labels.",
+      "qualityNote": "Most dandelion research is in cells and rodents, covering antioxidant, anti-inflammatory, and antibacterial effects. The diuretic claim has mixed human data: a fresh-leaf extract increased urination frequency after the first dose but not the third, and root powder showed no significant extra urine output (p = 0.13).",
       "wattsPosition": "neutral",
       "wattsTake": "A low-risk botanical and inulin source with mostly lab evidence and one small dog study of a herb mix. Neutral: don't expect measurable liver or diuretic effects.",
       "citations": [
@@ -8942,11 +8952,11 @@
         "dehydrated alfalfa"
       ],
       "category": "fiber",
-      "whatItIs": "Alfalfa nutrient concentrate is a protein-and-pigment concentrate made by pressing juice from fresh alfalfa leaves and drying the coagulated solids; dehydrated alfalfa meal or pellets are simply the dried, ground plant. EU authorities have approved alfalfa protein concentrate as a novel food for people. Alfalfa contains L-canavanine, an amino acid linked to lupus-like disease in monkeys fed alfalfa sprouts, and saponins that bind cholesterol. Neither has been studied in dogs at pet food levels. Neutral: a minor plant ingredient with little dog-specific evidence.",
+      "whatItIs": "Alfalfa nutrient concentrate is a protein-and-pigment concentrate made by pressing juice from fresh alfalfa leaves and drying the coagulated solids; dehydrated alfalfa meal or pellets are simply the dried, ground plant. EU authorities have approved alfalfa protein concentrate as a novel food for people. Alfalfa contains L-canavanine, an amino acid linked to lupus-like disease in monkeys fed alfalfa sprouts, and saponins that lowered cholesterol in cholesterol-fed rabbits. Neither has been studied in dogs at pet food levels. Neutral: a minor plant ingredient with little dog-specific evidence.",
       "whyUsed": [
         "\"Green superfood\" label appeal",
         "Plant protein and pigments in concentrate form",
-        "Fiber in dehydrated meal or pellet form"
+        "Fiber in dehydrated meal or pellet form; in Beagles, the type of fiber in a diet changed stool consistency"
       ],
       "nutritionValue": "low",
       "qualityNote": "Alfalfa is used in small amounts, so its nutritional contribution to a complete food is modest. Two natural compounds deserve mention. L-canavanine, an arginine look-alike in alfalfa, was implicated when a volunteer and monkeys fed alfalfa seed or sprouts developed lupus-like autoimmunity; it alters immune cell function in lab studies.",
@@ -9098,7 +9108,7 @@
         "DHA"
       ],
       "category": "active",
-      "whatItIs": "EPA and DHA are the long-chain omega-3 fatty acids in fish, krill, and algal oils. Dogs make little EPA and almost no DHA from plant omega-3 (ALA), so foods need direct sources. The strongest dog evidence is for arthritis: in 38 dogs, a food with 3.5% fish oil omega-3s improved weight bearing over 90 days. DHA supports puppy development, and AAFCO sets a combined EPA plus DHA minimum of 0.05% of dry matter for growing dogs. High doses can affect platelets, digestion, and wound healing. Good.",
+      "whatItIs": "EPA and DHA are the long-chain omega-3 fatty acids in fish, krill, and algal oils. Dogs fed plant omega-3 (ALA) from flaxseed raised blood EPA but showed no DHA, so foods need direct sources. The strongest dog evidence is for arthritis: in 38 dogs, a food with 3.5% fish oil omega-3s improved weight bearing over 90 days. DHA supports puppy development, and AAFCO sets a combined EPA plus DHA minimum of 0.05% of dry matter for growing dogs. High doses can affect platelets, digestion, and wound healing. Good.",
       "whyUsed": [
         "Joint support: the best-studied use in dogs",
         "Growth diets: AAFCO's growth profile includes 0.05% EPA plus DHA",
@@ -9367,7 +9377,7 @@
         "kelp powder"
       ],
       "category": "additive",
-      "whatItIs": "Dried kelp is seaweed used as a natural mineral and iodine source. Its iodine varies enormously: in 224 seaweed products, median iodine was 110 µg per gram, with a wide range, and most labels didn't state it. AAFCO caps dog food iodine at 11 mg/kg and cat food at 9 mg/kg (dry matter), so kelp needs to be dosed carefully. In dogs, adding several seaweeds at 15 g/kg didn't change gut measures. Good in measured amounts; risky as a home add-on.",
+      "whatItIs": "Dried kelp is seaweed used as a natural mineral and iodine source. Its iodine varies enormously: in a survey of 224 seaweed products, only 10% stated iodine content, and among products with enough information the median was 110 µg per gram, ranging widely (middle half 21 to 503 µg/g). AAFCO caps dog food iodine at 11 mg/kg and cat food at 9 mg/kg (dry matter), so kelp needs to be dosed carefully. In dogs, adding several seaweeds at 15 g/kg didn't change gut measures. Good in measured amounts; risky as a home add-on.",
       "whyUsed": [
         "Natural iodine for thyroid hormone production",
         "Minerals and trace elements",
@@ -9561,8 +9571,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         }
       ],
@@ -9736,7 +9746,7 @@
         "Some linoleic acid toward AAFCO minimums"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Duck fat is a reasonable, digestible fat; dogs digested about 98% of fat in a high-fat diet. Its polyunsaturated content means it needs antioxidant protection against oxidation during storage. It contains essentially no EPA or DHA, so omega-3s need a marine source.",
+      "qualityNote": "Duck fat is a reasonable, digestible fat; dogs digested about 98% of fat in a high-fat diet. In a 15-month storage test of coated kibble, poultry fats including duck fat oxidized more slowly than polyunsaturated oils such as algae, flax, and camelina. It contains essentially no EPA or DHA.",
       "wattsPosition": "good",
       "wattsTake": "A palatable, digestible poultry fat similar to chicken fat. Good; don't rely on duck as a chicken-allergy fix.",
       "citations": [
@@ -10261,7 +10271,7 @@
         "EPA"
       ],
       "category": "active",
-      "whatItIs": "EPA and DHA are the long-chain omega-3 fatty acids in fish, krill, and algal oils. Dogs make little EPA and almost no DHA from plant omega-3 (ALA), so foods need direct sources. The strongest dog evidence is for arthritis: in 38 dogs, a food with 3.5% fish oil omega-3s improved weight bearing over 90 days. DHA supports puppy development, and AAFCO sets a combined EPA plus DHA minimum of 0.05% of dry matter for growing dogs. High doses can affect platelets, digestion, and wound healing. Good.",
+      "whatItIs": "EPA and DHA are the long-chain omega-3 fatty acids in fish, krill, and algal oils. Dogs fed plant omega-3 (ALA) from flaxseed raised blood EPA but showed no DHA, so foods need direct sources. The strongest dog evidence is for arthritis: in 38 dogs, a food with 3.5% fish oil omega-3s improved weight bearing over 90 days. DHA supports puppy development, and AAFCO sets a combined EPA plus DHA minimum of 0.05% of dry matter for growing dogs. High doses can affect platelets, digestion, and wound healing. Good.",
       "whyUsed": [
         "Joint support: the best-studied use in dogs",
         "Growth diets: AAFCO's growth profile includes 0.05% EPA plus DHA",
@@ -10431,7 +10441,7 @@
       "whyUsed": [
         "Strong antioxidant for fats and fat-soluble vitamins",
         "Fish meal stabilization: ethoxyquin and its transformation products are found in fish meal and farmed salmon",
-        "Low cost and effectiveness at 25 to 50 mg/kg of feed"
+        "Effectiveness at 25 to 50 mg/kg of complete feed"
       ],
       "nutritionValue": "none",
       "qualityNote": "The US limit is 150 ppm, and feeds containing it must state \"Ethoxyquin, a preservative\" or an equivalent statement. EU scientists proposed a much lower maximum of 50 mg/kg of complete feed, counted as the sum of ethoxyquin and its transformation products. For dogs specifically, 11 mg/kg of complete feed was considered potentially safe in 2015, but no conclusion was possible for cats.",
@@ -10486,7 +10496,7 @@
         "Natural astaxanthin that helps stabilize the oil"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Krill oil usually contains less EPA+DHA per gram than concentrated fish oils, so the dose per serving matters, and omega-3 label claims often don't match measured content. Omega-3s oxidize during storage. Tropomyosin, the main crustacean allergen, was detected in commercial krill oils, so avoid krill for dogs with known shellfish allergy or during a strict elimination trial.",
+      "qualityNote": "Krill oil usually contains less EPA+DHA per gram than concentrated fish oils, so the dose per serving matters, and fish oil supplements for dogs have fallen short of their EPA or DHA label claims. Omega-3s oxidize during storage. Tropomyosin, the main crustacean allergen, was detected in commercial krill oils, so avoid krill for dogs with known shellfish allergy or during a strict elimination trial.",
       "wattsPosition": "good",
       "wattsTake": "An effective omega-3 source that raised blood levels well in dog studies. Good, dosed by EPA+DHA and avoided in shellfish-allergic dogs.",
       "citations": [
@@ -11254,6 +11264,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "van Breemen et al., 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20837112/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Li et al., 2019",
           "url": "https://pubmed.ncbi.nlm.nih.gov/31331547/",
           "publisher": "PubMed"
@@ -11499,13 +11514,13 @@
         "GSH"
       ],
       "category": "active",
-      "whatItIs": "Glutathione is the body's most abundant internal antioxidant, made mainly in the liver. Whether swallowing it raises body levels was long doubted; a 6-month human trial found oral glutathione raised blood levels by 30–35% at 1,000 mg a day. In dogs with liver disease, a supplement combining S-acetyl-glutathione and silybin raised red cell glutathione, though the study was small and industry-linked. Neutral: plausible, with limited pet evidence.",
+      "whatItIs": "Glutathione is the body's most abundant internal antioxidant, made mainly in the liver. Whether swallowing it raises body levels was long doubted; a 6-month human trial found oral glutathione raised red cell, plasma, and lymphocyte levels by 30–35% at 1,000 mg a day. In dogs with liver disease, a supplement combining S-acetyl-glutathione and silybin raised red cell glutathione, though the study was small and industry-linked. Neutral: plausible, with limited pet evidence.",
       "whyUsed": [
         "Antioxidant and liver-support claims",
         "Detox positioning, based on glutathione's role in clearing toxins"
       ],
       "nutritionValue": "low",
-      "qualityNote": "The main question is absorption. Oral glutathione was long thought to be broken down in digestion; in a 6-month human trial, blood glutathione rose 17% to 35% depending on dose and returned to baseline after stopping. Pet data are limited to small studies.",
+      "qualityNote": "The main question is absorption. Oral glutathione was long thought to be broken down in digestion; in a 6-month human trial, glutathione in blood and blood cells rose 17% to 35% depending on dose and returned to baseline after stopping. Pet data are limited to small studies.",
       "wattsPosition": "neutral",
       "wattsTake": "A key natural antioxidant with plausible oral benefits but little pet research. Neutral; most useful under a vet's direction for liver conditions.",
       "citations": [
@@ -11711,7 +11726,7 @@
         "GLM"
       ],
       "category": "active",
-      "whatItIs": "Green-lipped mussel (Perna canaliculus) is a New Zealand shellfish used as a joint supplement, supplying omega-3 fats and glycosaminoglycans such as chondroitin sulfate. In a randomized, placebo-controlled trial, dogs with osteoarthritis given freeze-dried mussel had better mobility and less pain after eight weeks than dogs on placebo, though it wasn't as effective as carprofen. Trials showing benefit used roughly 20-45 mg of mussel powder per kg daily. Good: one of the better-studied joint supplements, with modest effects.",
+      "whatItIs": "Green-lipped mussel (Perna canaliculus) is a New Zealand shellfish used as a joint supplement, supplying omega-3 fats and glycosaminoglycans such as chondroitin sulfate. In a randomized, placebo-controlled trial, dogs with osteoarthritis given freeze-dried mussel had better mobility and less pain after eight weeks than dogs on placebo, though it wasn't as effective as carprofen. Trials showing benefit used roughly 18-49 mg of mussel powder per kg daily at the start of treatment. Good: one of the better-studied joint supplements, with modest effects.",
       "whyUsed": [
         "Joint comfort and mobility, the use with dog trial evidence",
         "A whole-food source of omega-3s and glycosaminoglycans"
@@ -11906,7 +11921,7 @@
         "Combined with other gums to fine-tune texture"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Guar gum's safety record is strong. The FAO/WHO expert committee assigned it an acceptable daily intake \"not specified,\" EFSA found no adverse effects in long-term and cancer studies at the highest doses tested, and adults tolerate it well.",
+      "qualityNote": "Guar gum's safety record is strong. The FAO/WHO expert committee assigned it an acceptable daily intake \"not specified,\" EFSA found no adverse effects in subchronic and cancer studies at the highest doses tested, and adults tolerate it well.",
       "wattsPosition": "neutral",
       "wattsTake": "A well-studied, safe thickener with no meaningful nutritional role at the amounts used in wet food. Neutral.",
       "citations": [
@@ -11967,7 +11982,7 @@
         "Combined with other gums to fine-tune texture"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Guar gum's safety record is strong. The FAO/WHO expert committee assigned it an acceptable daily intake \"not specified,\" EFSA found no adverse effects in long-term and cancer studies at the highest doses tested, and adults tolerate it well.",
+      "qualityNote": "Guar gum's safety record is strong. The FAO/WHO expert committee assigned it an acceptable daily intake \"not specified,\" EFSA found no adverse effects in subchronic and cancer studies at the highest doses tested, and adults tolerate it well.",
       "wattsPosition": "neutral",
       "wattsTake": "A well-studied, safe thickener with no meaningful nutritional role at the amounts used in wet food. Neutral.",
       "citations": [
@@ -12604,6 +12619,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Naigamwalla et al., 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22942439/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Ristic et al., 2002",
           "url": "https://pubmed.ncbi.nlm.nih.gov/11878267/",
           "publisher": "PubMed"
@@ -12851,7 +12871,7 @@
       "whyUsed": [
         "Stability: vitamin C is among the vitamins most sensitive to extrusion and has minimal retention during storage of extruded food",
         "Label claims: it allows a vitamin C guarantee that survives processing",
-        "Antioxidant support in the water phase of the diet, alongside fat-soluble antioxidants"
+        "Antioxidant role: a water-soluble antioxidant often paired with fat-soluble vitamin E, though in healthy dogs the pairing didn't clearly change antioxidant capacity"
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Dogs and cats synthesize vitamin C in the liver, so AAFCO nutrient profiles have no vitamin C minimum for either species. Added vitamin C is therefore optional. Its presence isn't a problem; EU scientists concluded these vitamin C additives remain safe for target species, consumers, and the environment.",
@@ -12886,11 +12906,6 @@
         {
           "title": "EFSA FEEDAP, 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41158677/",
-          "publisher": "PubMed"
-        },
-        {
-          "title": "Rankovic et al., 2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
           "publisher": "PubMed"
         },
         {
@@ -13423,14 +13438,14 @@
         "deboned lamb"
       ],
       "category": "protein",
-      "whatItIs": "Lamb is a fatty red meat: raw ground lamb has 16.6 g protein, 23.4 g fat, 3.41 mg zinc, and 2.31 µg vitamin B12 per 100 g. It was popular as a \"novel\" protein because few dogs had eaten it, but it's now common in dog food, and allergic dogs often show IgE cross-reactions between beef and lamb. In the early 2000s, several cases of taurine deficiency and heart disease occurred in dogs on lamb meal and rice diets. Good: a nutritious named protein, as long as the formula supplies enough sulfur amino acids.",
+      "whatItIs": "Lamb is a fatty red meat: raw ground lamb has 16.6 g protein, 23.4 g fat, 3.41 mg zinc, and 2.31 µg vitamin B12 per 100 g. It was popular as a \"novel\" protein because few dogs had eaten it, but it's now common in dog food, and allergic dogs often show IgE cross-reactions between beef and lamb. Between 1997 and 2001, 12 dogs with taurine deficiency and heart disease were all eating dry diets based on lamb meal, rice, or both. Good: a nutritious named protein, as long as the formula supplies enough sulfur amino acids.",
       "whyUsed": [
         "Palatable, named animal protein",
         "Zinc, B12, iron, and selenium: 1.55 mg iron and 18.8 µg selenium per 100 g",
         "Alternative to chicken and beef in limited-ingredient formulas"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Fresh lamb is a good protein; formulation decides whether a lamb-based food is good. In 12 dogs with low taurine and dilated cardiomyopathy, all had been eating dry diets with lamb meal, rice, or both as main ingredients, and they improved with taurine supplementation. Modern lamb diets are often formulated with added methionine or taurine, and ingredient quality and sulfur amino acid supply remain part of the broader DCM discussion.",
+      "qualityNote": "Fresh lamb is a good protein; formulation decides whether a lamb-based food is good. In 12 dogs with low taurine and dilated cardiomyopathy, all had been eating dry diets with lamb meal, rice, or both as main ingredients, and they improved with taurine supplementation. Added methionine improved taurine status in dogs fed a lamb meal diet, and ingredient quality and sulfur amino acid supply remain part of the broader DCM discussion.",
       "wattsPosition": "good",
       "wattsTake": "A nutritious named red meat. Not automatically hypoallergenic, and lamb-based foods need adequate taurine precursors. Good.",
       "citations": [
@@ -13492,11 +13507,6 @@
         {
           "title": "Spitze et al., 2003",
           "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
-          "publisher": "PubMed"
-        },
-        {
-          "title": "Crosbie et al., 2024",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/39252579/",
           "publisher": "PubMed"
         },
         {
@@ -13640,7 +13650,7 @@
         "Flavor many dogs like"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Processing temperature influenced amino acid digestibility more than ash content in the 1998 study. Taurine in rendered meals is low and variable because it breaks down in raw material that sits before processing. Rendered fats keep oxidizing during storage.",
+      "qualityNote": "Processing temperature influenced amino acid digestibility more than ash content in the 1998 study. Taurine content depends on the raw material and the cooking method: muscle, especially from marine animals, is high in taurine, and cooking methods that surround the ingredient with water lose more of it. Rendered fats keep oxidizing during storage.",
       "wattsPosition": "neutral",
       "wattsTake": "A named, concentrated protein whose quality depends on processing; older dog data found lower digestibility than other meals. Neutral: a named protein, not a guaranteed allergy fix.",
       "citations": [
@@ -13821,14 +13831,14 @@
         "lentil powder"
       ],
       "category": "vegetable",
-      "whatItIs": "Lentils are a pulse with 24.6 g protein, 10.7 g fiber, and 49.9 g starch per 100 g raw. Their protein is well digested by dogs, but methionine is the first limiting amino acid, so they work best with other proteins. They give a slower glucose rise than rice or corn. Pulse-heavy grain-free diets are part of FDA's investigation into diet-associated heart disease (DCM), but in a 2023 trial, a lentil diet didn't cause the early heart changes seen with a pea diet. Neutral: useful, but not as the main protein. This page also covers lentil flour.",
+      "whatItIs": "Lentils are a pulse with 24.6 g protein, 10.7 g fiber, and 49.9 g starch per 100 g raw. Their protein was well digested in a rooster assay used to model dogs and cats, but methionine is the first limiting amino acid, so they work best with other proteins. They give a slower glucose rise than rice or corn. Pulse-heavy grain-free diets are part of FDA's investigation into diet-associated heart disease (DCM), but in a 2023 trial, a lentil diet didn't cause the early heart changes seen with a pea diet. Neutral: useful, but not as the main protein. This page also covers lentil flour.",
       "whyUsed": [
         "Grain-free carbohydrate",
         "Plant protein that raises protein percentages",
         "Fiber and slower glucose response"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Pulse proteins were 80-90% digestible in a dog and cat study, but methionine was the first limiting amino acid in every pulse tested, and the authors recommend complementary proteins. A review on pulses and DCM points to digestibility, fiber, and taurine precursor supply as possible mechanisms, and concluded that pulses are nutritious when combined with complementary ingredients. FDA's investigation hasn't established that any ingredient causes DCM.",
+      "qualityNote": "Pulse essential amino acids other than methionine were 80-90% digestible in a cecectomized rooster assay used to model dogs and cats, but methionine was the first limiting amino acid in every pulse tested, and the authors recommend complementary proteins. A review on pulses and DCM points to digestibility, fiber, and taurine precursor supply as possible mechanisms, and concluded that pulses are nutritious when combined with complementary ingredients.",
       "wattsPosition": "neutral",
       "wattsTake": "A nutritious pulse with slow-release starch and decent protein, best as a supporting ingredient. Neutral.",
       "citations": [
@@ -13917,14 +13927,14 @@
         "green lentils"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Lentils are a pulse with 24.6 g protein, 10.7 g fiber, and 49.9 g starch per 100 g raw. Their protein is well digested by dogs, but methionine is the first limiting amino acid, so they work best with other proteins. They give a slower glucose rise than rice or corn. Pulse-heavy grain-free diets are part of FDA's investigation into diet-associated heart disease (DCM), but in a 2023 trial, a lentil diet didn't cause the early heart changes seen with a pea diet. Neutral: useful, but not as the main protein. This page also covers lentil flour.",
+      "whatItIs": "Lentils are a pulse with 24.6 g protein, 10.7 g fiber, and 49.9 g starch per 100 g raw. Their protein was well digested in a rooster assay used to model dogs and cats, but methionine is the first limiting amino acid, so they work best with other proteins. They give a slower glucose rise than rice or corn. Pulse-heavy grain-free diets are part of FDA's investigation into diet-associated heart disease (DCM), but in a 2023 trial, a lentil diet didn't cause the early heart changes seen with a pea diet. Neutral: useful, but not as the main protein. This page also covers lentil flour.",
       "whyUsed": [
         "Grain-free carbohydrate",
         "Plant protein that raises protein percentages",
         "Fiber and slower glucose response"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Pulse proteins were 80-90% digestible in a dog and cat study, but methionine was the first limiting amino acid in every pulse tested, and the authors recommend complementary proteins. A review on pulses and DCM points to digestibility, fiber, and taurine precursor supply as possible mechanisms, and concluded that pulses are nutritious when combined with complementary ingredients. FDA's investigation hasn't established that any ingredient causes DCM.",
+      "qualityNote": "Pulse essential amino acids other than methionine were 80-90% digestible in a cecectomized rooster assay used to model dogs and cats, but methionine was the first limiting amino acid in every pulse tested, and the authors recommend complementary proteins. A review on pulses and DCM points to digestibility, fiber, and taurine precursor supply as possible mechanisms, and concluded that pulses are nutritious when combined with complementary ingredients.",
       "wattsPosition": "neutral",
       "wattsTake": "A nutritious pulse with slow-release starch and decent protein, best as a supporting ingredient. Neutral.",
       "citations": [
@@ -14126,7 +14136,7 @@
         "pancreatic lipase"
       ],
       "category": "active",
-      "whatItIs": "Lipase is the enzyme that breaks down fat. Healthy dogs make plenty in the pancreas and digest about 98% of dietary fat. In healthy Beagles, enzyme supplements at label doses didn't improve digestibility, and the researchers advised against routine use. Lipase is essential for dogs with exocrine pancreatic insufficiency (EPI), where fecal fat reached 84% of intake without treatment and pancreatic enzyme powder restored digestion. Good as part of prescribed EPI treatment; unnecessary in foods for healthy dogs.",
+      "whatItIs": "Lipase is the enzyme that breaks down fat. Healthy dogs make plenty in the pancreas and digest about 98% of dietary fat. In healthy Beagles, enzyme supplements at label doses didn't improve digestibility, and the researchers advised against routine use. Lipase is essential for dogs with exocrine pancreatic insufficiency (EPI), where fecal fat reached 84% of intake without treatment and pancreatic enzyme powder improved every digestion measure. Good as part of prescribed EPI treatment; unnecessary in foods for healthy dogs.",
       "whyUsed": [
         "\"Digestive support\" claims, which studies in healthy dogs don't support",
         "EPI treatment in prescribed pancreatic enzyme products"
@@ -14325,11 +14335,6 @@
         {
           "title": "Salaun et al., 2017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/27278300/",
-          "publisher": "PubMed"
-        },
-        {
-          "title": "Bryan & Frank, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
           "publisher": "PubMed"
         }
       ],
@@ -14781,7 +14786,7 @@
         "Functional-mushroom trend from human supplements"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Lab results haven't translated into clinical benefit in dogs so far. D-fraction strongly inhibited three canine cancer cell lines in culture, while other beta-glucan products didn't, but a standardized extract produced no objective responses in dogs with lymphoma. Mushroom products differ widely in part used, extraction, and beta-glucan content, and supplement labels don't always match contents.",
+      "qualityNote": "Lab results haven't translated into clinical benefit in dogs so far. D-fraction strongly inhibited three canine cancer cell lines in culture, while other beta-glucan products didn't, but a standardized extract produced no objective responses in dogs with lymphoma.",
       "wattsPosition": "neutral",
       "wattsTake": "A well-tolerated mushroom ingredient with promising lab results that haven't held up in the one dog cancer trial. Neutral: fine as an ingredient, not a treatment.",
       "citations": [
@@ -14829,10 +14834,10 @@
       "whyUsed": [
         "pH control in moist and semi-moist products",
         "Flavor enhancement",
-        "Supporting preservation: acidity helps preservatives work in moist foods"
+        "Supporting preservation: moist foods pair acidity with humectants, which lower water activity"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Malic acid is a well-established food additive. US rules allow it in human food at good-manufacturing-practice levels, with typical maximums such as 0.8% in gelatins and puddings and 3.4% in nonalcoholic beverages, and it's GRAS in animal feed. Semi-moist pet foods rely on controlling water activity and acidity to stay shelf-stable, which is where acidulants are most useful.",
+      "qualityNote": "Malic acid is a well-established food additive. US rules allow it in human food at good-manufacturing-practice levels, with typical maximums such as 0.8% in gelatins and puddings and 3.4% in nonalcoholic beverages, and it's GRAS in animal feed. Semi-moist pet foods rely on humectants that lower water activity, along with acidity, to stay shelf-stable, which is where acidulants are most useful.",
       "wattsPosition": "neutral",
       "wattsTake": "A safe, well-established acidulant used in small amounts. Neutral.",
       "citations": [
@@ -14886,7 +14891,7 @@
         "corn maltodextrin"
       ],
       "category": "additive",
-      "whatItIs": "Maltodextrin is a partially broken-down starch, a chain of glucose units made from corn, potato, or rice starch. It's GRAS for food use. In dog studies it's used as the high-glycemic reference: test fibers all produced lower blood sugar and insulin responses than maltodextrin. In mice prone to colitis, it thinned the protective mucus layer and worsened colitis. We rate it Caution, especially in supplements, where it adds rapidly digested sugar and bulk without nutrition.",
+      "whatItIs": "Maltodextrin is a partially broken-down starch, a chain of glucose units made from corn, potato, or rice starch. It's GRAS for food use. In dog studies it's used as the high-glycemic reference: nearly all test fibers produced lower blood sugar responses, and all produced lower insulin responses, than maltodextrin. In mice prone to colitis, it thinned the protective mucus layer and worsened colitis. We rate it Caution, especially in supplements, where it adds rapidly digested sugar and bulk without nutrition.",
       "whyUsed": [
         "Carrier and filler for powders, flavors, and supplement blends",
         "Binder and texture in treats and chews",
@@ -14998,7 +15003,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "cattle review, 2024",
+          "title": "Schaeffer & Villar, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38835276/",
           "publisher": "PubMed"
         },
@@ -15042,7 +15047,7 @@
         "Meat is low in manganese: per 100 g, oats have about 4.9 mg, raw beef liver about 0.31 mg, and raw chicken about 0.02 mg"
       ],
       "nutritionValue": "high",
-      "qualityNote": "The form matters less than the total. AAFCO notes mineral digestibility varies widely with source, diet, and the animal's status, so fixed absorption figures for manganese forms aren't reliable. Raw meat-based diets had lower serum manganese than commercial complete diets, without signs of deficiency, and plant-rich homemade recipes contained more manganese than meat-based ones.",
+      "qualityNote": "The form matters less than the total. AAFCO notes mineral digestibility varies widely with source, diet, and the animal's status, so fixed absorption figures for manganese forms aren't reliable. Raw meat-based diets had lower serum manganese than commercial complete diets, without signs of deficiency, and vegetarian and vegan homemade recipes contained more manganese than ones with animal products.",
       "wattsPosition": "good",
       "wattsTake": "A GRAS, soluble manganese source for meeting an essential mineral requirement. Good; the form matters less than the total.",
       "citations": [
@@ -15107,18 +15112,23 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Johnson et al., 2001",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/11178943/",
+          "title": "Chen et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29293455/",
           "publisher": "PubMed"
         },
         {
-          "title": "cattle review, 2024",
+          "title": "Schaeffer & Villar, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38835276/",
           "publisher": "PubMed"
         },
         {
           "title": "Ferreira et al., 2017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29296596/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Johnson et al., 2001",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/11178943/",
           "publisher": "PubMed"
         },
         {
@@ -15196,7 +15206,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "cattle review, 2024",
+          "title": "Schaeffer & Villar, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38835276/",
           "publisher": "PubMed"
         },
@@ -15276,7 +15286,7 @@
           "publisher": "USDA FoodData Central"
         },
         {
-          "title": "cattle review, 2024",
+          "title": "Schaeffer & Villar, 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38835276/",
           "publisher": "PubMed"
         },
@@ -15490,8 +15500,8 @@
           "publisher": "FDA (archived)"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         },
         {
@@ -15870,7 +15880,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Alopecia X melatonin dose study, 2025",
+          "title": "Abdous et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40358664/",
           "publisher": "PubMed"
         },
@@ -16194,7 +16204,7 @@
         "millet grain"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Millet is a small-seeded ancient grain. Per 100 g raw it has 11.0 g protein and 8.5 g fiber, more than brown rice. In Beagles fed diets with 40% of a test grain, white proso millet had the highest dry and organic matter digestibility and highest fiber digestibility (72.6%), and blood sugar responses matched rice. Neutral: a good grain choice behind named animal proteins.",
+      "whatItIs": "Millet is a small-seeded ancient grain. Per 100 g raw it has 11.0 g protein and 8.5 g fiber, more than brown rice. In Beagles fed diets with 40% of a test grain, white proso millet had the highest dry and organic matter digestibility and fiber digestibility of 72.6% versus 50.8% for rice, and blood sugar responses matched rice. Neutral: a good grain choice behind named animal proteins.",
       "whyUsed": [
         "Highly digestible carbohydrate",
         "Ancient grain positioning",
@@ -16254,11 +16264,6 @@
           "title": "FDA, Pet Food Labels",
           "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
           "publisher": "FDA (archived)"
-        },
-        {
-          "title": "Carciofi et al., 2008",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/18477314/",
-          "publisher": "PubMed"
         },
         {
           "title": "Loftus & Wakshlag, 2015",
@@ -16470,7 +16475,7 @@
         "blackstrap molasses"
       ],
       "category": "additive",
-      "whatItIs": "Molasses is the syrup left after sugar is crystallized from cane or beet juice. It's 74.7% sugar by weight (sucrose, glucose, and fructose), with 290 kcal per 100 g. It also carries minerals: 1,460 mg potassium and 242 mg magnesium per 100 g, though the small amounts in treats add little. It's used as a sweetener, binder, and browning agent. For dogs, it's added sugar; about 35% of dogs in one clinic survey were overweight, and diabetic dogs do best on consistent, fiber-enriched diets. Caution: fine in small amounts, but it's sugar.",
+      "whatItIs": "Molasses is the syrup left after sugar is crystallized from cane or beet juice. It's 74.7% sugar by weight (sucrose, glucose, and fructose), with 290 kcal per 100 g. It also carries minerals: 1,460 mg potassium and 242 mg magnesium per 100 g, though the small amounts in treats add little. It's used as a sweetener, binder, and browning agent. For dogs, it's added sugar; about 35% of dogs in one clinic survey were overweight, and diabetes in dogs seems to respond to fiber-enriched diets. Caution: fine in small amounts, but it's sugar.",
       "whyUsed": [
         "Sweetness and palatability",
         "Binding and moisture in baked treats and biscuits",
@@ -16758,6 +16763,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Sezerotto et al., 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40497555/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "Wei et al., 2024",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38959426/",
           "publisher": "PubMed"
@@ -16790,11 +16800,6 @@
         {
           "title": "Salaun et al., 2017",
           "url": "https://pubmed.ncbi.nlm.nih.gov/27278300/",
-          "publisher": "PubMed"
-        },
-        {
-          "title": "Sezerotto et al., 2025",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/40497555/",
           "publisher": "PubMed"
         },
         {
@@ -17404,7 +17409,7 @@
       "nutritionValue": "moderate",
       "qualityNote": "Oatmeal is a good grain, but still a carbohydrate source; look for it after named animal proteins. At high doses, oat fiber lowers digestibility of other nutrients: dogs given 1% oat beta-glucan had lower dry matter and fat digestibility, more fecal output, and softer stools. Oats aren't among the common dog food allergens, which are led by beef, dairy, chicken, and wheat.",
       "wattsPosition": "good",
-      "wattsTake": "A nutritious whole grain with more protein and fiber than rice, and gentle on blood sugar in dogs. Good when it follows named animal proteins.",
+      "wattsTake": "A nutritious whole grain with more protein and fiber than rice and a similar blood sugar response in dogs. Good when it follows named animal proteins.",
       "citations": [
         {
           "title": "USDA, oats",
@@ -17861,7 +17866,7 @@
         "Marine taurine: marine animal tissues were among the richest taurine sources in a feed survey"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Oysters are nutrient-dense enough that amount matters. AAFCO's adult dog zinc minimum is 80 mg per kg of dry matter, and 100 g of raw oyster supplies 39.3 mg; a little goes a long way. Oysters also carry 2.86 mg copper per 100 g, which matters for breeds prone to copper storage disease.",
+      "qualityNote": "Oysters are nutrient-dense enough that amount matters. AAFCO's adult dog zinc minimum is 80 mg per kg of dry matter, and 100 g of raw oyster supplies 39.3 mg; a little goes a long way. Oysters also carry 2.86 mg copper per 100 g, which matters because senior dogs on copper-restricted diets had a lower risk of liver copper buildup than dogs on copper-replete diets.",
       "wattsPosition": "good",
       "wattsTake": "A zinc-rich, low-calorie seafood that's useful in small amounts. Good when cooked or commercially processed; avoid feeding raw oysters.",
       "citations": [
@@ -18141,7 +18146,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Cridge et al., 2024",
+          "title": "Cridge et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37944252/",
           "publisher": "PubMed"
         },
@@ -18289,7 +18294,7 @@
         "A branded, standardized extract"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "The clinical evidence for Paractin comes from people, not dogs. In dogs, the main study tested Andrographis in diabetes and found no effect on blood sugar, IL-6, TNF-alpha, or oxidative stress markers, while liver and kidney values stayed stable. Absorption is a challenge: in beagles, adding solubilizers or piperine increased andrographolide exposure by 131% to 196%.",
+      "qualityNote": "The clinical evidence for Paractin comes from people, not dogs. In dogs, the main study tested Andrographis in diabetes and found no effect on blood sugar, IL-6, TNF-alpha, or oxidative stress markers, while liver and kidney values stayed stable. Absorption is a challenge: in beagles, adding solubilizers or piperine raised andrographolide bioavailability to 131% to 196% of the plain powder.",
       "wattsPosition": "neutral",
       "wattsTake": "A standardized botanical with positive human joint data and good safety, but no dog joint trials yet. Neutral: human joint data, but no dog joint trials and a null study in diabetic dogs.",
       "citations": [
@@ -18406,7 +18411,7 @@
         "Human anxiety evidence"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "The human evidence is reasonably consistent but small: nine trials lasting 1 to 30 days, with effects less clear in mild anxiety. In one 4-week trial of 36 adults with generalized anxiety, passionflower extract performed similarly to the drug oxazepam, with less impairment of job performance. Dog data come from combination products, and supplement contents don't always match their labels.",
+      "qualityNote": "The human evidence is reasonably consistent but small: nine trials lasting 1 to 30 days, with effects less clear in mild anxiety. In one 4-week trial of 36 adults with generalized anxiety, passionflower extract performed similarly to the drug oxazepam, with less impairment of job performance.",
       "wattsPosition": "good",
       "wattsTake": "One of the better-supported calming herbs in people, with promising dog data from combination products. Good, with realistic expectations.",
       "citations": [
@@ -18748,11 +18753,6 @@
           "publisher": "PubMed"
         },
         {
-          "title": "McCauley et al., 2020",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/32542359/",
-          "publisher": "PubMed"
-        },
-        {
           "title": "Jiménez-Munoz et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36099815/",
           "publisher": "PubMed"
@@ -18871,7 +18871,7 @@
         "Stool bulk from insoluble fiber"
       ],
       "nutritionValue": "none",
-      "qualityNote": "Fiber type shapes digestion, stool quality, and fermentation, so the choice of fiber matters. Peanut hulls add insoluble bulk but little of the fermentable fiber that feeds gut bacteria. Contaminants are a broader concern for crop by-products: aflatoxin, a liver toxin and carcinogen, has caused several poisoning outbreaks in dogs, and three of eleven major US pet food recalls for chemical contaminants between 1996 and 2010 involved aflatoxin.",
+      "qualityNote": "Fiber type shapes digestion, stool quality, and fermentation, so the choice of fiber matters. Peanut hulls add insoluble bulk but little of the fermentable fiber that feeds gut bacteria. Contaminants are a broader concern for crop by-products: aflatoxin, a liver toxin and carcinogen, has caused several poisoning outbreaks in dogs, and three of eleven major US pet food recalls for chemical contaminants or formulation errors between 1996 and 2010 involved aflatoxin.",
       "wattsPosition": "caution",
       "wattsTake": "A cheap, mostly insoluble filler fiber with no advantage over better-characterized sources. Caution: acceptable, but better fibers are available.",
       "citations": [
@@ -19104,11 +19104,11 @@
         "citrus pectin"
       ],
       "category": "fiber",
-      "whatItIs": "Pectin is a soluble fiber extracted from citrus peel, apple pomace, or beet pulp, and GRAS as a thickener and stabilizer. Dog gut bacteria ferment it readily: citrus pectin was among the fibers producing the most short-chain fatty acids in dog fecal tests. In 32 dogs, 1% to 2% citrus pectin for 28 days caused no adverse effects and raised Bifidobacterium. Good in small amounts; very fermentable fiber blends can loosen stools.",
+      "whatItIs": "Pectin is a soluble fiber extracted from citrus peel, apple pomace, or beet pulp, and GRAS as a thickener and stabilizer. Dog gut bacteria ferment it readily: citrus pectin was among the fibers producing the most short-chain fatty acids in dog fecal tests. In a 32-dog trial, diets with 1% to 2% citrus pectin for 28 days caused no adverse effects, and Bifidobacterium was a marker of the citrus pectin groups. Good in small amounts; very fermentable fiber blends can loosen stools.",
       "whyUsed": [
         "Thickening and gelling in wet foods and soft products",
         "Fermentable fiber that feeds gut bacteria",
-        "Prebiotic positioning: raised Bifidobacterium in dogs"
+        "Prebiotic positioning: Bifidobacterium was a marker of citrus pectin diets in one dog study"
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Pectin is safe and well tolerated at typical levels. Its high fermentability is both its strength and its limit: in a dog trial, a blend designed for maximum short-chain fatty acid production gave the highest digestibility but looser, more liquid stools, while moderately fermentable fibers such as beet pulp gave the best stools. Fiber type changes digestion, stool quality, and fermentation, so pectin works best as part of a mix.",
@@ -19202,6 +19202,11 @@
           "publisher": "PubMed"
         },
         {
+          "title": "Finco et al., 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1539911/",
+          "publisher": "PubMed"
+        },
+        {
           "title": "FDA, Pet Food Labels",
           "url": "https://web.archive.org/web/20190423023009/https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm047113.htm",
           "publisher": "FDA (archived)"
@@ -19223,7 +19228,7 @@
         "Bromelain marketing, though little survives cooking"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Pineapple is safe, but its sugar adds calories, and treats and extras should stay within about 10% of daily calories. Diabetic dogs are better managed on consistent diets without added simple sugars. Its acidity and sugar make it a treat rather than a staple; dogs can get cavities, though uncommonly.",
+      "qualityNote": "Pineapple is safe, but its sugar adds calories, and treats and extras should stay within about 10% of daily calories. Diabetic dogs are usually managed on fiber-enriched diets, so check sugary extras with your vet. Its acidity and sugar make it a treat rather than a staple; dogs can get cavities, though uncommonly.",
       "wattsPosition": "good",
       "wattsTake": "A safe, sweet fruit for occasional treats. Bromelain mostly doesn't survive cooking, and it won't stop stool eating. Good in moderation.",
       "citations": [
@@ -19394,7 +19399,7 @@
         "An alternative protein for rotation"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Cooked pork is a good protein. The safety issues are with raw pork: pseudorabies virus naturally infects pigs and can infect and kill dogs and cats, and Trichinella larvae in raw or undercooked pork, especially wild boar, are a food safety risk for people and dogs. Raw pet foods in general carried more Salmonella and Listeria than cooked foods in FDA testing.",
+      "qualityNote": "Cooked pork is a good protein. The safety issues are with raw pork: pseudorabies virus naturally infects pigs and can also infect dogs and cats, and Trichinella larvae in raw or undercooked pork, especially wild boar, are a food safety risk for people and dogs. Raw pet foods in general carried more Salmonella and Listeria than cooked foods in FDA testing.",
       "wattsPosition": "good",
       "wattsTake": "A digestible, B-vitamin-rich protein and a useful rotation option. Good when cooked; never feed raw pork.",
       "citations": [
@@ -19482,14 +19487,14 @@
         "pork by-products"
       ],
       "category": "protein",
-      "whatItIs": "Pork meal is rendered pork tissue, cooked to remove fat and water and then dried into a concentrated protein. Pork itself is a good protein source with about nine times the thiamine of chicken breast (0.901 vs 0.094 mg per 100 g raw). Rendering lowers amino acid digestibility compared with gentle processing, but it also removes the raw-pork risks of pseudorabies virus and Trichinella. Allergic dogs often show IgE cross-reactions between pork and beef or lamb. Good: a solid named protein.",
+      "whatItIs": "Pork meal is rendered pork tissue, cooked to remove fat and water and then dried into a concentrated protein. Pork itself is a good protein source with about nine times the thiamine of chicken breast (0.901 vs 0.094 mg per 100 g raw). Rendering lowers amino acid digestibility compared with gentle processing, but it also removes the raw-pork risks of pseudorabies virus and Trichinella. In suspected allergic dogs, positive IgE tests to pork often occurred alongside beef or lamb. Good: a solid named protein.",
       "whyUsed": [
         "Concentrated, shelf-stable protein",
         "Alternative to chicken and beef, the common allergens",
         "Palatability"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Rendering quality varies by supplier. Taurine in rendered meals is low and variable. Rendered fats oxidize during storage.",
+      "qualityNote": "Rendering quality varies by supplier. Taurine content depends on how an ingredient is cooked, with more lost when it's cooked in water. Rendered fats oxidize during storage.",
       "wattsPosition": "good",
       "wattsTake": "A named, concentrated pork protein made safe from raw-pork pathogens by rendering. Neutral; check for cross-reactions in allergic dogs.",
       "citations": [
@@ -19687,7 +19692,7 @@
       "whatItIs": "Pork liver flavor is a natural flavor made from pork liver, usually by heating or enzyme treatment, and used to make dry foods, treats, and chewable supplements more appealing. It's used in small amounts, so it adds flavor rather than the nutrients of whole pork liver, which is rich in vitamin A (21,600 IU per 100 g) and iron. Because it's an animal-derived flavor, it isn't suitable for pork-allergic dogs or elimination trials. Good as a named palatant.",
       "whyUsed": [
         "Palatability, especially in dry products",
-        "Savory taste: dogs respond strongly to umami compounds in meat",
+        "Savory taste: dogs' taste nerves respond strongly to umami compounds such as glutamate and nucleotides",
         "Chewable supplements that need dogs to accept them readily"
       ],
       "nutritionValue": "low",
@@ -19736,7 +19741,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "McCracken et al., 2026",
+          "title": "McCracken et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41551234/",
           "publisher": "PubMed"
         },
@@ -19809,14 +19814,14 @@
         "pork protein meal"
       ],
       "category": "protein",
-      "whatItIs": "Pork meal is rendered pork tissue, cooked to remove fat and water and then dried into a concentrated protein. Pork itself is a good protein source with about nine times the thiamine of chicken breast (0.901 vs 0.094 mg per 100 g raw). Rendering lowers amino acid digestibility compared with gentle processing, but it also removes the raw-pork risks of pseudorabies virus and Trichinella. Allergic dogs often show IgE cross-reactions between pork and beef or lamb. Good: a solid named protein.",
+      "whatItIs": "Pork meal is rendered pork tissue, cooked to remove fat and water and then dried into a concentrated protein. Pork itself is a good protein source with about nine times the thiamine of chicken breast (0.901 vs 0.094 mg per 100 g raw). Rendering lowers amino acid digestibility compared with gentle processing, but it also removes the raw-pork risks of pseudorabies virus and Trichinella. In suspected allergic dogs, positive IgE tests to pork often occurred alongside beef or lamb. Good: a solid named protein.",
       "whyUsed": [
         "Concentrated, shelf-stable protein",
         "Alternative to chicken and beef, the common allergens",
         "Palatability"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Rendering quality varies by supplier. Taurine in rendered meals is low and variable. Rendered fats oxidize during storage.",
+      "qualityNote": "Rendering quality varies by supplier. Taurine content depends on how an ingredient is cooked, with more lost when it's cooked in water. Rendered fats oxidize during storage.",
       "wattsPosition": "good",
       "wattsTake": "A named, concentrated pork protein made safe from raw-pork pathogens by rendering. Neutral; check for cross-reactions in allergic dogs.",
       "citations": [
@@ -20036,7 +20041,7 @@
         "KI"
       ],
       "category": "mineral",
-      "whatItIs": "Potassium iodide is a common source of iodine, the mineral the thyroid uses to make its hormones. AAFCO requires at least 1.0 mg/kg of iodine in dog food and caps it at 11 mg/kg, and sets cat food minimums too. Dogs fed unsupplemented home-made diets have developed iodine-deficiency goiter, while cat foods have varied widely in iodine content. Good: a necessary nutrient when dosed correctly.",
+      "whatItIs": "Potassium iodide is a common source of iodine, the mineral the thyroid uses to make its hormones. AAFCO requires at least 1.0 mg/kg of iodine in dog food and caps it at 11 mg/kg, and sets cat food minimums too. Dogs fed unbalanced home-made diets have developed iodine-deficiency goiter, while cat foods have varied widely in iodine content. Good: a necessary nutrient when dosed correctly.",
       "whyUsed": [
         "Meeting AAFCO iodine minimums for dogs and cats",
         "Thyroid function: iodine deficiency causes goiter and hypothyroidism",
@@ -20240,8 +20245,8 @@
       "whatItIs": "Potatoes are a starchy tuber: 77 kcal, 2.05 g protein, 17.5 g carbohydrate, and 425 mg potassium per 100 g raw. Dogs digest cooked starch well, but potatoes were among the ingredients in FDA's investigation of grain-free diets and dilated cardiomyopathy, which focused on recipes high in peas, lentils, other pulses, or potatoes. Green or sprouted potatoes contain solanine, a toxic glycoalkaloid. Neutral: fine cooked and in moderation; avoid potato-heavy grain-free formulas.",
       "whyUsed": [
         "Grain-free carbohydrate",
-        "Kibble structure: starch helps kibble expand",
-        "Rarely allergenic"
+        "Energy source: starch is an effective energy source in kibble, though not an essential nutrient for dogs",
+        "Not a common allergen: potato isn't among the most commonly reported food allergens in dogs"
       ],
       "nutritionValue": "moderate",
       "qualityNote": "Potatoes are a digestible carbohydrate, but dogs given free choice select diets with only about 7% of energy from carbohydrate. The larger concern is formulation: FDA's DCM investigation involved diets with high proportions of peas, lentils, other pulses, or potatoes among the first ten ingredients, and FDA describes the potential link as complex and unproven.",
@@ -20507,7 +20512,7 @@
         "hydrolyzed poultry"
       ],
       "category": "additive",
-      "whatItIs": "Poultry digest is poultry tissue treated with heat, enzymes, and/or acids to make a concentrated natural flavor. It's sprayed onto kibble at a few percent to make food more appealing, and contributes flavor more than nutrition. Digests aren't made to be hypoallergenic: among chicken-allergic dogs, mildly hydrolyzed poultry was still recognized by 37%. Good as a named-species palatant; avoid it during food allergy trials.",
+      "whatItIs": "Poultry digest is poultry tissue treated with heat, enzymes, and/or acids to make a concentrated natural flavor. It's sprayed onto kibble at a few percent to make food more appealing, and contributes flavor more than nutrition. Digests aren't made to be hypoallergenic: a mildly hydrolyzed poultry extract was still recognized by IgE from 37% of dogs with chicken-specific IgE. Good as a named-species palatant; avoid it during food allergy trials.",
       "whyUsed": [
         "Palatability, especially for dry food",
         "Umami taste: dogs respond strongly to umami compounds found in meat",
@@ -20515,7 +20520,7 @@
         "\"Chicken flavor\" claims: a small amount of chicken digest can support a \"chicken flavored\" label"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Poultry digest is a well-established palatant. The issues are species transparency and allergy: \"poultry\" can mean several bird species, and chicken-allergic dogs often react to other poultry too. Coated flavors and fats oxidize during storage, so freshness matters.",
+      "qualityNote": "Poultry digest is a well-established palatant. The issues are species transparency and allergy: \"poultry\" can mean several bird species, and 97% of dogs with chicken-specific IgE also had IgE against duck and turkey. Coated flavors and fats oxidize during storage, so freshness matters.",
       "wattsPosition": "good",
       "wattsTake": "An effective, well-established palatant. Good when the species is named; avoid during food allergy trials.",
       "citations": [
@@ -20525,7 +20530,7 @@
           "publisher": "FDA (archived)"
         },
         {
-          "title": "McCracken et al., 2026",
+          "title": "McCracken et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41551234/",
           "publisher": "PubMed"
         },
@@ -20981,8 +20986,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Toresson et al., 2017",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/28128683/",
+          "title": "Chang et al., 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36054643/",
           "publisher": "PubMed"
         },
         {
@@ -21086,7 +21091,7 @@
         "dried pumpkin"
       ],
       "category": "produce",
-      "whatItIs": "Pumpkin is a low-calorie vegetable rich in beta-carotene. Canned plain pumpkin has 34 kcal, 2.9 g fiber, and 6,940 µg beta-carotene per 100 g, much more fiber than raw pumpkin (0.5 g) because it's more concentrated. Fiber can help regulate stools, but there are no controlled trials of pumpkin itself for diarrhea or constipation in dogs. Dogs absorb its beta-carotene well; cats convert little to vitamin A.",
+      "whatItIs": "Pumpkin is a low-calorie vegetable rich in beta-carotene. Canned plain pumpkin has 34 kcal, 2.9 g fiber, and 6,940 µg beta-carotene per 100 g, much more fiber than raw pumpkin (0.5 g) because it's more concentrated. Fiber can help regulate stools, but there are no controlled trials of pumpkin itself for diarrhea or constipation in dogs. In dogs, dietary beta-carotene raises blood levels in a dose-dependent way; cats convert little to vitamin A.",
       "whyUsed": [
         "Fiber for stool quality",
         "Beta-carotene, which dogs can use for vitamin A",
@@ -21659,15 +21664,15 @@
         "refined rice"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Rice is one of the most digestible starches for dogs: in a six-starch study, rice diets had among the highest digestibility, with starch digestibility over 98%. White and brown rice have similar calories and protein, but brown rice keeps more fiber and minerals. Rice takes up arsenic, and dogs on rice-based diets had higher hair arsenic in a small study. Neutral: a good energy source when it isn't the bulk of the diet.",
+      "whatItIs": "Rice is one of the most digestible starches for dogs: in a six-starch study, rice diets had among the highest digestibility, with starch digestibility over 98%. White and brown rice have similar calories and protein, but brown rice keeps more fiber and minerals. Rice is a dietary source of inorganic arsenic, and dogs on rice-based diets had higher hair arsenic in a small study. Neutral: a good energy source when it isn't the bulk of the diet.",
       "whyUsed": [
         "Highly digestible energy",
         "Kibble structure: starch helps kibble expand and hold together",
-        "Rarely allergenic",
+        "Not among the common dog food allergens",
         "Mild flavor and low cost"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Arsenic: rice takes up more inorganic arsenic than most grains. In a small Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors flagged long-term rice-based feeding as a chronic exposure risk. The study had 16 dogs and measured hair, not health.",
+      "qualityNote": "Arsenic: rice is a known dietary source of inorganic arsenic. In a small Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors flagged long-term rice-based feeding as a chronic exposure risk. The study had 16 dogs and measured hair, not health.",
       "wattsPosition": "neutral",
       "wattsTake": "A highly digestible, rarely allergenic carbohydrate. Neutral: fine as an energy source, not as the bulk of the diet, partly because of arsenic.",
       "citations": [
@@ -21828,15 +21833,15 @@
         "white rice flour"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Rice is one of the most digestible starches for dogs: in a six-starch study, rice diets had among the highest digestibility, with starch digestibility over 98%. White and brown rice have similar calories and protein, but brown rice keeps more fiber and minerals. Rice takes up arsenic, and dogs on rice-based diets had higher hair arsenic in a small study. Neutral: a good energy source when it isn't the bulk of the diet.",
+      "whatItIs": "Rice is one of the most digestible starches for dogs: in a six-starch study, rice diets had among the highest digestibility, with starch digestibility over 98%. White and brown rice have similar calories and protein, but brown rice keeps more fiber and minerals. Rice is a dietary source of inorganic arsenic, and dogs on rice-based diets had higher hair arsenic in a small study. Neutral: a good energy source when it isn't the bulk of the diet.",
       "whyUsed": [
         "Highly digestible energy",
         "Kibble structure: starch helps kibble expand and hold together",
-        "Rarely allergenic",
+        "Not among the common dog food allergens",
         "Mild flavor and low cost"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Arsenic: rice takes up more inorganic arsenic than most grains. In a small Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors flagged long-term rice-based feeding as a chronic exposure risk. The study had 16 dogs and measured hair, not health.",
+      "qualityNote": "Arsenic: rice is a known dietary source of inorganic arsenic. In a small Finnish study, dogs fed a rice-based diet had higher hair arsenic (0.143 µg/g) than dogs that ate no rice (0.086 µg/g), and the authors flagged long-term rice-based feeding as a chronic exposure risk. The study had 16 dogs and measured hair, not health.",
       "wattsPosition": "neutral",
       "wattsTake": "A highly digestible, rarely allergenic carbohydrate. Neutral: fine as an energy source, not as the bulk of the diet, partly because of arsenic.",
       "citations": [
@@ -22307,7 +22312,7 @@
         "High-oleic type for stability: lower polyunsaturated fat means less oxidation"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Linoleic safflower oil is one of the richest linoleic acid sources, which helps meet requirements in small amounts but adds no omega-3, pushing the omega-6 to omega-3 ratio up. AAFCO caps that ratio at 30:1 in a complete diet. Highly polyunsaturated oils oxidize more easily, so antioxidant protection matters.",
+      "qualityNote": "Linoleic safflower oil is one of the richest linoleic acid sources, which helps meet requirements in small amounts but adds no omega-3, pushing the omega-6 to omega-3 ratio up. AAFCO caps that ratio at 30:1 in a complete diet. Highly polyunsaturated oils oxidize faster than more saturated fats in stored food, so freshness matters.",
       "wattsPosition": "neutral",
       "wattsTake": "A concentrated omega-6 source, or a stable high-oleic oil, with no omega-3. Fine in a balanced formula. Neutral.",
       "citations": [
@@ -23322,7 +23327,7 @@
         "black forest mushroom"
       ],
       "category": "active",
-      "whatItIs": "Shiitake (Lentinula edodes) is an edible mushroom with 34 kcal, 2.5 g fiber, and 3.88 mg niacin per 100 g raw. It contains beta-glucans and other compounds studied for immune and gut effects. In a trial without a placebo group, healthy adults who ate shiitake daily for four weeks had more active immune cells and more gut IgA. In dogs, the only studies tested a combined supplement with bromelain and quercetin, so shiitake's own effect is unknown. Neutral: a safe food mushroom with early evidence.",
+      "whatItIs": "Shiitake (Lentinula edodes) is an edible mushroom with 34 kcal, 2.5 g fiber, and 3.88 mg niacin per 100 g raw. It contains beta-glucans and other compounds studied for immune and gut effects. In a trial without a placebo group, healthy adults who ate shiitake daily for four weeks had more active immune cells and more IgA in saliva. In dogs, the only studies tested a combined supplement with bromelain and quercetin, so shiitake's own effect is unknown. Neutral: a safe food mushroom with early evidence.",
       "whyUsed": [
         "Immune and gut positioning based on beta-glucans",
         "Savory flavor and mushroom-blend trends"
@@ -23338,7 +23343,7 @@
           "publisher": "USDA FoodData Central"
         },
         {
-          "title": "Lentinula edodes review, 2025",
+          "title": "Bugajewski et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40244191/",
           "publisher": "PubMed"
         },
@@ -23930,13 +23935,13 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Chauhan et al., 2024",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/39247286/",
+          "title": "Leyva Salas et al., 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28698479/",
           "publisher": "PubMed"
         },
         {
-          "title": "Leyva Salas et al., 2017",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/28698479/",
+          "title": "Chauhan et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39247286/",
           "publisher": "PubMed"
         },
         {
@@ -24773,7 +24778,7 @@
         "soy oil"
       ],
       "category": "fat",
-      "whatItIs": "Soybean oil is a plant oil that is 51.0% linoleic acid (the essential omega-6) and 6.79% alpha-linolenic acid (a plant omega-3), for an omega-6 to omega-3 ratio of about 7.4:1, well inside AAFCO's 30:1 maximum for dog food. It supplies no EPA or DHA, and dogs convert little plant omega-3 into those. Highly refined oils are excluded from US food allergen labeling because the protein is removed. We rate it Neutral: its fatty acid balance is reasonable, but it's highly polyunsaturated and prone to oxidation, and named animal fats plus marine oils are our preference.",
+      "whatItIs": "Soybean oil is a plant oil that is 51.0% linoleic acid (the essential omega-6) and 6.79% alpha-linolenic acid (a plant omega-3), for an omega-6 to omega-3 ratio of about 7.4:1, well inside AAFCO's 30:1 maximum for dog food. It supplies no EPA or DHA, and dogs fed ALA-rich flaxseed raised blood EPA but made no measurable DHA. Highly refined oils are excluded from US food allergen labeling because the protein is removed. We rate it Neutral: its fatty acid balance is reasonable, but it's highly polyunsaturated and prone to oxidation, and named animal fats plus marine oils are our preference.",
       "whyUsed": [
         "Essential linoleic acid: AAFCO requires at least 1.1% (adult) and 1.3% (growth) of dry matter",
         "Some plant omega-3 (ALA): 6.79 g per 100 g",
@@ -25103,7 +25108,7 @@
         "winter squash"
       ],
       "category": "vegetable",
-      "whatItIs": "Butternut squash is a winter squash with 45 kcal, 2.0 g fiber, 352 mg potassium, and 4,230 µg beta-carotene per 100 g raw, more fiber and beta-carotene than raw pumpkin. Dogs absorb beta-carotene and can use it for vitamin A, and in Beagles it raised some immune responses. Cooked plain squash is safe. Bitter-tasting squash is a different matter: it has caused vomiting and diarrhea in people. Good: a nutritious vegetable in small amounts. This page also covers squash listed generically on labels.",
+      "whatItIs": "Butternut squash is a winter squash with 45 kcal, 2.0 g fiber, 352 mg potassium, and 4,230 µg beta-carotene per 100 g raw, more fiber and beta-carotene than raw pumpkin. Dogs absorb beta-carotene, and in Beagles it raised some immune responses. Cooked plain squash is safe. Bitter-tasting squash is a different matter: it has caused vomiting and diarrhea in people. Good: a nutritious vegetable in small amounts. This page also covers squash listed generically on labels.",
       "whyUsed": [
         "Beta-carotene and vitamin A activity",
         "Fiber for stool quality",
@@ -25150,8 +25155,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         },
         {
@@ -25320,7 +25325,7 @@
         "sweet potato hull fiber"
       ],
       "category": "fiber",
-      "whatItIs": "Sweet potatoes are a starchy root rich in beta-carotene: raw sweet potato has 8,510 µg beta-carotene and 3.0 g fiber per 100 g, while white potato has almost none. Dogs absorb beta-carotene and can convert it to vitamin A. Sweet potatoes are common in grain-free foods, which FDA has investigated for a possible link to heart disease when potatoes and legumes dominate the recipe. Good as one carbohydrate among many.",
+      "whatItIs": "Sweet potatoes are a starchy root rich in beta-carotene: raw sweet potato has 8,510 µg beta-carotene and 3.0 g fiber per 100 g, while white potato has almost none. Dogs absorb beta-carotene into their blood and white blood cells. Sweet potatoes are common in grain-free foods, which FDA has investigated for a possible link to heart disease when potatoes and legumes dominate the recipe. Good as one carbohydrate among many.",
       "whyUsed": [
         "Carbohydrate energy in grain-free recipes",
         "Beta-carotene and fiber",
@@ -25445,7 +25450,7 @@
         "dried sweet potato"
       ],
       "category": "carbohydrate",
-      "whatItIs": "Sweet potatoes are a starchy root rich in beta-carotene: raw sweet potato has 8,510 µg beta-carotene and 3.0 g fiber per 100 g, while white potato has almost none. Dogs absorb beta-carotene and can convert it to vitamin A. Sweet potatoes are common in grain-free foods, which FDA has investigated for a possible link to heart disease when potatoes and legumes dominate the recipe. Good as one carbohydrate among many.",
+      "whatItIs": "Sweet potatoes are a starchy root rich in beta-carotene: raw sweet potato has 8,510 µg beta-carotene and 3.0 g fiber per 100 g, while white potato has almost none. Dogs absorb beta-carotene into their blood and white blood cells. Sweet potatoes are common in grain-free foods, which FDA has investigated for a possible link to heart disease when potatoes and legumes dominate the recipe. Good as one carbohydrate among many.",
       "whyUsed": [
         "Carbohydrate energy in grain-free recipes",
         "Beta-carotene and fiber",
@@ -26075,8 +26080,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         }
       ],
@@ -26643,7 +26648,7 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Center et al., 2026",
+          "title": "Center et al., 2025",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41275602/",
           "publisher": "PubMed"
         },
@@ -26686,7 +26691,7 @@
         "Palatability and variety"
       ],
       "nutritionValue": "high",
-      "qualityNote": "Rendering quality varies by supplier. In one assay, rendered meals had 79% to 85% total amino acid digestibility versus 90% to 96% for freeze-dried raw meals; chicken meal was less digestible than gently processed chicken. In a 2024 dog study, methionine from chicken meal in an extruded diet appeared less metabolically available than expected, possibly from amino acid damage during rendering.",
+      "qualityNote": "Rendering quality varies by supplier. In a rooster assay, rendered meals had 79% to 85% total amino acid digestibility versus 90% to 96% for freeze-dried raw meals; chicken meal was less digestible than gently processed chicken in a similar rooster test. In a 2024 dog study, methionine from chicken meal in an extruded diet appeared less metabolically available than expected, possibly from amino acid damage during rendering.",
       "wattsPosition": "good",
       "wattsTake": "A named, concentrated poultry protein. Good from a quality supplier, but not a substitute for chicken in allergic dogs.",
       "citations": [
@@ -26887,7 +26892,7 @@
         "Sleep-aid reputation in people"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Quality is the main issue. Human trials used varied doses, preparations, and treatment lengths, and the 2020 analysis suggested whole root or rhizome gave more reliable effects than some extracts, with benefits improved by pairing with other herbs. Pet supplements don't always match their labels.",
+      "qualityNote": "Quality is the main issue. Human trials used varied doses, preparations, and treatment lengths, and the 2020 analysis suggested whole root or rhizome gave more reliable effects than some extracts, with benefits improved by pairing with other herbs. Pet supplement labels aren't always accurate: in one study, only 4 of 15 animal probiotics that stated viable counts met their label claims.",
       "wattsPosition": "neutral",
       "wattsTake": "A low-risk calming herb with inconsistent human results and dog data only from a combination product. Neutral.",
       "citations": [
@@ -26997,14 +27002,14 @@
         "vegetable fat"
       ],
       "category": "fat",
-      "whatItIs": "Vegetable oil on a pet food label is an unnamed plant oil, so you can't tell which one is used. Common choices differ a lot: per 100 g, soybean oil has 50.4 g omega-6 and 6.79 g omega-3, corn oil 53.2 g and 1.16 g, canola oil 18.6 g and 9.14 g, and linoleic sunflower oil 65.7 g and none. All supply the linoleic acid dogs need, but none supply EPA or DHA, and dogs convert little plant omega-3. Caution: not harmful, but a named oil tells you more.",
+      "whatItIs": "Vegetable oil on a pet food label is an unnamed plant oil, so you can't tell which one is used. Common choices differ a lot: per 100 g, soybean oil has 50.4 g omega-6 and 6.79 g omega-3, corn oil 53.2 g and 1.16 g, canola oil 18.6 g and 9.14 g, and linoleic sunflower oil 65.7 g and none. All supply the linoleic acid dogs need, but none supply EPA or DHA, and dogs fed plant omega-3 from flaxseed made no measurable DHA. Caution: not harmful, but a named oil tells you more.",
       "whyUsed": [
         "Linoleic acid: AAFCO requires at least 1.1% (adult) and 1.3% (growth) of dry matter",
         "Energy and palatability",
         "Flexibility: an unnamed term lets the oil change with price"
       ],
       "nutritionValue": "low",
-      "qualityNote": "The issue is transparency. Omega-6 to omega-3 ratios range from about 2:1 for canola to over 45:1 for corn oil, and linoleic sunflower oil has no omega-3, though a complete food's overall ratio must stay under AAFCO's 30:1 maximum. Highly polyunsaturated oils oxidize more easily, so antioxidant protection matters.",
+      "qualityNote": "The issue is transparency. Omega-6 to omega-3 ratios range from about 2:1 for canola to over 45:1 for corn oil, and linoleic sunflower oil has no omega-3, though a complete food's overall ratio must stay under AAFCO's 30:1 maximum. Highly polyunsaturated oils oxidized faster than more saturated fats in stored kibble.",
       "wattsPosition": "caution",
       "wattsTake": "An unnamed plant oil that meets linoleic acid needs but tells you little. Prefer named oils and marine omega-3s. Caution.",
       "citations": [
@@ -27773,8 +27778,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Murphy & Dunayer, 2018",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30064708/",
+          "title": "Cortinovis & Caloni, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27047944/",
           "publisher": "PubMed"
         },
         {
@@ -28309,8 +28314,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Bryan & Frank, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
+          "title": "Mueller & Olivry, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28854915/",
           "publisher": "PubMed"
         },
         {
@@ -28787,7 +28792,7 @@
         "corn sugar gum"
       ],
       "category": "additive",
-      "whatItIs": "Xanthan gum is a thickener made by fermenting sugars with the bacterium Xanthomonas campestris. It's an approved US food additive and was evaluated in two-year feeding studies in rats and dogs. EU scientists found no safety concern in human food and, in 2025, found it safe as a feed additive for all target species assessed, which didn't include cats. Dog gut bacteria barely ferment it. Neutral: functional, with no nutritional value.",
+      "whatItIs": "Xanthan gum is a thickener made by fermenting sugars with the bacterium Xanthomonas campestris. It's an approved US food additive and was evaluated in two-year feeding studies in rats and dogs. EU scientists found no safety concern in human food and, in 2025, found it safe as a feed additive for all target species assessed, which didn't include cats. In lab tests with dog fecal bacteria, it produced very few short-chain fatty acids. Neutral: functional, with no nutritional value.",
       "whyUsed": [
         "Thickening and stabilizing gravies and sauces",
         "Suspending particles in wet foods and toppers",
@@ -29336,11 +29341,6 @@
           "title": "da Costa et al., 2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/43148719/",
           "publisher": "PubMed"
-        },
-        {
-          "title": "Bryan & Frank, 2010",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/20974403/",
-          "publisher": "PubMed"
         }
       ],
       "lastUpdated": "2026-12-16"
@@ -29412,17 +29412,22 @@
         "zeaxanthin supplement"
       ],
       "category": "active",
-      "whatItIs": "Zeaxanthin is a yellow carotenoid closely related to lutein. In people it concentrates in the macula of the eye, but dogs and cats don't have a macula, so how far human eye findings apply is uncertain. Safety data are strong: dogs given over 400 mg/kg body weight a day in regulatory studies showed no adverse effects. Lutein, its partner carotenoid, improved immune responses in dogs and cats. Neutral: safe, with limited pet-specific evidence.",
+      "whatItIs": "Zeaxanthin is a yellow carotenoid closely related to lutein. In people it concentrates in the macula of the eye. The dog retina has a comparable cone-rich central area but no foveal pit, and controlled eye trials of supplements in dogs are few, so how far human eye findings apply is uncertain. Safety data are strong: dogs given over 400 mg/kg body weight a day in regulatory studies showed no adverse effects. Lutein, its partner carotenoid, improved immune responses in dogs and cats. Neutral: safe, with limited pet-specific evidence.",
       "whyUsed": [
         "Eye-health positioning, based on human research",
-        "Antioxidant support alongside lutein",
+        "Immune research on lutein, its usual partner",
         "Natural yellow color from marigold or corn-derived ingredients"
       ],
       "nutritionValue": "low",
-      "qualityNote": "Zeaxanthin is usually added with lutein from marigold extract; the zeaxanthin share and the delivery form vary. Carotenoids are fat-soluble, and formulation strongly affects absorption: in Beagles, a phospholipid-based lutein formulation was about 4.7 times as bioavailable as a commercial one. Carotenoids are also sensitive to oxidation during storage.",
+      "qualityNote": "Zeaxanthin is usually added with lutein from marigold extract; the zeaxanthin share and the delivery form vary. Carotenoids are fat-soluble, and formulation strongly affects absorption: in Beagles, a phospholipid-based lutein formulation was about 4.7 times as bioavailable as a commercial one. Carotenoids such as lutein are also prone to degradation, which is why they are often encapsulated.",
       "wattsPosition": "neutral",
       "wattsTake": "A very safe carotenoid with eye claims borrowed from human research. Neutral until pet eye studies exist.",
       "citations": [
+        {
+          "title": "Beltran et al., 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24599007/",
+          "publisher": "PubMed"
+        },
         {
           "title": "Bae et al., 2026",
           "url": "https://pubmed.ncbi.nlm.nih.gov/42944109/",
@@ -29441,6 +29446,11 @@
         {
           "title": "Kim et al., 2000 (cats)",
           "url": "https://pubmed.ncbi.nlm.nih.gov/10713345/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Giordano & Quadro, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29654731/",
           "publisher": "PubMed"
         },
         {
@@ -29469,8 +29479,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Rankovic et al., 2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42747303/",
+          "title": "Yao et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34828927/",
           "publisher": "PubMed"
         },
         {
@@ -29560,6 +29570,11 @@
         {
           "title": "Henke et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37846884/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Brewer et al., 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1517130/",
           "publisher": "PubMed"
         }
       ],
@@ -29651,7 +29666,7 @@
         "zinc amino acid complex"
       ],
       "category": "mineral",
-      "whatItIs": "Zinc Methionine Complex is zinc bound to the amino acid methionine. AAFCO requires at least 80 mg of zinc per kg of dry matter for adult dogs and 100 mg/kg for growth and reproduction (20 and 25 mg per 1,000 kcal). The methionine it adds is tiny compared with what dogs get from protein. In a small trial in dogs with atopic dermatitis, adding zinc methionine to standard treatment lowered skin lesion scores.",
+      "whatItIs": "Zinc Methionine Complex is zinc bound to the amino acid methionine. AAFCO requires at least 80 mg of zinc per kg of dry matter for adult dogs and 100 mg/kg for growth and reproduction (20 and 25 mg per 1,000 kcal). The methionine it adds is tiny compared with what dogs get from protein. In a small trial in dogs with atopic dermatitis, lesion scores fell in about half of the dogs while they took a zinc methionine product alongside standard treatment.",
       "whyUsed": [
         "AAFCO requires at least 80 mg of zinc per kg of dry matter for adult dogs and 100 mg/kg for growth and reproduction (20 and 25 mg per 1,000 kcal)."
       ],
@@ -29761,6 +29776,11 @@
         {
           "title": "White et al., 2001",
           "url": "https://pubmed.ncbi.nlm.nih.gov/11360336/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Duncan et al., 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37070154/",
           "publisher": "PubMed"
         },
         {
@@ -29880,6 +29900,11 @@
         {
           "title": "Henke et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37846884/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Brewer et al., 1992",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1517130/",
           "publisher": "PubMed"
         }
       ],
@@ -30096,8 +30121,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Toresson et al., 2017",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/28128683/",
+          "title": "Chang et al., 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36054643/",
           "publisher": "PubMed"
         },
         {
@@ -30473,7 +30498,7 @@
         "\"Fermented\" label appeal"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "The word \"fermented\" says little on its own. Extrusion heat kills most live microbes, so fermented ingredients in kibble usually act as postbiotics, if they act at all, rather than delivering live bacteria. Products sold as live probiotics often don't match their labels.",
+      "qualityNote": "The word \"fermented\" says little on its own. Live probiotics in dry food have to be added after cooking to survive (one strain applied this way kept 63% to 71% of its count), so fermented ingredients cooked into kibble usually act as postbiotics, if they act at all, rather than delivering live bacteria. Products sold as live probiotics often don't match their labels.",
       "wattsPosition": "good",
       "wattsTake": "A category, not a single ingredient: some fermentation products have dog studies, many don't. Good when the product is named and studied.",
       "lastUpdated": "2026-12-16",
@@ -30513,8 +30538,8 @@
           "publisher": "PubMed"
         },
         {
-          "title": "Riaz et al., 2009",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/19234945/",
+          "title": "Baillon et al., 2004",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15027683/",
           "publisher": "PubMed"
         },
         {
@@ -30963,7 +30988,7 @@
         "Green banana flour: fiber, resistant starch, color, and texture in wet foods"
       ],
       "nutritionValue": "moderate",
-      "qualityNote": "Bananas are safe, but sugar and calories add up: a 100 g piece is 89 kcal, which is a large share of a small dog's treat allowance. Diabetic dogs are better managed on consistent diets without added simple sugars. Given free choice, dogs pick diets low in carbohydrate.",
+      "qualityNote": "Bananas are safe, but sugar and calories add up: a 100 g piece is 89 kcal, which is a large share of a small dog's treat allowance. Diabetic dogs are usually managed on fiber-enriched diets, so check sugary extras with your vet. Given free choice, dogs pick diets low in carbohydrate.",
       "wattsPosition": "neutral",
       "wattsTake": "A safe, potassium-rich fruit that's high in sugar for a treat. Fine in small amounts. Neutral.",
       "citations": [
