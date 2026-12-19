@@ -25776,39 +25776,94 @@
         "taurine supplement"
       ],
       "category": "active",
-      "whatItIs": "Taurine Amino sulfonic acid critical for heart health, vision, and reproduction. Essential for cats, important for dogs.",
+      "whatItIs": "Taurine is an amino sulfonic acid that cats must get from food. Taurine-depleted cats develop retinal degeneration and cardiomyopathy, and in 1987, cats with heart muscle failure and low plasma taurine improved on oral taurine. Most dogs make their own, but taurine deficiency has been documented in Golden Retrievers, American Cocker Spaniels, and Newfoundlands on commercial diets. AAFCO requires at least 0.10% taurine (dry matter) in dry cat food and 0.20% in canned.",
       "whyUsed": [
-        "For cats: Mandatory in all AAFCO-compliant cat foods.",
-        "For dogs: Not required by AAFCO, but manufacturers add it to grain-free formulas (due to DCM concerns) and large-breed foods (for at-risk breeds)."
+        "For cats: AAFCO's cat profiles set a taurine minimum of 0.10% of dry matter for extruded (dry) foods and 0.20% for canned foods, and cats can't make enough of their own.",
+        "For dogs: AAFCO's dog profiles set no taurine minimum."
       ],
       "nutritionValue": "high",
-      "qualityNote": "For cats: All AAFCO-compliant cat foods contain adequate taurine—it's mandatory.",
+      "qualityNote": "For cats: A cat food that claims to be complete and balanced by the AAFCO profiles must meet the taurine minimum.",
       "wattsPosition": "good",
-      "wattsTake": "For cats, taurine is non-negotiable—all AAFCO cat foods have it. For dogs, check that grain-free formulas include it. Whole-food sources like heart are excellent for both species.",
+      "wattsTake": "For cats, taurine is non-negotiable, and every complete cat food must meet the AAFCO minimum. For dogs, check that grain-free, legume-rich formulas include it, especially for at-risk breeds. Animal tissue, particularly marine muscle and heart, is a good natural source.",
       "citations": [
         {
-          "title": "Hayes & Trautwein 1989",
+          "title": "Hayes & Trautwein, 1989",
           "url": "https://pubmed.ncbi.nlm.nih.gov/2658282/",
           "publisher": "PubMed"
         },
         {
-          "title": "Pion et al. 1987",
+          "title": "Pion et al., 1987",
           "url": "https://pubmed.ncbi.nlm.nih.gov/3616607/",
           "publisher": "PubMed"
         },
         {
-          "title": "Kaplan et al. 2020",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7228784/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "title": "Kaplan et al., 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30543707/",
+          "publisher": "PubMed"
         },
         {
-          "title": "CURE Project 2024",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11423459/",
-          "publisher": "pmc.ncbi.nlm.nih.gov"
+          "title": "Kittleson et al., 1997",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9298474/",
+          "publisher": "PubMed"
         },
         {
-          "title": "Quilliam et al. 2023",
+          "title": "Backus et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14584742/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO cat food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_C.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Che et al., 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33770409/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Sturman & Messing, 1991",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1861167/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Li & Wu, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36803865/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Spitze et al., 2003",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12864905/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Kriström et al., 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39136304/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "AAFCO dog food nutrient profiles",
+          "url": "https://www.aafco.org/wp-content/uploads/2023/01/Pet_Food_Report_2013_Annual-Appendix_A.pdf",
+          "publisher": "AAFCO"
+        },
+        {
+          "title": "Ontiveros et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32413894/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Hayes et al., 1975",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/1138364/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "Quilliam et al., 2023",
           "url": "https://pubmed.ncbi.nlm.nih.gov/37228111/",
+          "publisher": "PubMed"
+        },
+        {
+          "title": "McCauley et al., 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32542359/",
           "publisher": "PubMed"
         }
       ],
@@ -28564,7 +28619,7 @@
         "antarctic krill meal"
       ],
       "category": "protein",
-      "whatItIs": "Whole Antarctic Krill Meal is ground, dried whole krill (Euphausia superba), supplying protein, omega-3s (EPA and DHA, much of it as phospholipids), and the carotenoid astaxanthin. In dogs, krill meal raised the omega-3 index more than fish oil or fishmeal per milligram of EPA+DHA in two studies, though other studies found equal effects at matched doses. Because it includes the shell, it can be high in fluoride.",
+      "whatItIs": "Whole Antarctic Krill Meal is ground, dried whole krill (Euphausia superba), supplying protein, omega-3s (EPA and DHA, much of it as phospholipids), and the carotenoid astaxanthin. In dogs, krill meal raised the omega-3 index more than fish oil or fishmeal per milligram of EPA+DHA in two studies, though a 12-week human study found krill oil and fish oil raised it equally at similar doses. Because it includes the shell, it can be high in fluoride.",
       "whyUsed": [
         "Marine omega-3s: EPA and DHA, much of it bound to phospholipids",
         "Protein: a concentrated animal protein from a novel source",
